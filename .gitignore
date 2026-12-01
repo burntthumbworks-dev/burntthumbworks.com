@@ -6,6 +6,9 @@ Greenthumb Abbey/
 .env
 .env.*
 
+# Local-only Ceridwen Studio Review Hub (never deploy to public production)
+studio/
+
 # Internal Web Builds lead/client data & unpurchased previews
 tools/web_builds/prospects/*.csv
 !tools/web_builds/prospects/leads.example.csv
