@@ -51,7 +51,7 @@
           <div>
             <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> <span>/</span> <a href="../../apps.html">Apps</a> <span>/</span> <span translate="no">RetroMaster 3000</span></nav>
             <h1 class="page-head__title" translate="no">RetroMaster 3000</h1>
-            <p class="page-head__sub">Self-Hosted 3D Retro Arcade &amp; LAN Console Hub for PC, Fire TV &amp; Android. BYO-ROMs ($0/month subscription-free) with 100% offline QR codes, wireless phone gamepad, roaming <code>.srm</code> saves, and one-click Fire TV push.</p>
+            <p class="page-head__sub">Self-Hosted 3D Retro Arcade &amp; LAN Console Hub for PC, Fire TV &amp; Android TV. Launches in a frameless standalone desktop window with whole-PC &amp; multi-drive ROM/BIOS auto-scanning, built-in Home Portal (<code>/portal</code>), offline ISO-18004 QR pairing, wireless phone gamepad, native Fire TV / Google TV Wi-Fi ADB push, and optional BYO-Supabase cloud sync ($0/month).</p>
             <p style="margin-top: var(--space-4); display: flex; gap: var(--space-3); flex-wrap: wrap;">
               <a class="btn btn--primary" href="https://github.com/burntthumbworks-dev/retromaster3000-commercial/releases/latest" target="_blank" rel="noopener">Download Windows Installer (Free)</a>
             </p>
@@ -81,33 +81,33 @@
           </article>
 
           <article class="card card--manuscript">
-            <h3 class="card__title">2. 100% Offline QR Codes &amp; Wireless Phone Gamepad</h3>
-            <p class="card__body">Built-in offline ISO-18004 SVG QR generator (<code>/api/qr</code>) pairs any phone or tablet over your LAN as a wireless touchscreen gamepad (<code>/controller</code>) or mobile arcade portal (<code>/portal</code>)—no internet or external QR servers required.</p>
+            <h3 class="card__title">2. Home Portal (<code>/portal</code>), Offline QR &amp; Phone Gamepad</h3>
+            <p class="card__body">Prominent built-in <strong>Home Portal (<code>/portal</code>)</strong> and offline ISO-18004 SVG QR generator (<code>/api/qr</code>) pair any phone, tablet, or TV over your LAN as a wireless touchscreen gamepad (<code>/controller</code>) or mobile arcade portal—zero external QR servers required.</p>
           </article>
 
           <article class="card card--manuscript">
-            <h3 class="card__title">3. Roaming Save States &amp; Battery Saves (.srm)</h3>
-            <p class="card__body">Per-profile roaming battery saves (<code>.srm</code>/<code>.sav</code>) and save-state sync follow your player profile across PC, browser, and TV, paired with 4-player Bluetooth controller mapping and a built-in legal Homebrew Store.</p>
+            <h3 class="card__title">3. Optional BYO-Supabase Cloud Sync &amp; Roaming Saves</h3>
+            <p class="card__body">Works 100% offline/LAN out of the box with roaming <code>.srm</code>/<code>.sav</code> battery saves, save states, and 4-player Bluetooth mapping—plus optional blank-by-default <strong>Supabase URL &amp; Anon Key</strong> fields and a one-click <strong>Copy SQL Setup Script</strong> (<code>supabase-schema.sql</code>) for free cross-location sync.</p>
           </article>
 
           <article class="card card--manuscript">
-            <h3 class="card__title">4. One-Click Push to Fire TV &amp; Auto-Folders</h3>
-            <p class="card__body">Built-in Wi-Fi ADB Fire TV push (<code>/api/firetv/push</code>) deploys the companion APK straight from the host dashboard. First-run startup creates <code>roms/</code>, <code>bios/</code>, <code>saves/</code>, <code>cache/</code>, and <code>music/</code> automatically alongside optional local emulator forwarders.</p>
+            <h3 class="card__title">4. Whole-PC Auto-Scanner &amp; Native Fire TV / Google TV Push</h3>
+            <p class="card__body">Non-blocking whole-PC &amp; multi-drive ROM/BIOS auto-scanner (<code>autoScanDrives</code>) discovers existing libraries across <code>C:\</code>–<code>Z:\</code> automatically, paired with native Wi-Fi ADB APK push (<code>/api/firetv/push</code>) for Fire TV &amp; Google TV and local emulator forwarders.</p>
           </article>
         </div>
 
         <div class="card card--manuscript" style="margin-top: var(--space-8);">
           <h3 class="card__title">3-Step Quick-Start Setup Guide</h3>
           <ol class="card__body" style="padding-left: var(--space-5); display: grid; gap: var(--space-3); margin-top: var(--space-3);">
-            <li><strong>Extract &amp; Double-Click <code>RetroMaster3000.exe</code>:</strong> Unzip the release archive anywhere on Windows 10/11 and launch <code>RetroMaster3000.exe</code>—packaged as a standalone binary with zero Node.js setup required.</li>
-            <li><strong>Drop ROMs &amp; BIOS into Auto-Created Folders:</strong> On first run, RetroMaster 3000 creates <code>roms/</code>, <code>bios/</code>, <code>saves/</code>, <code>cache/</code>, and <code>music/</code> next to the executable. Add your legally owned backups (or install free titles from the built-in Homebrew Store).</li>
-            <li><strong>Scan Offline QR on Fire TV / Phone / Tablet:</strong> Scan the on-screen offline QR code to open the arcade on Fire TV or Android, or pair your phone as a wireless gamepad at <code>/controller</code> over your local Wi-Fi.</li>
+            <li><strong>Run <code>RetroMaster3000-Setup.exe</code> (or Standalone <code>RetroMaster3000.exe</code>):</strong> Install via the classic Windows Setup wizard (or run portable). On launch, RetroMaster 3000 opens in a frameless standalone desktop window (<code>--app</code>) with zero subscriptions.</li>
+            <li><strong>Zero-Setup Whole-PC ROM &amp; BIOS Discovery:</strong> The non-blocking auto-scanner indexes your existing legally owned ROMs and BIOS files across all mounted drives automatically (or click <em>Rescan All Drives</em> in Setup), alongside local <code>roms/</code>, <code>bios/</code>, <code>saves/</code>, and the built-in open-source Homebrew Store.</li>
+            <li><strong>Open Home Portal (<code>/portal</code>) or Push to Fire TV / Google TV:</strong> Scan the offline QR code to open the Home Portal or wireless <code>/controller</code> on any device, push the companion APK over Wi-Fi ADB, and optionally paste your own free Supabase project credentials using the one-click <strong>Copy SQL Setup Script</strong> button.</li>
           </ol>
         </div>
 
         <div class="card card--manuscript" style="margin-top: var(--space-6);">
-          <h3 class="card__title">BYO-ROMs / BYO-BIOS Legal Disclaimer</h3>
-          <p class="card__body"><strong translate="no">RetroMaster 3000</strong> is 100% software only—<strong>zero ROMs, zero BIOS files, and zero copyrighted game assets are included or distributed</strong>. Bring your own legally owned game backups and system BIOS files (BYO-ROMs / BYO-BIOS), or test immediately with the built-in legal open-source Homebrew Store. Runs locally at $0/month with no subscriptions.</p>
+          <h3 class="card__title">BYO-ROMs / BYO-BIOS / BYO-Emulators Legal Disclaimer</h3>
+          <p class="card__body"><strong translate="no">RetroMaster 3000</strong> is 100% original software only—<strong>zero ROMs, zero BIOS files, zero third-party emulators, and zero copyrighted game assets are included or distributed</strong>. Bring your own legally owned game backups, system BIOS files, and optional local emulators (BYO-ROMs / BYO-BIOS / BYO-Emulators), or test immediately with the built-in legal open-source Homebrew Store. Runs locally at $0/month with no subscriptions.</p>
           <p style="margin-top: var(--space-4);">
             <a class="btn btn--secondary" href="../../apps.html">← Back to All Software</a>
           </p>
