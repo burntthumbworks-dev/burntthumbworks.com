@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Burnt Thumb Works — Original Games &amp; Desktop Software</title>
-  <meta name="description" content="Independent studio building original games—Fowl Play and The Hook and the Skein—and desktop software including RetroMaster 3000 and StationPing.">
+  <title>Burnt Thumb Works — Original Games &amp; Utility Software</title>
+  <meta name="description" content="Independent games and zero-subscription desktop &amp; home utility studio stewarded by His Grace, The Duke of Errol, The Dude of Greenthumb Abbey. Featuring RetroMaster 3000, Fowl Play, The Last Watch, Garden Sage, and Pantry Panda.">
   <link rel="canonical" href="https://burntthumbworks.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Burnt Thumb Works — Original Games &amp; Desktop Software">
-  <meta property="og:description" content="Fowl Play, The Hook and the Skein, RetroMaster 3000, and StationPing.">
+  <meta property="og:title" content="Burnt Thumb Works — Original Games &amp; Utility Software">
+  <meta property="og:description" content="RetroMaster 3000, Fowl Play, The Last Watch, Garden Sage, and Pantry Panda.">
   <meta property="og:url" content="https://burntthumbworks.com/">
   <meta property="og:site_name" content="Burnt Thumb Works">
   <meta property="og:image" content="https://burntthumbworks.com/assets/og-image.png">
@@ -16,8 +16,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Burnt Thumb Works crest">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Burnt Thumb Works — Original Games &amp; Desktop Software">
-  <meta name="twitter:description" content="Fowl Play, The Hook and the Skein, RetroMaster 3000, and StationPing.">
+  <meta name="twitter:title" content="Burnt Thumb Works — Original Games &amp; Utility Software">
+  <meta name="twitter:description" content="RetroMaster 3000, Fowl Play, The Last Watch, Garden Sage, and Pantry Panda.">
   <meta name="twitter:image" content="https://burntthumbworks.com/assets/og-image.png">
   <meta name="theme-color" content="#F0E4C7">
   <link rel="icon" href="assets/crest-mark.png" type="image/png">
@@ -30,44 +30,115 @@
   <link rel="stylesheet" href="css/site.css">
   <link rel="stylesheet" href="css/manuscript.css">
   <style>
-    .flow-list { display: flex; flex-direction: column; }
-    .flow-row {
+    .folio-eyebrow {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--manuscript-rubric, #8F2D18);
+      margin-bottom: var(--space-3);
+    }
+    .studio-grid {
       display: grid;
-      grid-template-columns: 1fr 1.2fr;
-      gap: clamp(24px, 4vw, 56px);
-      align-items: center;
-      padding: var(--space-10) 0;
-      border-top: 1px solid var(--border-default);
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+      gap: var(--space-6);
+      align-items: stretch;
     }
-    .flow-row:first-child { border-top: none; padding-top: var(--space-4); }
-    .flow-row--flip .flow-media { order: 2; }
-    .flow-media {
+    .studio-grid--two {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    }
+    .hero__title { font-size: clamp(1.9rem, 3.6vw, 3.1rem); line-height: 1.1; }
+    .section__title { font-size: clamp(1.55rem, 2.6vw, 2.25rem); }
+    .woodcut-card {
+      position: relative;
       display: flex;
-      justify-content: center;
-      align-items: center;
+      flex-direction: column;
+      background: var(--surface-1);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-sm);
+      padding: var(--space-6);
+      box-shadow: 0 3px 14px rgba(33, 26, 14, 0.06), inset 0 0 0 4px var(--surface-1), inset 0 0 0 5px var(--border-subtle);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
-    .flow-media img {
+    .woodcut-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--manuscript-gold, #9E741E);
+      box-shadow: 0 10px 24px rgba(33, 26, 14, 0.10), inset 0 0 0 4px var(--surface-1), inset 0 0 0 5px rgba(158, 116, 30, 0.35);
+    }
+    .woodcut-card__plate {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 16 / 10;
+      width: 100%;
+      margin-bottom: var(--space-5);
+      padding: var(--space-3);
+      background: radial-gradient(circle at center, rgba(219, 190, 120, 0.16) 0%, rgba(240, 228, 199, 0.35) 70%, transparent 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xs);
+    }
+    .woodcut-card__plate img {
       max-width: 100%;
-      max-height: 300px;
+      max-height: 100%;
       width: auto;
       height: auto;
       object-fit: contain;
-      border-radius: var(--radius-lg);
     }
-    .flow-copy h3 {
+    .woodcut-card__plate--wide img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: var(--radius-xs);
+    }
+    .woodcut-card__actions .btn, .hero__actions .btn { min-height: 44px; }
+    .woodcut-card__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-2);
+      margin-bottom: var(--space-2);
+    }
+    .woodcut-card__title {
       font-family: var(--font-display);
-      font-size: var(--text-2xl);
+      font-size: var(--text-xl);
       color: var(--fg-strong);
-      margin-bottom: var(--space-3);
+      margin: 0;
     }
-    .section--alt .flow-copy h3 { color: var(--parchment-50); }
-    .section--alt .flow-copy p { color: var(--parchment-200); }
-    .section--alt .flow-row { border-top-color: rgba(219, 190, 120, 0.2); }
-    .flow-actions { display: flex; gap: var(--space-3); flex-wrap: wrap; margin-top: var(--space-5); }
-    @media (max-width: 780px) {
-      .flow-row { grid-template-columns: 1fr; }
-      .flow-row--flip .flow-media { order: 0; }
+    .woodcut-card__body {
+      font-family: var(--font-serif);
+      font-size: var(--text-sm);
+      line-height: 1.65;
+      color: var(--fg-2);
+      margin: 0 0 var(--space-5);
+      flex: 1;
     }
+    .woodcut-card__actions {
+      display: flex;
+      gap: var(--space-3);
+      flex-wrap: wrap;
+      margin-top: auto;
+    }
+    .section--alt .woodcut-card {
+      background: rgba(246, 239, 222, 0.96);
+      color: var(--ink-900);
+    }
+    .section--alt .woodcut-card__title { color: var(--ink-900); }
+    .section--alt .woodcut-card__body { color: var(--ink-700, #3d3325); }
+    .section__head {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      margin-bottom: var(--space-8);
+    }
+    .section__lede {
+      font-family: var(--font-serif);
+      color: var(--fg-2);
+      max-width: 62ch;
+      margin: 0;
+    }
+    .section--alt .section__lede { color: var(--parchment-200); }
   </style>
 </head>
 <body>
@@ -100,14 +171,17 @@
         <div class="frontispiece__frame">
           <div class="studio-hero-split">
             <div class="hero__copy">
-              <h1 class="hero__title" id="hero-title">Original Games &amp; Desktop Software</h1>
-              <p class="hero__sub" style="font-family: var(--font-serif); font-size: var(--text-lg); line-height: 1.65; color: var(--fg-2); margin: var(--space-4) 0 var(--space-6);">Self-contained worlds you can play in your browser and zero-subscription desktop tools built to run locally on your own hardware.</p>
+              <span class="folio-eyebrow">Original Games &amp; Utility Studio</span>
+              <h1 class="hero__title" id="hero-title">Crafted Worlds &amp; Honest Software</h1>
+              <p class="hero__sub" style="font-family: var(--font-serif); font-size: var(--text-lg); line-height: 1.65; color: var(--fg-2); margin: var(--space-4) 0 var(--space-6);">
+                <span class="drop-cap" aria-hidden="true">S</span>elf-contained browser games and zero-subscription household &amp; desktop utilities built to run on your own hardware—stewarded by <strong translate="no">His Grace, The Duke of Errol, The Dude of Greenthumb Abbey</strong>.
+              </p>
               <div class="hero__actions" style="display:flex; gap: var(--space-3); flex-wrap:wrap;">
-                <a class="btn btn--primary btn--lg" href="games/fowl-play/play/">
-                  Play <span translate="no">Fowl Play</span>
+                <a class="btn btn--primary btn--lg" href="#featured-games">
+                  Explore Games
                   <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </a>
-                <a class="btn btn--secondary btn--lg" href="#featured-apps">Desktop Software</a>
+                <a class="btn btn--secondary btn--lg" href="#featured-apps">Desktop &amp; Home Apps</a>
               </div>
             </div>
             <div class="frontispiece__cartouche">
@@ -126,72 +200,94 @@
     <section class="section" id="featured-games" aria-labelledby="games-title">
       <div class="wrap">
         <div class="section__head">
+          <span class="folio-eyebrow">Folio I &middot; Interactive Worlds</span>
           <h2 class="section__title" id="games-title">Original Games</h2>
+          <p class="section__lede">Playable directly in your browser—no accounts, no microtransactions, and no subscriptions.</p>
         </div>
 
-        <div class="flow-list">
-          <article class="flow-row">
-            <div class="flow-media">
-              <img src="assets/manuscript/games/fowl-play-steed.png" alt="Fowl Play steed plate" width="460" height="422" loading="lazy" decoding="async">
+        <div class="studio-grid studio-grid--two">
+          <article class="woodcut-card">
+            <div class="woodcut-card__plate">
+              <img src="assets/manuscript/games/fowl-play-steed.png" alt="Fowl Play engraved steed illustration" width="460" height="422" loading="lazy" decoding="async">
             </div>
-            <div class="flow-copy">
-              <h3 translate="no">Fowl Play</h3>
-              <p>Battle friends in the gritty, original fairy tales told to warn you why you don't stray off the path. Pilot 17 bespoke folk-storybook wagons and carriages drawn by 1.36&times; animal mounts from a 100vh cockpit lobby, drift non-circular technical circuits with canopy tunnels, and fire 16 wicked tricks across 12 circuits and 6 crenellated battle arenas—solo, split-screen, or online.</p>
-              <div class="flow-actions">
-                <a class="btn btn--primary" href="games/fowl-play/play/">Play</a>
-                <a class="btn btn--secondary" href="games/fowl-play/">Overview</a>
-              </div>
+            <div class="woodcut-card__head">
+              <h3 class="woodcut-card__title" translate="no">Fowl Play</h3>
+              <span class="folio-tag">Combat Racer</span>
+            </div>
+            <p class="woodcut-card__body">Battle friends in the gritty, original fairy tales told to warn you why you don't stray off the path. Pilot 17 bespoke folk-storybook wagons drawn by animal mounts across 12 technical circuits and 6 crenellated battle arenas—solo, split-screen, or online.</p>
+            <div class="woodcut-card__actions">
+              <a class="btn btn--primary" href="games/fowl-play/play/">Play Beta</a>
+              <a class="btn btn--secondary" href="games/fowl-play/">Overview</a>
             </div>
           </article>
 
-          <article class="flow-row flow-row--flip">
-            <div class="flow-media">
-              <img src="assets/manuscript/games/hook-and-skein-weaver.png" alt="The Hook and the Skein weaver plate" width="296" height="479" loading="lazy" decoding="async">
+          <article class="woodcut-card">
+            <div class="woodcut-card__plate">
+              <img src="assets/manuscript/games/scarward-vrakoni-beast.png" alt="The Last Watch engraved beast illustration" width="473" height="433" loading="lazy" decoding="async">
             </div>
-            <div class="flow-copy">
-              <h3 translate="no">The Hook and the Skein</h3>
-              <p>A survival RPG set 6,500 years after the First Shearing. Walk Low Vale's drowned roads, carry your debts, and shape a persistent world that remembers. Who are you, and what mark will you leave behind?</p>
-              <div class="flow-actions">
-                <a class="btn btn--primary" href="games/the-hook-and-skein/play/">Play</a>
-                <a class="btn btn--secondary" href="games/the-hook-and-skein/">Overview</a>
-              </div>
+            <div class="woodcut-card__head">
+              <h3 class="woodcut-card__title" translate="no">The Last Watch</h3>
+              <span class="folio-tag">Saros 363 &middot; RPG</span>
+            </div>
+            <p class="woodcut-card__body">Set 6,500 years after the First Shearing in <em>The Hook and the Skein</em>. Walk Low Vale's drowned roads, hold the Scar borderlands as the Rust rises, and shape a persistent world that remembers every debt you carry.</p>
+            <div class="woodcut-card__actions">
+              <a class="btn btn--primary" href="games/the-hook-and-skein/play/">Play Demo</a>
+              <a class="btn btn--secondary" href="games/the-hook-and-skein/">Overview</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ 2. DESKTOP SOFTWARE ============ -->
+    <!-- ============ 2. DESKTOP & HOME UTILITIES ============ -->
     <section class="section section--alt" id="featured-apps" aria-labelledby="apps-title">
       <div class="wrap">
         <div class="section__head">
-          <h2 class="section__title" id="apps-title">Desktop Software</h2>
+          <span class="folio-eyebrow" style="color: var(--parchment-200);">Folio II &middot; Zero-Subscription Tools</span>
+          <h2 class="section__title" id="apps-title">Desktop &amp; Home Utilities</h2>
+          <p class="section__lede">Practical software built to run locally on your own screens, shelves, and garden beds.</p>
         </div>
 
-        <div class="flow-list">
-          <article class="flow-row">
-            <div class="flow-media">
+        <div class="studio-grid">
+          <article class="woodcut-card">
+            <div class="woodcut-card__plate woodcut-card__plate--wide">
               <img src="assets/apps/retromaster-3000-cover.png" alt="RetroMaster 3000 3D arcade dashboard cover" width="1280" height="720" loading="lazy" decoding="async">
             </div>
-            <div class="flow-copy">
-              <h3 translate="no">RetroMaster 3000</h3>
-              <p>Self-hosted 3D retro arcade &amp; LAN console hub for PC, Fire TV, and Google TV. Bring your own legally owned ROMs, BIOS, and local emulators ($0/month) with a frameless desktop window, whole-PC multi-drive auto-scanning, built-in Home Portal (<code>/portal</code>), offline ISO-18004 QR codes, wireless phone gamepad (<code>/controller</code>), Wi-Fi ADB APK push, and optional BYO-Supabase cloud sync.</p>
-              <div class="flow-actions">
-                <a class="btn btn--primary" href="apps/retromaster-3000/">Overview &amp; Specs</a>
-              </div>
+            <div class="woodcut-card__head">
+              <h3 class="woodcut-card__title" translate="no">RetroMaster 3000</h3>
+              <span class="folio-tag">Desktop &amp; TV</span>
+            </div>
+            <p class="woodcut-card__body">Self-hosted 3D retro arcade &amp; LAN console hub for PC, Fire TV, and Google TV. Bring your own legally owned ROMs, BIOS, and local emulators ($0/month) with multi-drive scanning, built-in Home Portal, offline QR codes, wireless phone gamepad, and Wi-Fi ADB APK push.</p>
+            <div class="woodcut-card__actions">
+              <a class="btn btn--primary" href="apps/retromaster-3000/">Overview &amp; Specs</a>
             </div>
           </article>
 
-          <article class="flow-row flow-row--flip">
-            <div class="flow-media">
-              <img src="assets/apps/stationping-icon.png" alt="StationPing desktop intercom icon" width="256" height="256" loading="lazy" decoding="async" style="max-width: 190px;">
+          <article class="woodcut-card">
+            <div class="woodcut-card__plate">
+              <img src="assets/manuscript/apps/garden-sage-botanical.png" alt="Garden Sage woodcut illustration" width="432" height="480" loading="lazy" decoding="async">
             </div>
-            <div class="flow-copy">
-              <h3 translate="no">StationPing</h3>
-              <p>Zero-server multi-PC AI agent intercom and desktop relay. Point it at any synced folder (Google Drive, OneDrive, Dropbox, Syncthing, or LAN) for conflict-free Markdown messaging, tray alerts, Phase Zero Secret Guard, and a built-in MCP server for Antigravity, Claude Code, Cursor, and Codex.</p>
-              <div class="flow-actions">
-                <a class="btn btn--primary" href="apps/station-ping/">Overview &amp; Specs</a>
-              </div>
+            <div class="woodcut-card__head">
+              <h3 class="woodcut-card__title" translate="no">Garden Sage</h3>
+              <span class="folio-tag">Garden Planner</span>
+            </div>
+            <p class="woodcut-card__body">A straightforward garden planner for tracking raised beds, seed trays, frost-window planting schedules, and crop health notes—built to stay practical in the dirt without account lock-in.</p>
+            <div class="woodcut-card__actions">
+              <a class="btn btn--primary" href="garden-sage.html">Overview &amp; Specs</a>
+            </div>
+          </article>
+
+          <article class="woodcut-card">
+            <div class="woodcut-card__plate">
+              <img src="assets/manuscript/apps/pantry-panda-harvest.png" alt="Pantry Panda woodcut illustration" width="347" height="480" loading="lazy" decoding="async">
+            </div>
+            <div class="woodcut-card__head">
+              <h3 class="woodcut-card__title" translate="no">Pantry Panda</h3>
+              <span class="folio-tag">Kitchen Inventory</span>
+            </div>
+            <p class="woodcut-card__body">Keep tabs on your kitchen, fridge, and pantry shelves, track what is running low, and see what meals come together from what you already have on hand.</p>
+            <div class="woodcut-card__actions">
+              <a class="btn btn--primary" href="pantry-panda.html">Overview &amp; Specs</a>
             </div>
           </article>
         </div>
@@ -207,23 +303,24 @@
         <div class="footer-brand footer-brand--crest">
           <img src="assets/crest-ink.png" alt="Burnt Thumb Works crest" width="760" height="680" loading="lazy" decoding="async">
         </div>
-        <p class="footer-blurb">Original games and zero-subscription desktop software — stewarded by <span translate="no">His Grace the Duke of Errol a Dude of Greenthumb Abbey</span>.</p>
+        <p class="footer-blurb">Original games and zero-subscription utility software — stewarded by <span translate="no">His Grace, The Duke of Errol, The Dude of Greenthumb Abbey</span>.</p>
       </div>
       <div class="footer-col">
         <h2 class="footer-col__h">Games</h2>
         <ul>
           <li><a href="games/">All Games</a></li>
           <li><a href="games/fowl-play/" translate="no">Fowl Play</a></li>
-          <li><a href="games/the-hook-and-skein/" translate="no">The Hook and the Skein</a></li>
+          <li><a href="games/the-hook-and-skein/" translate="no">The Last Watch</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h2 class="footer-col__h">Software &amp; Workshop</h2>
+        <h2 class="footer-col__h">Utilities &amp; Press</h2>
         <ul>
-          <li><a href="apps.html">All Software</a></li>
+          <li><a href="apps.html">All Utilities</a></li>
           <li><a href="apps/retromaster-3000/" translate="no">RetroMaster 3000</a></li>
-          <li><a href="apps/station-ping/" translate="no">StationPing</a></li>
-          <li><a href="https://greenthumbabbey.com/" target="_blank" rel="noopener">The Abbey Workshop &rarr;</a></li>
+          <li><a href="garden-sage.html" translate="no">Garden Sage</a></li>
+          <li><a href="pantry-panda.html" translate="no">Pantry Panda</a></li>
+          <li><a href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Greenthumb Abbey Press &rarr;</a></li>
         </ul>
       </div>
     </div>

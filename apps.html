@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Desktop Software — Burnt Thumb Works</title>
-  <meta name="description" content="Zero-subscription desktop software by Burnt Thumb Works: RetroMaster 3000 (3D retro arcade dashboard) and StationPing (multi-PC AI agent intercom).">
+  <title>Utility Software — Burnt Thumb Works</title>
+  <meta name="description" content="Zero-subscription desktop and home utility software by Burnt Thumb Works: RetroMaster 3000, Garden Sage, and Pantry Panda.">
   <link rel="canonical" href="https://burntthumbworks.com/apps.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Desktop Software — Burnt Thumb Works">
-  <meta property="og:description" content="RetroMaster 3000 and StationPing by Burnt Thumb Works.">
+  <meta property="og:title" content="Utility Software — Burnt Thumb Works">
+  <meta property="og:description" content="RetroMaster 3000, Garden Sage, and Pantry Panda by Burnt Thumb Works.">
   <meta property="og:url" content="https://burntthumbworks.com/apps.html">
   <meta property="og:site_name" content="Burnt Thumb Works">
   <meta property="og:image" content="https://burntthumbworks.com/assets/og-image.png">
@@ -16,14 +16,13 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Burnt Thumb Works studio crest and software">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Desktop Software — Burnt Thumb Works">
-  <meta name="twitter:description" content="RetroMaster 3000 and StationPing by Burnt Thumb Works.">
+  <meta name="twitter:title" content="Utility Software — Burnt Thumb Works">
+  <meta name="twitter:description" content="RetroMaster 3000, Garden Sage, and Pantry Panda by Burnt Thumb Works.">
   <meta name="twitter:image" content="https://burntthumbworks.com/assets/og-image.png">
   <meta name="theme-color" content="#F0E4C7">
   <link rel="icon" href="assets/crest-mark.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/crest-mark.png">
 
-  <!-- Adaptive Codex Loader -->
   <script src="js/codex-loader.js"></script>
 
   <link rel="stylesheet" href="css/tokens.css">
@@ -34,7 +33,6 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ============ HEADER ============ -->
   <header class="site-header site-header--codex">
     <div class="site-header__inner">
       <a class="brand" href="index.html" aria-label="Burnt Thumb Works — home">
@@ -60,7 +58,7 @@
         <div class="studio-hero-split">
           <div>
             <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Apps</span></nav>
-            <h1 class="page-head__title">Desktop Software</h1>
+            <h1 class="page-head__title">Desktop &amp; Home Utilities</h1>
             <p class="page-head__sub">Self-hosted tools built to run on your own hardware—zero accounts, zero telemetry, zero monthly fees.</p>
           </div>
           <div class="studio-hero-plate-wrap studio-hero-plate-wrap--crest">
@@ -74,21 +72,20 @@
       <img src="assets/manuscript/ornaments/manuscript-border-ribbon.png" alt="" width="1200" height="375" loading="lazy" decoding="async">
     </div>
 
-    <!-- ============ APPLICATIONS ============ -->
     <section class="section" aria-labelledby="apps-heading">
       <div class="wrap">
         <div class="section__head">
-          <h2 class="section__title" id="apps-heading">Flagship Software</h2>
-          <p class="section__lede">Two standalone tools ready for living rooms and multi-PC workshops.</p>
+          <h2 class="section__title" id="apps-heading">Studio Utilities</h2>
+          <p class="section__lede">Three practical tools for your living room, garden beds, and kitchen pantry.</p>
         </div>
-        <div class="grid grid--2">
+        <div class="grid grid--3" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: var(--space-6);">
 
           <article class="card card--manuscript">
-            <div class="card-plate-slot">
-              <img src="assets/apps/retromaster-3000-cover.png" alt="RetroMaster 3000 3D arcade dashboard cover" width="1280" height="720" loading="lazy" decoding="async" style="border-radius: var(--radius-md); object-fit: cover;">
+            <div class="card-plate-slot" style="aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center;">
+              <img src="assets/apps/retromaster-3000-cover.png" alt="RetroMaster 3000 3D arcade dashboard cover" width="1280" height="720" loading="lazy" decoding="async" style="border-radius: var(--radius-md); object-fit: contain; max-height: 100%; width: 100%;">
             </div>
             <h3 class="card__title card__title--lg" translate="no">RetroMaster 3000</h3>
-            <p class="card__body">Self-hosted 3D retro arcade &amp; LAN console hub for PC, Fire TV &amp; Google TV (BYO-ROMs/BIOS/Emulators, $0/month). Launches in a frameless standalone window with whole-PC multi-drive auto-scanning, built-in Home Portal (<code>/portal</code>), offline ISO-18004 QR codes, wireless phone gamepad, Wi-Fi ADB APK push, and optional BYO-Supabase SQL sync.</p>
+            <p class="card__body">Self-hosted 3D retro arcade &amp; LAN console hub for PC, Fire TV &amp; Google TV (BYO-ROMs/BIOS/Emulators, $0/month) with multi-drive scanning, Home Portal, offline QR codes, and wireless phone gamepad.</p>
             <p style="display:flex; gap: var(--space-3); flex-wrap:wrap; margin-top: var(--space-4);">
               <a class="btn btn--primary" href="apps/retromaster-3000/">Overview &amp; Specs
                 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
@@ -97,12 +94,24 @@
 
           <article class="card card--manuscript">
             <div class="card-plate-slot">
-              <img src="assets/apps/stationping-icon.png" alt="StationPing desktop intercom icon" width="256" height="256" loading="lazy" decoding="async" style="max-width: 180px; height: auto; border-radius: var(--radius-lg);">
+              <img src="assets/manuscript/apps/garden-sage-botanical.png" alt="Garden Sage woodcut illustration" width="432" height="480" loading="lazy" decoding="async" style="max-height: 180px; width: auto;">
             </div>
-            <h3 class="card__title card__title--lg" translate="no">StationPing</h3>
-            <p class="card__body">Zero-server multi-PC AI agent intercom and desktop relay. Syncs over any cloud drive or LAN share with write-once Markdown logs, System Tray alerts, Phase Zero Secret Guard, and a built-in MCP server.</p>
+            <h3 class="card__title card__title--lg" translate="no">Garden Sage</h3>
+            <p class="card__body">A straightforward garden planner to track your raised beds, seed trays, planting timing, and crop health notes without account lock-in.</p>
             <p style="display:flex; gap: var(--space-3); flex-wrap:wrap; margin-top: var(--space-4);">
-              <a class="btn btn--primary" href="apps/station-ping/">Overview &amp; Specs
+              <a class="btn btn--primary" href="garden-sage.html">Overview &amp; Specs
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </p>
+          </article>
+
+          <article class="card card--manuscript">
+            <div class="card-plate-slot">
+              <img src="assets/manuscript/apps/pantry-panda-harvest.png" alt="Pantry Panda woodcut illustration" width="347" height="480" loading="lazy" decoding="async" style="max-height: 180px; width: auto;">
+            </div>
+            <h3 class="card__title card__title--lg" translate="no">Pantry Panda</h3>
+            <p class="card__body">Keep tabs on your kitchen, fridge, and pantry shelves, and see what meals you can make with what you already have.</p>
+            <p style="display:flex; gap: var(--space-3); flex-wrap:wrap; margin-top: var(--space-4);">
+              <a class="btn btn--primary" href="pantry-panda.html">Overview &amp; Specs
                 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
             </p>
           </article>
@@ -121,57 +130,32 @@
         </nav>
       </div>
     </section>
-
-    <!-- ============ COMPANION GAMES ============ -->
-    <section class="section section--alt" aria-labelledby="games-heading">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 class="section__title" id="games-heading">Original Games</h2>
-          <p class="section__lede">Playable browser builds—jump straight in.</p>
-        </div>
-        <div class="grid grid--2">
-
-          <a class="card card--interactive card--manuscript" href="games/fowl-play/">
-            <h3 class="card__title card__title--lg" translate="no">Fowl Play</h3>
-            <p class="card__body">Battle friends in the gritty, original fairy tales told to warn you why you don't stray off the path—across 17 folk-storybook wagons, 12 spline circuits, and 6 battle arenas.</p>
-            <span class="card__link">Play <span translate="no">Fowl Play</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-          </a>
-
-          <a class="card card--interactive card--manuscript" href="games/the-hook-and-skein/">
-            <h3 class="card__title card__title--lg" translate="no">The Hook and the Skein</h3>
-            <p class="card__body">6,500 years after the First Shearing. Walk Low Vale in a persistent survival RPG. Who are you, and what mark will you leave behind?</p>
-            <span class="card__link">Enter Low Vale <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-          </a>
-
-        </div>
-      </div>
-    </section>
   </main>
 
-  <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="site-footer__inner">
       <div>
         <div class="footer-brand footer-brand--crest">
           <img src="assets/crest-ink.png" alt="Burnt Thumb Works crest" width="760" height="680" loading="lazy" decoding="async">
         </div>
-        <p class="footer-blurb">Original games and zero-subscription desktop software — stewarded by <span translate="no">His Grace the Duke of Errol a Dude of Greenthumb Abbey</span>.</p>
+        <p class="footer-blurb">Original games and zero-subscription utility software — stewarded by <span translate="no">His Grace, The Duke of Errol, The Dude of Greenthumb Abbey</span>.</p>
       </div>
       <div class="footer-col">
         <h2 class="footer-col__h">Games</h2>
         <ul>
           <li><a href="games/">All Games</a></li>
           <li><a href="games/fowl-play/" translate="no">Fowl Play</a></li>
-          <li><a href="games/the-hook-and-skein/" translate="no">The Hook and the Skein</a></li>
+          <li><a href="games/the-hook-and-skein/" translate="no">The Last Watch</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h2 class="footer-col__h">Software &amp; Workshop</h2>
+        <h2 class="footer-col__h">Utilities &amp; Press</h2>
         <ul>
-          <li><a href="apps.html">All Software</a></li>
+          <li><a href="apps.html">All Utilities</a></li>
           <li><a href="apps/retromaster-3000/" translate="no">RetroMaster 3000</a></li>
-          <li><a href="apps/station-ping/" translate="no">StationPing</a></li>
-          <li><a href="https://greenthumbabbey.com/" target="_blank" rel="noopener">The Abbey Workshop &rarr;</a></li>
+          <li><a href="garden-sage.html" translate="no">Garden Sage</a></li>
+          <li><a href="pantry-panda.html" translate="no">Pantry Panda</a></li>
+          <li><a href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Greenthumb Abbey Press &rarr;</a></li>
         </ul>
       </div>
     </div>
