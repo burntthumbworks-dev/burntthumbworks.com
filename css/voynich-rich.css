@@ -268,17 +268,17 @@ html.codex-rich .btn--wax-seal:active {
 
 /* Secondary Button styling in Rich Codex */
 html.codex-rich .btn--secondary {
-  background: var(--surface-1);
-  border: 1px solid var(--border-strong);
-  color: var(--ink-800);
-  box-shadow: 0 1px 3px rgba(33, 26, 14, 0.08), inset 0 0 0 1px var(--surface-2);
+  background: var(--surface-2);
+  border: 1px solid var(--border-default);
+  color: var(--fg-strong);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35), inset 0 0 0 1px rgba(200, 162, 74, 0.12);
   min-height: 48px;
 }
 
 html.codex-rich .btn--secondary:hover {
-  border-color: var(--manuscript-gold, #9E741E);
-  color: var(--manuscript-rubric, #8F2D18);
-  background: var(--surface-2);
+  border-color: var(--manuscript-gold, #C8A24A);
+  color: var(--manuscript-gold, #C8A24A);
+  background: var(--surface-3);
 }
 
 /* 5. FOOTER MODE TOGGLE PILL */

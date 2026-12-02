@@ -34,41 +34,44 @@
   --pine-600:#2F5237; --pine-500:#3F7D55; --pine-tint:#DCE7D8;
   --slate-600:#3E5C66; --slate-500:#5E7C86; --slate-tint:#DCE6E9;
 
-  /* ===== SEMANTIC ROLES (LIGHT) ===== */
-  --bg-base:#F0E4C7;          /* warm parchment page */
-  --bg-shell:#EBDDBE;
-  --surface-1:#FBF4E1;        /* fresh-page card / panel */
-  --surface-2:#FDF9EE;        /* raised, lightest card */
-  --surface-3:#F4E9CF;        /* hover / inset */
-  --surface-sunken:#E9DBBC;
+  /* ===== SEMANTIC ROLES (HIGH-TECH GRIMOIRE: OBSIDIAN + GOLD + PARCHMENT PLATES) ===== */
+  --bg-base:#0D0F12;          /* deep obsidian codex ground */
+  --bg-shell:#14171C;         /* vellum-charcoal */
+  --surface-1:#14171C;        /* grimoire folio panel */
+  --surface-2:#1A1E24;        /* raised instrument surface */
+  --surface-3:#222730;        /* hover / inset */
+  --surface-sunken:#090B0E;
 
-  --fg-strong:var(--ink-900); /* headings */
-  --fg-1:var(--ink-800);      /* body */
-  --fg-2:var(--ink-600);      /* secondary */
-  --fg-3:var(--ink-500);      /* muted / metadata */
-  --fg-disabled:#A89472;
+  --parchment-panel:#EFE6D2;  /* warm parchment reading & artwork plate */
+  --parchment-ink:#181612;    /* dark ink on parchment plates */
 
-  --border-subtle:#E4D6B6;
-  --border-default:#D8C49C;
-  --border-strong:#C4AD82;
-  --border-focus:var(--ember-600);
+  --fg-strong:#F3EAD8;        /* illuminated headings */
+  --fg-1:#DED3BC;             /* body */
+  --fg-2:#B4A78F;             /* secondary */
+  --fg-3:#8A7E68;             /* muted / metadata */
+  --fg-disabled:#5C5446;
 
-  --accent:var(--ember-600);
-  --accent-hover:var(--ember-500);
-  --accent-press:var(--ember-700);
-  --accent-fg:#FBF1E2;
-  --accent-soft:var(--ember-tint);
-  --secondary:var(--brass-600);
+  --border-subtle:rgba(200,162,74,.18);
+  --border-default:rgba(200,162,74,.34);
+  --border-strong:rgba(200,162,74,.62);
+  --border-focus:#C8A24A;
 
-  --ink-green:var(--moss-600); /* crest-ink green — studio voice */
+  --accent:#9E2A2B;           /* rubric crimson */
+  --accent-hover:#B83435;
+  --accent-press:#7D1F20;
+  --accent-fg:#F5EEDF;
+  --accent-soft:rgba(158,42,43,.18);
+  --secondary:#C8A24A;        /* illuminated gold-leaf / oxidized brass */
 
-  --link:var(--ember-700);
-  --link-hover:var(--ember-600);
+  --ink-green:#52FF00;        /* subtle phosphor-emerald runic/status accent */
 
-  --success:var(--pine-500); --success-soft:var(--pine-tint);
-  --warning:var(--gold-600); --warning-soft:var(--gold-tint);
-  --danger:var(--rust-500);  --danger-soft:var(--rust-tint);
-  --info:var(--slate-600);   --info-soft:var(--slate-tint);
+  --link:#DEC073;
+  --link-hover:#F3EAD8;
+
+  --success:#52FF00; --success-soft:rgba(82,255,0,.10);
+  --warning:#C8A24A; --warning-soft:rgba(200,162,74,.14);
+  --danger:#C94A4B;  --danger-soft:rgba(158,42,43,.18);
+  --info:#7AA2B8;    --info-soft:rgba(122,162,184,.14);
 
   /* ===== TYPE ===== */
   --font-display:'IM Fell English SC', 'Cinzel', 'Trajan Pro', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', 'Source Han Serif SC', 'Noto Serif CJK SC', 'Songti SC', 'SimSun', 'Noto Serif Devanagari', 'Mangal', serif;
@@ -77,11 +80,11 @@
   --font-mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
   /* ===== MEDIEVAL MANUSCRIPT EXTENSIONS ===== */
-  --manuscript-rubric:#8F2D18;
-  --manuscript-gold:#9E741E;
-  --manuscript-vellum:#F7EEDB;
-  --manuscript-ink:#1C160E;
-  --manuscript-border:#C8B388;
+  --manuscript-rubric:#9E2A2B;
+  --manuscript-gold:#C8A24A;
+  --manuscript-vellum:#EFE6D2;
+  --manuscript-ink:#181612;
+  --manuscript-border:rgba(200,162,74,.45);
 
   --text-2xs:11px; --text-xs:12px; --text-sm:14px; --text-base:16px; --text-md:18px;
   --text-lg:20px; --text-xl:24px; --text-2xl:30px; --text-3xl:38px;
