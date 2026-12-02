@@ -1,0 +1,68 @@
+name: Sync Grimoire Projects
+
+on:
+  # Triggered immediately when an individual project repository pushes new developments
+  repository_dispatch:
+    types: [project-updated]
+
+  # Periodic safety-net sync every 6 hours
+  schedule:
+    - cron: "0 */6 * * *"
+
+  # Manual one-click sync from the GitHub Actions tab
+  workflow_dispatch:
+    inputs:
+      project_slug:
+        description: "Optional single project slug (e.g. fowl-play, retromaster-3000). Leave blank to sync all."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grimoire-project-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout burntthumbworks.com
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Sync allowed demos, video previews, and project ledger
+        env:
+          GH_SYNC_TOKEN: ${{ secrets.GH_SYNC_TOKEN }}
+        run: |
+          SLUG="${{ github.event.client_payload.project || github.event.inputs.project_slug }}"
+          if [ -n "$SLUG" ]; then
+            node scripts/sync-projects.mjs --only="$SLUG"
+          else
+            node scripts/sync-projects.mjs
+          fi
+
+      - name: Verify no installers or blocked binaries entered the public site
+        run: |
+          FOUND=$(find games apps assets data -type f \( -iname '*.exe' -o -iname '*.msi' -o -iname '*.dmg' -o -iname '*.apk' -o -iname '*.zip' -o -iname '*.7z' \) 2>/dev/null || true)
+          if [ -n "$FOUND" ]; then
+            echo "Blocked distributable binary detected: $FOUND"
+            exit 1
+          fi
+
+      - name: Commit and publish updated Grimoire ledger
+        run: |
+          git config user.name "burnt-thumb-sync[bot]"
+          git config user.email "actions@burntthumbworks.com"
+          git add data/projects.json assets/previews games apps
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git commit -m "chore(grimoire): sync project updates and previews"
+          git push origin HEAD:main

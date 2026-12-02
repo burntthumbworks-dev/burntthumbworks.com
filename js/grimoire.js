@@ -319,4 +319,149 @@
       el.textContent = addr;
     }
   }
+
+  // --------------------------------------------------------------------------
+  // 7. Automated Project Ledger & Media Hydration (/data/projects.json)
+  //    Reads static local JSON synced by GitHub Actions (zero external calls).
+  // --------------------------------------------------------------------------
+  var hasSyncTargets = document.querySelector(
+    "[data-project-stage], [data-project-stage-detail], [data-project-updated], [data-project-note], [data-project-slice-link], [data-project-video], [data-project-updates]"
+  );
+
+  if (hasSyncTargets && typeof window.fetch === "function") {
+    window.fetch("/data/projects.json", { cache: "no-cache" })
+      .then(function (res) {
+        if (!res.ok) return null;
+        return res.json();
+      })
+      .then(function (ledger) {
+        if (!ledger || !ledger.projects) return;
+        var projects = ledger.projects;
+
+        // Hydrate stage labels
+        var stageNodes = document.querySelectorAll("[data-project-stage]");
+        for (var s = 0; s < stageNodes.length; s++) {
+          var slugS = stageNodes[s].getAttribute("data-project-stage");
+          if (projects[slugS] && projects[slugS].stage) {
+            stageNodes[s].textContent = projects[slugS].stage;
+          }
+        }
+
+        // Hydrate detailed stage ledger rows
+        var detailNodes = document.querySelectorAll("[data-project-stage-detail]");
+        for (var d = 0; d < detailNodes.length; d++) {
+          var slugD = detailNodes[d].getAttribute("data-project-stage-detail");
+          if (projects[slugD] && projects[slugD].stageDetail) {
+            detailNodes[d].textContent = projects[slugD].stageDetail;
+          }
+        }
+
+        // Hydrate last-updated dates
+        var dateNodes = document.querySelectorAll("[data-project-updated]");
+        for (var dt = 0; dt < dateNodes.length; dt++) {
+          var slugDt = dateNodes[dt].getAttribute("data-project-updated");
+          if (projects[slugDt] && projects[slugDt].updatedAt) {
+            dateNodes[dt].textContent = projects[slugDt].updatedAt;
+          }
+        }
+
+        // Hydrate latest note text
+        var noteNodes = document.querySelectorAll("[data-project-note]");
+        for (var nt = 0; nt < noteNodes.length; nt++) {
+          var slugNt = noteNodes[nt].getAttribute("data-project-note");
+          if (projects[slugNt] && projects[slugNt].latestNote) {
+            noteNodes[nt].textContent = projects[slugNt].latestNote;
+          }
+        }
+
+        // Hydrate allowed live slice / demo links (respecting no-free-software policy)
+        var sliceLinks = document.querySelectorAll("[data-project-slice-link]");
+        for (var sl = 0; sl < sliceLinks.length; sl++) {
+          var link = sliceLinks[sl];
+          var slugSl = link.getAttribute("data-project-slice-link");
+          var projSl = projects[slugSl];
+          if (!projSl) continue;
+
+          if (!projSl.liveSliceUrl || projSl.distribution === "video-preview") {
+            link.hidden = true;
+            continue;
+          }
+
+          link.hidden = false;
+          link.setAttribute("href", projSl.liveSliceUrl);
+          if (/^https:\/\//i.test(projSl.liveSliceUrl)) {
+            link.setAttribute("target", "_blank");
+            link.setAttribute("rel", "noopener");
+          }
+          if (projSl.liveSliceLabel && link.getAttribute("data-sync-label") !== "keep") {
+            link.textContent = projSl.liveSliceLabel;
+          }
+        }
+
+        // Hydrate engraved Video Preview plates when an .mp4/.webm has been synced
+        var videoHosts = document.querySelectorAll("[data-project-video]");
+        for (var v = 0; v < videoHosts.length; v++) {
+          var host = videoHosts[v];
+          var slugV = host.getAttribute("data-project-video");
+          var projV = projects[slugV];
+          if (!projV || !projV.videoPreview) continue;
+
+          var vp = projV.videoPreview;
+          var capEl = host.querySelector("[data-video-caption]");
+          if (capEl && vp.caption) {
+            capEl.textContent = vp.caption;
+          }
+
+          if (vp.available && vp.src) {
+            var stageEl = host.querySelector(".preview-plate__stage");
+            if (stageEl) {
+              while (stageEl.firstChild) stageEl.removeChild(stageEl.firstChild);
+              var video = document.createElement("video");
+              video.className = "preview-plate__video";
+              video.controls = true;
+              video.playsInline = true;
+              video.preload = "metadata";
+              if (vp.poster) video.poster = vp.poster;
+              var source = document.createElement("source");
+              source.src = vp.src;
+              source.type = /\.webm$/i.test(vp.src) ? "video/webm" : "video/mp4";
+              video.appendChild(source);
+              stageEl.appendChild(video);
+            }
+          }
+        }
+
+        // Hydrate Recent Developments chronicle lists safely via DOM nodes
+        var updateLists = document.querySelectorAll("[data-project-updates]");
+        for (var u = 0; u < updateLists.length; u++) {
+          var list = updateLists[u];
+          var slugU = list.getAttribute("data-project-updates");
+          var projU = projects[slugU];
+          if (!projU || !Array.isArray(projU.recentUpdates) || projU.recentUpdates.length === 0) continue;
+
+          while (list.firstChild) list.removeChild(list.firstChild);
+          for (var idx = 0; idx < projU.recentUpdates.length; idx++) {
+            var entry = projU.recentUpdates[idx];
+            var li = document.createElement("li");
+            li.className = "dev-chronicle__item";
+
+            var dateSpan = document.createElement("span");
+            dateSpan.className = "dev-chronicle__date";
+            dateSpan.textContent = entry.date || "";
+
+            var textP = document.createElement("p");
+            textP.className = "dev-chronicle__text";
+            textP.textContent = entry.summary || "";
+
+            li.appendChild(dateSpan);
+            li.appendChild(textP);
+            list.appendChild(li);
+          }
+        }
+      })
+      .catch(function () {
+        /* Static HTML fallback remains intact */
+      });
+  }
 })();
+

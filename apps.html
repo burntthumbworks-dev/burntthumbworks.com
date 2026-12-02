@@ -1,4 +1,11 @@
 <!DOCTYPE html>
+<!--
+  BURNT THUMB WORKS — DESIGN & DISTRIBUTION PHILOSOPHY (Internal AI/Maintainer Note)
+  See /AGENTS.md. NEVER distribute standalone software/installers for free.
+  RetroMaster 3000 = Video Preview only.
+  Garden Sage & Pantry Panda = Video Preview + temporary live slice until online launch.
+  Auto-synced via /data/projects.json (.github/workflows/sync-projects.yml).
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -67,7 +74,7 @@
       <p class="toc-section-label">Works</p>
       <ul class="toc-list">
         <li><a class="toc-link" href="/games/fowl-play/"><span class="toc-link__num">I</span><span class="toc-link__name" translate="no">Fowl Play</span><span class="toc-link__meta">Combat Racer</span></a></li>
-        <li><a class="toc-link" href="/games/the-hook-and-skein/"><span class="toc-link__num">II</span><span class="toc-link__name" translate="no">The Last Watch</span><span class="toc-link__meta">Survival RPG</span></a></li>
+        <li><a class="toc-link" href="/games/the-hook-and-skein/"><span class="toc-link__num">II</span><span class="toc-link__name" translate="no">The Hook and the Skein</span><span class="toc-link__meta">Survival RPG</span></a></li>
         <li><a class="toc-link" href="/apps/retromaster-3000/"><span class="toc-link__num">III</span><span class="toc-link__name" translate="no">RetroMaster 3000</span><span class="toc-link__meta">LAN Console Hub</span></a></li>
         <li><a class="toc-link" href="/garden-sage.html"><span class="toc-link__num">IV</span><span class="toc-link__name" translate="no">Garden Sage</span><span class="toc-link__meta">Garden Planner</span></a></li>
         <li><a class="toc-link" href="/pantry-panda.html"><span class="toc-link__num">V</span><span class="toc-link__name" translate="no">Pantry Panda</span><span class="toc-link__meta">Kitchen Ledger</span></a></li>
@@ -103,12 +110,14 @@
               </p>
             </div>
             <dl class="spec-ledger">
+              <div class="spec-ledger__row"><dt>Showcase</dt><dd data-project-stage-detail="retromaster-3000">Video Preview · Showcase Only</dd></div>
               <div class="spec-ledger__row"><dt>Platforms</dt><dd>Windows PC, Fire TV &amp; Google TV over home LAN</dd></div>
               <div class="spec-ledger__row"><dt>Ownership</dt><dd>Bring your own legally owned ROMs, BIOS &amp; emulators ($0/month)</dd></div>
               <div class="spec-ledger__row"><dt>LAN Companion</dt><dd>Built-in Home Portal (<code>/portal</code>), offline QR codes &amp; wireless phone gamepad</dd></div>
             </dl>
             <div class="folio-actions">
-              <a class="tome-btn tome-btn--primary" href="/apps/retromaster-3000/">RetroMaster 3000 Page</a>
+              <a class="tome-btn tome-btn--primary" href="/apps/retromaster-3000/#video-preview">Video Preview</a>
+              <a class="tome-btn tome-btn--secondary" href="/apps/retromaster-3000/">RetroMaster 3000 Page</a>
             </div>
           </div>
 
@@ -151,12 +160,13 @@
               </p>
             </div>
             <dl class="spec-ledger">
+              <div class="spec-ledger__row"><dt>Showcase</dt><dd data-project-stage-detail="garden-sage">Video Preview · Live Slice Active Until Online Launch</dd></div>
               <div class="spec-ledger__row"><dt>Tracked Spaces</dt><dd>Raised beds, backyard rows, containers &amp; indoor seed trays</dd></div>
               <div class="spec-ledger__row"><dt>Seasonal Timing</dt><dd>Zone-aware frost dates, sowing windows &amp; harvest ledger</dd></div>
               <div class="spec-ledger__row"><dt>Mode</dt><dd>Offline-first client-side web slice</dd></div>
             </dl>
             <div class="folio-actions">
-              <a class="tome-btn tome-btn--primary" href="/apps/garden-sage/demo/">Open Live Slice</a>
+              <a class="tome-btn tome-btn--primary" href="/apps/garden-sage/demo/" data-project-slice-link="garden-sage">Open Live Slice</a>
               <a class="tome-btn tome-btn--secondary" href="/garden-sage.html">Garden Sage Page</a>
             </div>
           </div>
@@ -200,12 +210,13 @@
               </p>
             </div>
             <dl class="spec-ledger">
+              <div class="spec-ledger__row"><dt>Showcase</dt><dd data-project-stage-detail="pantry-panda">Video Preview · Live Slice Active Until Online Launch</dd></div>
               <div class="spec-ledger__row"><dt>Kitchen Zones</dt><dd>Pantry, refrigerator, freezer &amp; spice rack</dd></div>
               <div class="spec-ledger__row"><dt>Shopping Rhythms</dt><dd>Shop Like a European (fresh) · Shop Like a Prepper (staples)</dd></div>
               <div class="spec-ledger__row"><dt>Recipe Engine</dt><dd>Deterministic on-hand and one-item-away meal matching</dd></div>
             </dl>
             <div class="folio-actions">
-              <a class="tome-btn tome-btn--primary" href="/apps/pantry-panda/demo/">Open Live Slice</a>
+              <a class="tome-btn tome-btn--primary" href="/apps/pantry-panda/demo/" data-project-slice-link="pantry-panda">Open Live Slice</a>
               <a class="tome-btn tome-btn--secondary" href="/pantry-panda.html">Pantry Panda Page</a>
             </div>
           </div>
@@ -262,7 +273,7 @@
           <ul class="footer-links">
             <li><a href="/games/">All Games</a></li>
             <li><a href="/games/fowl-play/" translate="no">Fowl Play</a></li>
-            <li><a href="/games/the-hook-and-skein/" translate="no">The Last Watch</a></li>
+            <li><a href="/games/the-hook-and-skein/" translate="no">The Hook and the Skein</a></li>
           </ul>
         </div>
         <div>

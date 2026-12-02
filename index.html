@@ -1,4 +1,36 @@
 <!DOCTYPE html>
+<!--
+  ============================================================================
+  BURNT THUMB WORKS — DESIGN, DISTRIBUTION & AUTO-SYNC PHILOSOPHY
+  (Internal guidance for future AI assistants & maintainers. Never render visibly.)
+  Full constitution: /AGENTS.md | Sync registry: /scripts/sync-config.json
+  ============================================================================
+  1. NO FREE SOFTWARE GIVEAWAYS (STRICT):
+     - NEVER add downloadable installers (.exe, .msi, .dmg, .apk, .zip),
+       GitHub Releases download links, or standalone software giveaways.
+     - Games with playable browser demos wire ONLY to their browser demo:
+         * Fowl Play                -> Beta  (/games/fowl-play/play/)
+         * The Hook and the Skein   -> Alpha (/games/the-hook-and-skein/play/)
+         * Scarward (companion)     -> Alpha (/games/scarward/play/)
+       (Do NOT list "The Last Watch" until officially promoted.)
+     - Utilities & future software default to VIDEO PREVIEW ONLY:
+         * RetroMaster 3000 -> Video Preview only (zero installers/downloads).
+         * Garden Sage      -> Video Preview + temporary live slice until online.
+         * Pantry Panda     -> Video Preview + temporary live slice until online.
+  2. DIGITAL GRIMOIRE CONSTITUTION:
+     - Zero frameworks, zero external CDN dependencies (static HTML/CSS/vanilla JS).
+     - Palette: Obsidian #0D0C0A, Parchment #EAE1CE, Brass #C69C46, Rubric #9E2F1E.
+     - Never use 3-column SaaS card grids, pill badges, About pages, or AI hype.
+     - Stewarded strictly by "His Grace, The Duke of Errol, The Dude of Greenthumb Abbey".
+     - Wire direct Greenthumb Abbey links (https://greenthumbabbey.com/).
+     - Keep company crest (/assets/crest-mark.png) in header, raised 3D buttons,
+       continuous vertical left-alignment brass rules, and Latin footers.
+  3. AUTOMATED SYNC:
+     - GitHub Actions (.github/workflows/sync-projects.yml) syncs public-safe
+       manifests, video previews (/assets/previews/), and allowed browser slices
+       into /data/projects.json, hydrated locally by /js/grimoire.js.
+  ============================================================================
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -8,7 +40,7 @@
   <link rel="canonical" href="https://burntthumbworks.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Burnt Thumb Works — Digital Grimoire">
-  <meta property="og:description" content="Fowl Play, The Last Watch, RetroMaster 3000, Garden Sage, and Pantry Panda.">
+  <meta property="og:description" content="Fowl Play, The Hook and the Skein, RetroMaster 3000, Garden Sage, and Pantry Panda.">
   <meta property="og:url" content="https://burntthumbworks.com/">
   <meta property="og:site_name" content="Burnt Thumb Works">
   <meta name="theme-color" content="#0D0C0A">
@@ -104,7 +136,7 @@
         <li>
           <a class="toc-link" href="/games/the-hook-and-skein/">
             <span class="toc-link__num">II</span>
-            <span class="toc-link__name" translate="no">The Last Watch</span>
+            <span class="toc-link__name" translate="no">The Hook and the Skein</span>
             <span class="toc-link__meta">Survival RPG</span>
           </a>
         </li>
@@ -254,7 +286,7 @@
                 <path d="M18 7V24C18 27 16 29 13.5 29C11.5 29 10.5 27.2 12 25.8" stroke="#EAE1CE" stroke-width="1.6" stroke-linecap="round"/>
                 <circle cx="18" cy="12" r="2.4" fill="#9E2F1E"/>
               </svg>
-              <span translate="no">The Last Watch</span>
+              <span translate="no">The Hook and the Skein</span>
             </button>
             <button class="folio-tab" type="button" role="tab" id="tab-folio-iii" aria-controls="panel-folio-iii" aria-selected="false" tabindex="-1" data-folio-tab>
               <svg class="folio-tab__icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
@@ -306,13 +338,13 @@
                 </p>
               </div>
               <dl class="spec-ledger">
+                <div class="spec-ledger__row"><dt>Stage</dt><dd data-project-stage-detail="fowl-play">Beta · Playable Browser Demo</dd></div>
                 <div class="spec-ledger__row"><dt>Wagons &amp; Riders</dt><dd>17 folk-storybook wagons drawn by animal mounts</dd></div>
                 <div class="spec-ledger__row"><dt>Circuits &amp; Arenas</dt><dd>12 cursed spline circuits · 6 crenellated battle arenas</dd></div>
                 <div class="spec-ledger__row"><dt>Modes</dt><dd>Solo · 2P Split-Screen · Online rooms</dd></div>
-                <div class="spec-ledger__row"><dt>Controls</dt><dd>Keyboard, gamepad, and resizable mobile touch pads</dd></div>
               </dl>
               <div class="folio-actions">
-                <a class="tome-btn tome-btn--primary" href="/games/fowl-play/play/">Play in Browser</a>
+                <a class="tome-btn tome-btn--primary" href="/games/fowl-play/play/" data-project-slice-link="fowl-play">Play Beta</a>
                 <a class="tome-btn tome-btn--secondary" href="/games/fowl-play/">Fowl Play Page</a>
               </div>
             </div>
@@ -351,33 +383,33 @@
           </div>
         </article>
 
-        <!-- FOLIO II: THE LAST WATCH -->
+        <!-- FOLIO II: THE HOOK AND THE SKEIN -->
         <article class="folio-panel" id="panel-folio-ii" role="tabpanel" aria-labelledby="tab-folio-ii" data-folio-panel data-folio-slug="folio-ii" hidden>
           <div class="manuscript-spread">
             <div class="manuscript-leaf">
-              <h3 class="tome-h2" translate="no">The Last Watch</h3>
+              <h3 class="tome-h2" translate="no">The Hook and the Skein</h3>
               <p class="tome-subtitle">Set 6,500 years after the First Shearing in Low Vale—a persistent world that keeps tallies of every promise and debt.</p>
               <div class="manuscript-prose">
                 <p>
-                  <span class="drop-cap" aria-hidden="true">S</span>tep onto Low Vale's drowned roads beneath the Black Spine, not as a chosen hero, but as someone ordinary enough to be missed and stubborn enough to leave a trace.<button class="note-ref" type="button" data-note-target="lw-note-1" aria-expanded="false" aria-label="Read margin note on Saros 363">†</button> Within the world of <em>The Hook and the Skein</em> (Saros 363), every turn weighs Resolve, Burden, Memory, and Supplies against what the valley demands.
+                  <span class="drop-cap" aria-hidden="true">S</span>tep onto Low Vale's drowned roads beneath the Black Spine, not as a chosen hero, but as someone ordinary enough to be missed and stubborn enough to leave a trace.<button class="note-ref" type="button" data-note-target="lw-note-1" aria-expanded="false" aria-label="Read margin note on Saros 363">†</button> In Saros 363, every turn weighs Resolve, Burden, Memory, and Supplies against what the valley demands.
                 </p>
               </div>
               <dl class="spec-ledger">
+                <div class="spec-ledger__row"><dt>Stage</dt><dd data-project-stage-detail="the-hook-and-skein">Alpha · Playable Opening Chapter</dd></div>
                 <div class="spec-ledger__row"><dt>Chronicle</dt><dd>Saros 363 · 6,500 years after the First Shearing</dd></div>
                 <div class="spec-ledger__row"><dt>Setting</dt><dd>Low Vale, the drowned ford, and the Scar borderlands</dd></div>
-                <div class="spec-ledger__row"><dt>Archetypes</dt><dd>The Hand · The Ledger-keeper · The Quiet One</dd></div>
-                <div class="spec-ledger__row"><dt>Companion Watch</dt><dd>Borderland holding-circle defense in <a href="/games/scarward/" translate="no">Scarward</a></dd></div>
+                <div class="spec-ledger__row"><dt>Companion Slice</dt><dd>Borderland holding-circle defense in <a href="/games/scarward/" translate="no">Scarward</a></dd></div>
               </dl>
               <div class="folio-actions">
-                <a class="tome-btn tome-btn--primary" href="/games/the-hook-and-skein/play/">Play Opening Chapter</a>
-                <a class="tome-btn tome-btn--secondary" href="/games/the-hook-and-skein/">The Last Watch Page</a>
+                <a class="tome-btn tome-btn--primary" href="/games/the-hook-and-skein/play/" data-project-slice-link="the-hook-and-skein">Play Alpha</a>
+                <a class="tome-btn tome-btn--secondary" href="/games/the-hook-and-skein/">The Hook and the Skein Page</a>
               </div>
             </div>
 
-            <aside class="marginalia-rail" aria-label="The Last Watch sigil and marginalia">
+            <aside class="marginalia-rail" aria-label="The Hook and the Skein sigil and marginalia">
               <figure class="sigil-plate" style="margin:0;">
                 <!-- Custom SVG Sigil II: The Hook, The Skein & Saros Eclipse -->
-                <svg class="sigil-plate__svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="Sigil of The Last Watch: iron hook, wound skein, and Saros eclipse">
+                <svg class="sigil-plate__svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="Sigil of The Hook and the Skein: iron hook, wound skein, and Saros eclipse">
                   <circle cx="110" cy="110" r="94" stroke="#C69C46" stroke-width="1.2"/>
                   <!-- Saros 363 eclipse crescent -->
                   <circle cx="110" cy="78" r="34" stroke="#C69C46" stroke-width="1.15"/>
@@ -416,13 +448,14 @@
                 </p>
               </div>
               <dl class="spec-ledger">
+                <div class="spec-ledger__row"><dt>Showcase</dt><dd data-project-stage-detail="retromaster-3000">Video Preview · Showcase Only</dd></div>
                 <div class="spec-ledger__row"><dt>Targets</dt><dd>PC (Windows standalone), Fire TV, and Google TV</dd></div>
                 <div class="spec-ledger__row"><dt>Library Model</dt><dd>Bring your own legally owned ROMs, BIOS &amp; emulators</dd></div>
                 <div class="spec-ledger__row"><dt>LAN Features</dt><dd>Home Portal (<code>/portal</code>), offline QR pairing, wireless phone gamepad</dd></div>
-                <div class="spec-ledger__row"><dt>TV Deployment</dt><dd>Multi-drive auto-scanning &amp; Wi-Fi ADB APK push</dd></div>
               </dl>
               <div class="folio-actions">
-                <a class="tome-btn tome-btn--primary" href="/apps/retromaster-3000/">RetroMaster 3000 Page</a>
+                <a class="tome-btn tome-btn--primary" href="/apps/retromaster-3000/#video-preview">Video Preview</a>
+                <a class="tome-btn tome-btn--secondary" href="/apps/retromaster-3000/">RetroMaster 3000 Page</a>
               </div>
             </div>
 
@@ -471,13 +504,13 @@
                 </p>
               </div>
               <dl class="spec-ledger">
+                <div class="spec-ledger__row"><dt>Showcase</dt><dd data-project-stage-detail="garden-sage">Video Preview · Live Slice Active Until Online Launch</dd></div>
                 <div class="spec-ledger__row"><dt>Spaces</dt><dd>Raised beds, backyard rows, patio pots &amp; indoor seed trays</dd></div>
                 <div class="spec-ledger__row"><dt>Timing</dt><dd>Zone-aware frost windows and seasonal sowing schedules</dd></div>
                 <div class="spec-ledger__row"><dt>Field Notes</dt><dd>Plain-English crop checks and year-to-year harvest ledger</dd></div>
-                <div class="spec-ledger__row"><dt>Architecture</dt><dd>Offline-first in your browser · zero account lock-in</dd></div>
               </dl>
               <div class="folio-actions">
-                <a class="tome-btn tome-btn--primary" href="/apps/garden-sage/demo/">Open Live Slice</a>
+                <a class="tome-btn tome-btn--primary" href="/apps/garden-sage/demo/" data-project-slice-link="garden-sage">Open Live Slice</a>
                 <a class="tome-btn tome-btn--secondary" href="/garden-sage.html">Garden Sage Page</a>
               </div>
             </div>
@@ -526,13 +559,13 @@
                 </p>
               </div>
               <dl class="spec-ledger">
+                <div class="spec-ledger__row"><dt>Showcase</dt><dd data-project-stage-detail="pantry-panda">Video Preview · Live Slice Active Until Online Launch</dd></div>
                 <div class="spec-ledger__row"><dt>Inventory Zones</dt><dd>Pantry shelves, refrigerator, freezer &amp; spice rack</dd></div>
                 <div class="spec-ledger__row"><dt>Meal Matching</dt><dd>Deterministic recipes cookable tonight or with one pickup</dd></div>
                 <div class="spec-ledger__row"><dt>Dual Rhythm</dt><dd>Shop Like a European (fresh) or Shop Like a Prepper (staples)</dd></div>
-                <div class="spec-ledger__row"><dt>Architecture</dt><dd>Zero external network calls · local browser storage</dd></div>
               </dl>
               <div class="folio-actions">
-                <a class="tome-btn tome-btn--primary" href="/apps/pantry-panda/demo/">Open Live Slice</a>
+                <a class="tome-btn tome-btn--primary" href="/apps/pantry-panda/demo/" data-project-slice-link="pantry-panda">Open Live Slice</a>
                 <a class="tome-btn tome-btn--secondary" href="/pantry-panda.html">Pantry Panda Page</a>
               </div>
             </div>
@@ -590,11 +623,11 @@
             </svg>
             <div class="register-row__title-wrap">
               <h3 class="register-row__title" translate="no"><a href="/games/fowl-play/">Fowl Play</a></h3>
-              <span class="register-row__kind">Game · Combat Racer</span>
+              <span class="register-row__kind">Game · <span data-project-stage="fowl-play">Beta</span></span>
             </div>
             <p class="register-row__gloss">17 folk-storybook wagons, 12 circuits, 6 battle arenas—solo, split-screen, or online.</p>
             <div class="register-row__links">
-              <a class="register-link register-link--launch" href="/games/fowl-play/play/">Play Beta</a>
+              <a class="register-link register-link--launch" href="/games/fowl-play/play/" data-project-slice-link="fowl-play">Play Beta</a>
               <a class="register-link" href="/games/fowl-play/">Game Page</a>
             </div>
           </li>
@@ -608,12 +641,12 @@
               <circle cx="18" cy="12" r="2.2" fill="#9E2F1E"/>
             </svg>
             <div class="register-row__title-wrap">
-              <h3 class="register-row__title" translate="no"><a href="/games/the-hook-and-skein/">The Last Watch</a></h3>
-              <span class="register-row__kind">Game · Survival RPG (Saros 363)</span>
+              <h3 class="register-row__title" translate="no"><a href="/games/the-hook-and-skein/">The Hook and the Skein</a></h3>
+              <span class="register-row__kind">Game · <span data-project-stage="the-hook-and-skein">Alpha</span></span>
             </div>
-            <p class="register-row__gloss">6,500 years after the First Shearing in Low Vale—the world of <em>The Hook and the Skein</em>.</p>
+            <p class="register-row__gloss">Survival RPG set 6,500 years after the First Shearing in Low Vale beneath the Black Spine.</p>
             <div class="register-row__links">
-              <a class="register-link register-link--launch" href="/games/the-hook-and-skein/play/">Play Demo</a>
+              <a class="register-link register-link--launch" href="/games/the-hook-and-skein/play/" data-project-slice-link="the-hook-and-skein">Play Alpha</a>
               <a class="register-link" href="/games/the-hook-and-skein/">Game Page</a>
             </div>
           </li>
@@ -628,10 +661,11 @@
             </svg>
             <div class="register-row__title-wrap">
               <h3 class="register-row__title" translate="no"><a href="/apps/retromaster-3000/">RetroMaster 3000</a></h3>
-              <span class="register-row__kind">Utility · 3D Arcade &amp; LAN Hub</span>
+              <span class="register-row__kind">Utility · <span data-project-stage="retromaster-3000">Video Preview</span></span>
             </div>
             <p class="register-row__gloss">Self-hosted hub for PC, Fire TV &amp; Google TV—BYO ROMs/BIOS/emulators, $0/month, wireless gamepad, Home Portal.</p>
             <div class="register-row__links">
+              <a class="register-link register-link--launch" href="/apps/retromaster-3000/#video-preview">Preview</a>
               <a class="register-link" href="/apps/retromaster-3000/">App Page</a>
             </div>
           </li>
@@ -646,11 +680,11 @@
             </svg>
             <div class="register-row__title-wrap">
               <h3 class="register-row__title" translate="no"><a href="/garden-sage.html">Garden Sage</a></h3>
-              <span class="register-row__kind">Utility · Offline-First Planner</span>
+              <span class="register-row__kind">Utility · <span data-project-stage="garden-sage">Preview</span></span>
             </div>
             <p class="register-row__gloss">Straightforward offline-first planner for raised beds, seed trays, and planting schedules.</p>
             <div class="register-row__links">
-              <a class="register-link register-link--launch" href="/apps/garden-sage/demo/">Live Slice</a>
+              <a class="register-link register-link--launch" href="/apps/garden-sage/demo/" data-project-slice-link="garden-sage" data-sync-label="keep">Live Slice</a>
               <a class="register-link" href="/garden-sage.html">App Page</a>
             </div>
           </li>
@@ -666,11 +700,11 @@
             </svg>
             <div class="register-row__title-wrap">
               <h3 class="register-row__title" translate="no"><a href="/pantry-panda.html">Pantry Panda</a></h3>
-              <span class="register-row__kind">Utility · Kitchen Inventory</span>
+              <span class="register-row__kind">Utility · <span data-project-stage="pantry-panda">Preview</span></span>
             </div>
             <p class="register-row__gloss">Kitchen, fridge, and pantry tracker that shows what meals you can make from what you already have.</p>
             <div class="register-row__links">
-              <a class="register-link register-link--launch" href="/apps/pantry-panda/demo/">Live Slice</a>
+              <a class="register-link register-link--launch" href="/apps/pantry-panda/demo/" data-project-slice-link="pantry-panda" data-sync-label="keep">Live Slice</a>
               <a class="register-link" href="/pantry-panda.html">App Page</a>
             </div>
           </li>
@@ -696,7 +730,7 @@
           <ul class="footer-links">
             <li><a href="/games/">All Games</a></li>
             <li><a href="/games/fowl-play/" translate="no">Fowl Play</a></li>
-            <li><a href="/games/the-hook-and-skein/" translate="no">The Last Watch</a></li>
+            <li><a href="/games/the-hook-and-skein/" translate="no">The Hook and the Skein</a></li>
           </ul>
         </div>
         <div>

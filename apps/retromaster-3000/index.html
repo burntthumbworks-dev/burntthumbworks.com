@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!--
+  BURNT THUMB WORKS — DESIGN & DISTRIBUTION PHILOSOPHY (Internal AI/Maintainer Note)
+  See /AGENTS.md. RetroMaster 3000 = VIDEO PREVIEW ONLY.
+  NEVER link to Windows installers, executables, or GitHub Releases downloads.
+  Auto-synced via /data/projects.json (.github/workflows/sync-projects.yml).
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -67,7 +73,7 @@
       <p class="toc-section-label">Works</p>
       <ul class="toc-list">
         <li><a class="toc-link" href="/games/fowl-play/"><span class="toc-link__num">I</span><span class="toc-link__name" translate="no">Fowl Play</span><span class="toc-link__meta">Combat Racer</span></a></li>
-        <li><a class="toc-link" href="/games/the-hook-and-skein/"><span class="toc-link__num">II</span><span class="toc-link__name" translate="no">The Last Watch</span><span class="toc-link__meta">Survival RPG</span></a></li>
+        <li><a class="toc-link" href="/games/the-hook-and-skein/"><span class="toc-link__num">II</span><span class="toc-link__name" translate="no">The Hook and the Skein</span><span class="toc-link__meta">Survival RPG</span></a></li>
         <li><a class="toc-link" href="/apps/retromaster-3000/"><span class="toc-link__num">III</span><span class="toc-link__name" translate="no">RetroMaster 3000</span><span class="toc-link__meta">LAN Console Hub</span></a></li>
         <li><a class="toc-link" href="/garden-sage.html"><span class="toc-link__num">IV</span><span class="toc-link__name" translate="no">Garden Sage</span><span class="toc-link__meta">Garden Planner</span></a></li>
         <li><a class="toc-link" href="/pantry-panda.html"><span class="toc-link__num">V</span><span class="toc-link__name" translate="no">Pantry Panda</span><span class="toc-link__meta">Kitchen Ledger</span></a></li>
@@ -103,9 +109,28 @@
             </div>
 
             <div class="folio-actions">
-              <span class="tome-btn tome-btn--secondary" aria-disabled="true">Installer — Private Beta</span>
+              <a class="tome-btn tome-btn--primary" href="#video-preview">Video Preview</a>
               <a class="tome-btn tome-btn--secondary" href="/apps.html">All Utilities</a>
             </div>
+
+            <figure class="preview-plate" id="video-preview" data-project-video="retromaster-3000">
+              <div class="preview-plate__stage">
+                <img class="preview-plate__poster" src="/assets/apps/retromaster-3000-cover.png" alt="RetroMaster 3000 living-room 3D arcade hub preview artwork" loading="lazy" decoding="async">
+                <div class="preview-plate__veil">
+                  <svg class="preview-plate__sigil" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.3"/>
+                    <circle cx="24" cy="24" r="16" stroke="rgba(198,156,70,0.45)" stroke-width="0.9"/>
+                    <polygon points="20,16 33,24 20,32" fill="#9E2F1E" stroke="#EAE1CE" stroke-width="1.2"/>
+                  </svg>
+                  <p class="preview-plate__label">Video Preview Showcase</p>
+                  <p class="preview-plate__sub">Preview reel displays automatically here as new footage publishes from the studio repository.</p>
+                </div>
+              </div>
+              <figcaption class="preview-plate__caption">
+                <span data-video-caption>RetroMaster 3000 — 3D Console Hub &amp; LAN Home Portal Reel</span>
+                <span data-project-stage="retromaster-3000">Video Preview</span>
+              </figcaption>
+            </figure>
 
             <hr class="brass-rule">
 
@@ -145,6 +170,15 @@
                 <div class="manuscript-list__body"><strong>Pair Living-Room Devices.</strong> Scan the offline QR code to open the Home Portal or wireless phone gamepad over LAN, or push the companion APK to Fire TV and Google TV over Wi-Fi ADB.</div>
               </li>
             </ol>
+
+            <hr class="brass-rule">
+            <h2 class="tome-h3" style="margin-top:0;">Recent Developments</h2>
+            <ul class="dev-chronicle" data-project-updates="retromaster-3000">
+              <li class="dev-chronicle__item">
+                <span class="dev-chronicle__date">2026-12-02</span>
+                <p class="dev-chronicle__text">Folio configured for automated video preview and development ledger updates.</p>
+              </li>
+            </ul>
           </div>
 
           <aside class="marginalia-rail" aria-label="RetroMaster 3000 sigil and legal ledger">
@@ -168,6 +202,8 @@
             </figure>
 
             <dl class="spec-ledger" style="margin-top:0;">
+              <div class="spec-ledger__row"><dt>Showcase</dt><dd data-project-stage-detail="retromaster-3000">Video Preview · Showcase Only</dd></div>
+              <div class="spec-ledger__row"><dt>Updated</dt><dd data-project-updated="retromaster-3000">2026-12-02</dd></div>
               <div class="spec-ledger__row"><dt>Targets</dt><dd>PC · Fire TV · Google TV</dd></div>
               <div class="spec-ledger__row"><dt>Ongoing Cost</dt><dd>$0/month · runs locally</dd></div>
               <div class="spec-ledger__row"><dt>LAN Routes</dt><dd><code>/portal</code> · <code>/controller</code> · <code>/api/qr</code></dd></div>
@@ -183,7 +219,7 @@
         </div>
 
         <nav class="folio-nav-footer" aria-label="Folio navigation">
-          <a class="folio-nav-link" href="/games/the-hook-and-skein/">← Prev: The Last Watch</a>
+          <a class="folio-nav-link" href="/games/the-hook-and-skein/">← Prev: The Hook and the Skein</a>
           <a class="folio-nav-link" href="/garden-sage.html">Next: Garden Sage →</a>
         </nav>
       </section>
@@ -206,7 +242,7 @@
           <ul class="footer-links">
             <li><a href="/games/">All Games</a></li>
             <li><a href="/games/fowl-play/" translate="no">Fowl Play</a></li>
-            <li><a href="/games/the-hook-and-skein/" translate="no">The Last Watch</a></li>
+            <li><a href="/games/the-hook-and-skein/" translate="no">The Hook and the Skein</a></li>
           </ul>
         </div>
         <div>

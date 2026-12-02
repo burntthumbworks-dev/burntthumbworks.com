@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "syncedAt": "2026-12-02T00:00:00Z",
+  "projects": {
+    "fowl-play": {
+      "slug": "fowl-play",
+      "title": "Fowl Play",
+      "category": "game",
+      "stage": "Beta",
+      "stageDetail": "Beta · Playable Browser Demo",
+      "distribution": "playable-demo",
+      "version": "Beta",
+      "updatedAt": "2026-12-02",
+      "liveSliceUrl": "/games/fowl-play/play/",
+      "liveSliceLabel": "Play Beta",
+      "pageUrl": "/games/fowl-play/",
+      "videoPreview": {
+        "available": false,
+        "src": "/assets/previews/fowl-play-preview.mp4",
+        "poster": "/assets/manuscript/games/fowl-play-steed.png",
+        "caption": "Fowl Play — Beta Gameplay Preview"
+      },
+      "latestNote": "17 folk-storybook wagons, 12 spline circuits, and 6 battle arenas playable now in the browser beta.",
+      "recentUpdates": [
+        {
+          "date": "2026-12-02",
+          "summary": "Public browser Beta wired directly into the Digital Grimoire for automated build updates."
+        },
+        {
+          "date": "2026-11-18",
+          "summary": "12 technical spline circuits, 6 crenellated battle arenas, and 16 folklore tricks live for solo, split-screen, and online play."
+        }
+      ]
+    },
+    "the-hook-and-skein": {
+      "slug": "the-hook-and-skein",
+      "title": "The Hook and the Skein",
+      "category": "game",
+      "stage": "Alpha",
+      "stageDetail": "Alpha · Playable Opening Chapter",
+      "distribution": "playable-demo",
+      "version": "Alpha",
+      "updatedAt": "2026-12-02",
+      "liveSliceUrl": "/games/the-hook-and-skein/play/",
+      "liveSliceLabel": "Play Alpha",
+      "pageUrl": "/games/the-hook-and-skein/",
+      "videoPreview": {
+        "available": false,
+        "src": "/assets/previews/the-hook-and-skein-preview.mp4",
+        "poster": "/assets/manuscript/games/hook-and-skein-weaver.png",
+        "caption": "The Hook and the Skein — Alpha Preview"
+      },
+      "latestNote": "Playable Low Vale opening chapter (Saros 363) in active Alpha, paired with the Scarward borderland watch.",
+      "recentUpdates": [
+        {
+          "date": "2026-12-02",
+          "summary": "Flagship Alpha slice wired to automated repository updates on the Digital Grimoire."
+        },
+        {
+          "date": "2026-11-20",
+          "summary": "Persistent browser tally tracking for Resolve, Burden, Memory, and Supplies across Low Vale's drowned roads."
+        }
+      ]
+    },
+    "scarward": {
+      "slug": "scarward",
+      "title": "Scarward",
+      "category": "game",
+      "stage": "Alpha",
+      "stageDetail": "Alpha · Playable Borderland Watch",
+      "distribution": "playable-demo",
+      "version": "Alpha",
+      "updatedAt": "2026-12-02",
+      "liveSliceUrl": "/games/scarward/play/",
+      "liveSliceLabel": "Play Alpha",
+      "pageUrl": "/games/scarward/",
+      "videoPreview": {
+        "available": false,
+        "src": "/assets/previews/scarward-preview.mp4",
+        "poster": "/assets/manuscript/games/scarward-vrakoni-beast.png",
+        "caption": "Scarward — Holding-Circle Watch Preview"
+      },
+      "latestNote": "5-wave Standard Watch and 10-wave Deep Watch playable in browser with the Rust Dial and twin order disciplines.",
+      "recentUpdates": [
+        {
+          "date": "2026-12-02",
+          "summary": "Companion Alpha watch wired into the automated Grimoire build feed."
+        }
+      ]
+    },
+    "retromaster-3000": {
+      "slug": "retromaster-3000",
+      "title": "RetroMaster 3000",
+      "category": "utility",
+      "stage": "Video Preview",
+      "stageDetail": "Video Preview · Showcase Only",
+      "distribution": "video-preview",
+      "version": "Preview",
+      "updatedAt": "2026-12-02",
+      "liveSliceUrl": null,
+      "liveSliceLabel": null,
+      "pageUrl": "/apps/retromaster-3000/",
+      "videoPreview": {
+        "available": false,
+        "src": "/assets/previews/retromaster-3000-preview.mp4",
+        "poster": "/assets/apps/retromaster-3000-cover.png",
+        "caption": "RetroMaster 3000 — 3D Console Hub & LAN Home Portal Reel"
+      },
+      "latestNote": "Showcased via video preview only. Self-hosted 3D arcade hub for PC, Fire TV, and Google TV over home LAN.",
+      "recentUpdates": [
+        {
+          "date": "2026-12-02",
+          "summary": "Folio configured for automated video preview and development ledger updates (no public installer distribution)."
+        },
+        {
+          "date": "2026-11-14",
+          "summary": "Offline ISO-18004 QR pairing, Home Portal (/portal), wireless phone gamepad (/controller), and Wi-Fi ADB TV push."
+        }
+      ]
+    },
+    "garden-sage": {
+      "slug": "garden-sage",
+      "title": "Garden Sage",
+      "category": "utility",
+      "stage": "Preview",
+      "stageDetail": "Video Preview · Live Slice Active Until Online Launch",
+      "distribution": "video-preview-and-live-slice",
+      "version": "Preview",
+      "updatedAt": "2026-12-02",
+      "liveSliceUrl": "/apps/garden-sage/demo/",
+      "liveSliceLabel": "Open Live Slice",
+      "pageUrl": "/garden-sage.html",
+      "videoPreview": {
+        "available": false,
+        "src": "/assets/previews/garden-sage-preview.mp4",
+        "poster": "/assets/manuscript/apps/garden-sage-flora.png",
+        "caption": "Garden Sage — Raised Beds, Seed Trays & Frost Window Preview"
+      },
+      "latestNote": "Video preview slot ready alongside the temporary live web slice while the hosted online edition is prepared.",
+      "recentUpdates": [
+        {
+          "date": "2026-12-02",
+          "summary": "Wired for automated preview video, live-slice refresh, and online launch URL switchover."
+        },
+        {
+          "date": "2026-11-10",
+          "summary": "Zone-aware frost timing, raised-bed and seed-tray tracking, and plain-English crop diagnostics."
+        }
+      ]
+    },
+    "pantry-panda": {
+      "slug": "pantry-panda",
+      "title": "Pantry Panda",
+      "category": "utility",
+      "stage": "Preview",
+      "stageDetail": "Video Preview · Live Slice Active Until Online Launch",
+      "distribution": "video-preview-and-live-slice",
+      "version": "Preview",
+      "updatedAt": "2026-12-02",
+      "liveSliceUrl": "/apps/pantry-panda/demo/",
+      "liveSliceLabel": "Open Live Slice",
+      "pageUrl": "/pantry-panda.html",
+      "videoPreview": {
+        "available": false,
+        "src": "/assets/previews/pantry-panda-preview.mp4",
+        "poster": "/assets/manuscript/apps/pantry-panda-guardian.png",
+        "caption": "Pantry Panda — Kitchen Larder & Meal Matching Preview"
+      },
+      "latestNote": "Video preview slot ready alongside the temporary live web slice while the hosted online edition is prepared.",
+      "recentUpdates": [
+        {
+          "date": "2026-12-02",
+          "summary": "Wired for automated preview video, live-slice refresh, and online launch URL switchover."
+        },
+        {
+          "date": "2026-11-10",
+          "summary": "Dual European (fresh) and Prepper (staples) rhythms with deterministic on-hand meal matching."
+        }
+      ]
+    }
+  }
+}

@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!--
+  BURNT THUMB WORKS — DESIGN & DISTRIBUTION PHILOSOPHY (Internal AI/Maintainer Note)
+  See /AGENTS.md. Pantry Panda = Video Preview + temporary live slice until hosted online launch.
+  NEVER distribute standalone software/installers for free.
+  Auto-synced via /data/projects.json (.github/workflows/sync-projects.yml).
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -67,7 +73,7 @@
       <p class="toc-section-label">Works</p>
       <ul class="toc-list">
         <li><a class="toc-link" href="/games/fowl-play/"><span class="toc-link__num">I</span><span class="toc-link__name" translate="no">Fowl Play</span><span class="toc-link__meta">Combat Racer</span></a></li>
-        <li><a class="toc-link" href="/games/the-hook-and-skein/"><span class="toc-link__num">II</span><span class="toc-link__name" translate="no">The Last Watch</span><span class="toc-link__meta">Survival RPG</span></a></li>
+        <li><a class="toc-link" href="/games/the-hook-and-skein/"><span class="toc-link__num">II</span><span class="toc-link__name" translate="no">The Hook and the Skein</span><span class="toc-link__meta">Survival RPG</span></a></li>
         <li><a class="toc-link" href="/apps/retromaster-3000/"><span class="toc-link__num">III</span><span class="toc-link__name" translate="no">RetroMaster 3000</span><span class="toc-link__meta">LAN Console Hub</span></a></li>
         <li><a class="toc-link" href="/garden-sage.html"><span class="toc-link__num">IV</span><span class="toc-link__name" translate="no">Garden Sage</span><span class="toc-link__meta">Garden Planner</span></a></li>
         <li><a class="toc-link" href="/pantry-panda.html"><span class="toc-link__num">V</span><span class="toc-link__name" translate="no">Pantry Panda</span><span class="toc-link__meta">Kitchen Ledger</span></a></li>
@@ -103,9 +109,29 @@
             </div>
 
             <div class="folio-actions">
-              <a class="tome-btn tome-btn--primary" href="/apps/pantry-panda/demo/">Open Live Slice</a>
-              <a class="tome-btn tome-btn--secondary" href="/apps.html">All Utilities</a>
+              <a class="tome-btn tome-btn--primary" href="/apps/pantry-panda/demo/" data-project-slice-link="pantry-panda">Open Live Slice</a>
+              <a class="tome-btn tome-btn--secondary" href="#video-preview">Video Preview</a>
+              <a class="tome-btn tome-btn--quiet" href="/apps.html">All Utilities</a>
             </div>
+
+            <figure class="preview-plate" id="video-preview" data-project-video="pantry-panda">
+              <div class="preview-plate__stage">
+                <img class="preview-plate__poster" src="/assets/manuscript/apps/pantry-panda-guardian.png" alt="Pantry Panda larder preview artwork" loading="lazy" decoding="async">
+                <div class="preview-plate__veil">
+                  <svg class="preview-plate__sigil" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.3"/>
+                    <circle cx="24" cy="24" r="16" stroke="rgba(198,156,70,0.45)" stroke-width="0.9"/>
+                    <polygon points="20,16 33,24 20,32" fill="#9E2F1E" stroke="#EAE1CE" stroke-width="1.2"/>
+                  </svg>
+                  <p class="preview-plate__label">Video Preview Showcase</p>
+                  <p class="preview-plate__sub">Walkthrough video appears automatically here as preview footage publishes; try the live browser slice above in the meantime.</p>
+                </div>
+              </div>
+              <figcaption class="preview-plate__caption">
+                <span data-video-caption>Pantry Panda — Kitchen Larder &amp; Meal Matching Preview</span>
+                <span data-project-stage="pantry-panda">Preview</span>
+              </figcaption>
+            </figure>
 
             <hr class="brass-rule">
 
@@ -139,6 +165,15 @@
                 <div class="manuscript-list__body"><strong>Restock Straight to the Shelf.</strong> Build a grocery list from low staples and check items directly back into inventory after unloading bags.</div>
               </li>
             </ol>
+
+            <hr class="brass-rule">
+            <h2 class="tome-h3" style="margin-top:0;">Recent Developments</h2>
+            <ul class="dev-chronicle" data-project-updates="pantry-panda">
+              <li class="dev-chronicle__item">
+                <span class="dev-chronicle__date">2026-12-02</span>
+                <p class="dev-chronicle__text">Wired for automated preview video, live-slice refresh, and online launch URL switchover.</p>
+              </li>
+            </ul>
           </div>
 
           <aside class="marginalia-rail" aria-label="Pantry Panda sigil and specification ledger">
@@ -163,6 +198,8 @@
             </figure>
 
             <dl class="spec-ledger" style="margin-top:0;">
+              <div class="spec-ledger__row"><dt>Showcase</dt><dd data-project-stage-detail="pantry-panda">Video Preview · Live Slice Active Until Online Launch</dd></div>
+              <div class="spec-ledger__row"><dt>Updated</dt><dd data-project-updated="pantry-panda">2026-12-02</dd></div>
               <div class="spec-ledger__row"><dt>Discipline</dt><dd>Kitchen &amp; larder inventory</dd></div>
               <div class="spec-ledger__row"><dt>Zones</dt><dd>Pantry · Fridge · Freezer · Spices</dd></div>
               <div class="spec-ledger__row"><dt>Modes</dt><dd>European (fresh) &amp; Prepper (staples)</dd></div>
@@ -201,7 +238,7 @@
           <ul class="footer-links">
             <li><a href="/games/">All Games</a></li>
             <li><a href="/games/fowl-play/" translate="no">Fowl Play</a></li>
-            <li><a href="/games/the-hook-and-skein/" translate="no">The Last Watch</a></li>
+            <li><a href="/games/the-hook-and-skein/" translate="no">The Hook and the Skein</a></li>
           </ul>
         </div>
         <div>
