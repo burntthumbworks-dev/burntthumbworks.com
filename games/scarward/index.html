@@ -3,186 +3,193 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Scarward — Burnt Thumb Works</title>
-  <meta name="description" content="Set in the world of The Hook and the Skein. Hold the Scar borderlands against Vrakoni and Hooked Ones, guard the holding circles as the Rust rises, and carry Order discipline across watches.">
+  <title>Scarward | Burnt Thumb Works</title>
+  <meta name="description" content="Scarward — Borderland holding-circle watch set in the world of The Last Watch and The Hook and the Skein by Burnt Thumb Works.">
   <link rel="canonical" href="https://burntthumbworks.com/games/scarward/">
-  <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Scarward — Burnt Thumb Works">
-  <meta property="og:description" content="Set in the world of The Hook and the Skein. Hold the Scar borderlands against Vrakoni and Hooked Ones while managing the holding circles and rising Rust.">
+  <meta property="og:description" content="Hold the Scar borderlands against Vrakoni and Hooked Ones while guarding the holding-circle as the Rust rises.">
   <meta property="og:url" content="https://burntthumbworks.com/games/scarward/">
   <meta property="og:site_name" content="Burnt Thumb Works">
-  <meta name="theme-color" content="#F0E4C7">
-  <link rel="icon" href="../../assets/crest-mark.png" type="image/png">
-  <!-- Adaptive Codex Loader -->
-  <script src="../../js/codex-loader.js"></script>
-
-  <link rel="stylesheet" href="../../css/tokens.css">
-  <link rel="stylesheet" href="../../css/components.css">
-  <link rel="stylesheet" href="../../css/site.css">
-  <link rel="stylesheet" href="../../css/manuscript.css">
-  <link rel="stylesheet" href="../../css/hook-and-skein.css">
+  <meta name="theme-color" content="#0D0C0A">
+  <link rel="icon" href="/assets/crest-mark.png" type="image/png">
+  <link rel="stylesheet" href="/css/grimoire.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to manuscript</a>
 
-  <header class="site-header site-header--codex">
-    <div class="site-header__inner">
-      <a class="brand" href="../../index.html" aria-label="Burnt Thumb Works — home">
-        <img class="brand__mark" src="../../assets/crest-mark.png" alt="" width="44" height="44">
-        <span class="brand__name" translate="no">Burnt Thumb Works</span>
+  <header class="grimoire-header">
+    <div class="grimoire-header__inner">
+      <a class="grimoire-brand" href="/index.html" aria-label="Burnt Thumb Works — Grimoire">
+        <img class="grimoire-brand__logo" src="/assets/crest-mark.png" alt="" width="40" height="40" decoding="async">
+        <span class="grimoire-brand__name" translate="no">Burnt Thumb Works</span>
       </a>
-      <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
-        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
-      </button>
-      <nav class="nav" id="primary-nav" aria-label="Navigation">
-        <div class="ribbon-nav">
-          <a class="ribbon-tab" href="../../index.html">Home</a>
-          <a class="ribbon-tab ribbon-tab--active" href="../" aria-current="page">Games</a>
-          <a class="ribbon-tab" href="../../apps.html">Apps</a>
-        </div>
+
+      <nav class="grimoire-nav" id="grimoire-nav" aria-label="Primary navigation">
+        <a class="grimoire-nav__link" href="/index.html">Grimoire</a>
+        <a class="grimoire-nav__link" href="/games/" aria-current="page">Games</a>
+        <a class="grimoire-nav__link" href="/apps.html">Utilities</a>
       </nav>
+
+      <div class="grimoire-header__action">
+        <button class="index-trigger" type="button" data-toc-open aria-haspopup="dialog" aria-expanded="false" aria-controls="folio-index-drawer">
+          <svg class="index-trigger__glyph" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="15" height="15" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="6.5" y1="2.5" x2="6.5" y2="17.5" stroke="currentColor" stroke-width="1.1"/>
+            <line x1="9.5" y1="7" x2="14.5" y2="7" stroke="currentColor" stroke-width="1.1"/>
+            <line x1="9.5" y1="10" x2="14.5" y2="10" stroke="currentColor" stroke-width="1.1"/>
+            <line x1="9.5" y1="13" x2="13" y2="13" stroke="currentColor" stroke-width="1.1"/>
+          </svg>
+          <span class="index-trigger__label">Index</span>
+        </button>
+        <button class="mobile-nav-btn" type="button" data-mobile-nav-toggle aria-label="Open navigation" aria-controls="grimoire-nav" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <line x1="3" y1="5.5" x2="17" y2="5.5" stroke="currentColor" stroke-width="1.4"/>
+            <line x1="3" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="1.4"/>
+            <line x1="3" y1="14.5" x2="17" y2="14.5" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="main">
-    <!-- HAS world hero — design-system treatment, scoped to .has-world -->
-    <section class="has-world" aria-label="Scarward">
-      <div class="has-world__inner">
-        <div class="studio-hero-split">
-          <div>
-            <nav class="breadcrumb" aria-label="Breadcrumb" style="margin-bottom:18px;"><a href="../../index.html">Home</a> <span>/</span> <a href="../">Games</a> <span>/</span> <span translate="no">Scarward</span></nav>
-            <span class="has-mark" aria-hidden="true"><svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M76.5 41.5 A29 29 0 1 1 59.5 18"/><path d="M70 36 l7.5 -4.5" stroke-width="3.2"/><path d="M64.5 29 l7.5 -4.5" stroke-width="3.2"/><path d="M48 73 C48 86 45 93 35 93 C26 93 22 84 28 78"/><path d="M28 78 q3 6 9 5" stroke-width="4"/></g></svg></span>
-            <h1 class="has-title" translate="no">Scarward</h1>
-            <p class="has-lede">Set in the world of <span translate="no">The Hook and the Skein</span>. Hold the Scar borderlands against Vrakoni and Hooked Ones, guard the holding circles as the Rust rises, and carry your Order's discipline across every watch.</p>
-            <div class="has-actions">
-              <a class="has-btn has-btn--primary" href="./play/">Take the Watch
-                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-              <a class="has-btn" href="../the-hook-and-skein/" translate="no">The Hook and the Skein</a>
-              <a class="has-btn" href="../">All games</a>
+  <div class="toc-backdrop" id="folio-index-drawer" hidden>
+    <aside class="toc-drawer" role="dialog" aria-modal="true" aria-labelledby="toc-title">
+      <div class="toc-drawer__head">
+        <h2 class="toc-drawer__title" id="toc-title">Index</h2>
+        <button class="toc-close" type="button" data-toc-close aria-label="Close Index">Close</button>
+      </div>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="/index.html"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><rect x="3" y="2.5" width="14" height="15" stroke="currentColor" stroke-width="1.2"/><line x1="6.5" y1="2.5" x2="6.5" y2="17.5" stroke="currentColor" stroke-width="1.1"/></svg></span><span class="toc-link__name">Grimoire</span><span class="toc-link__meta">Home</span></a></li>
+        <li><a class="toc-link" href="/games/"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.2"/><polygon points="10,6 13,10 10,14 7,10" fill="#9E2F1E" stroke="#EAE1CE" stroke-width="0.9"/></svg></span><span class="toc-link__name">Games</span><span class="toc-link__meta">2 Works</span></a></li>
+        <li><a class="toc-link" href="/apps.html"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><polygon points="6.5,2.5 13.5,2.5 17.5,6.5 17.5,13.5 13.5,17.5 6.5,17.5 2.5,13.5 2.5,6.5" stroke="currentColor" stroke-width="1.2"/><circle cx="10" cy="10" r="2.5" fill="#9E2F1E"/></svg></span><span class="toc-link__name">Utilities</span><span class="toc-link__meta">3 Works</span></a></li>
+      </ul>
+      <p class="toc-section-label">Works</p>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="/games/fowl-play/"><span class="toc-link__num">I</span><span class="toc-link__name" translate="no">Fowl Play</span><span class="toc-link__meta">Combat Racer</span></a></li>
+        <li><a class="toc-link" href="/games/the-hook-and-skein/"><span class="toc-link__num">II</span><span class="toc-link__name" translate="no">The Last Watch</span><span class="toc-link__meta">Survival RPG</span></a></li>
+        <li><a class="toc-link" href="/apps/retromaster-3000/"><span class="toc-link__num">III</span><span class="toc-link__name" translate="no">RetroMaster 3000</span><span class="toc-link__meta">LAN Console Hub</span></a></li>
+        <li><a class="toc-link" href="/garden-sage.html"><span class="toc-link__num">IV</span><span class="toc-link__name" translate="no">Garden Sage</span><span class="toc-link__meta">Garden Planner</span></a></li>
+        <li><a class="toc-link" href="/pantry-panda.html"><span class="toc-link__num">V</span><span class="toc-link__name" translate="no">Pantry Panda</span><span class="toc-link__meta">Kitchen Ledger</span></a></li>
+      </ul>
+      <p class="toc-section-label">Stewardship</p>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="https://greenthumbabbey.com/" target="_blank" rel="noopener"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><path d="M4 17V9A6 6 0 0 1 16 9V17" stroke="currentColor" stroke-width="1.2"/><line x1="2.5" y1="17" x2="17.5" y2="17" stroke="currentColor" stroke-width="1.2"/><circle cx="10" cy="9.5" r="2" fill="#9E2F1E"/></svg></span><span class="toc-link__name" translate="no">Greenthumb Abbey</span><span class="toc-link__meta">Visit ↗</span></a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <main id="main" class="grimoire-main">
+    <div class="tome-shell tome-page">
+
+      <section class="folio-frame" aria-labelledby="sw-title">
+        <nav class="breadcrumb-line" aria-label="Breadcrumb">
+          <a href="/index.html">Grimoire</a>
+          <span aria-hidden="true">/</span>
+          <a href="/games/">Games</a>
+          <span aria-hidden="true">/</span>
+          <a href="/games/the-hook-and-skein/" translate="no">The Last Watch</a>
+          <span aria-hidden="true">/</span>
+          <span translate="no">Scarward</span>
+        </nav>
+
+        <div class="manuscript-spread">
+          <div class="manuscript-leaf">
+            <h1 class="tome-h1" id="sw-title" translate="no">Scarward</h1>
+            <p class="tome-subtitle">Hold the Scar borderlands against Vrakoni and Hooked Ones while a Joined-Hands holding-circle strains to seal an open breach.</p>
+
+            <div class="manuscript-prose">
+              <p>
+                <span class="drop-cap" aria-hidden="true">A</span>long the Scar borderlands—Cut territory where the world's seam wears thin—you stand between an open breach and the holding-circle.<button class="note-ref" type="button" data-note-target="sw-scholium-1" aria-expanded="false" aria-label="Read margin note on the Rust dial">†</button> Lay containment wards between waves, sever the handler's command-link over Vrakoni packs, and survive a 5-wave Standard Watch or 10-wave Deep Watch without letting the rising Rust claim you.
+              </p>
+            </div>
+
+            <div class="folio-actions">
+              <a class="tome-btn tome-btn--primary" href="./play/">Take the Watch</a>
+              <a class="tome-btn tome-btn--secondary" href="/games/the-hook-and-skein/">The Last Watch Page</a>
+            </div>
+
+            <hr class="brass-rule">
+
+            <div class="dual-columns" aria-label="Order disciplines">
+              <div class="dual-columns__col">
+                <h2 class="tome-h3" style="margin-top:0;">Joined Hands — Holder</h2>
+                <p class="manuscript-prose" style="font-size:0.98rem;">Spool-drawn wards, barriers, and slows that steady the holding-circle and speed containment with measured strain on the caster.</p>
+              </div>
+              <div class="dual-columns__col">
+                <h2 class="tome-h3" style="margin-top:0;">Clenched Fist — Mender</h2>
+                <p class="manuscript-prose" style="font-size:0.98rem;">Heavy Tension strikes paired with mending—capable of patching circle integrity and bleeding off accumulated Rust when Vrakoni press close.</p>
+              </div>
             </div>
           </div>
-          <div class="studio-hero-plate-wrap">
-            <img class="studio-hero-plate" src="../../assets/manuscript/games/scarward-vrakoni-beast.png" alt="Scarward Vrakoni war-beast studio plate" width="473" height="433" decoding="async">
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Premise & Setting -->
-    <section class="has-world has-world--deep" aria-labelledby="what-title">
-      <div class="has-world__inner">
-        <h2 class="has-heading" id="what-title">Hold the circle until the Working closes.</h2>
-        <p class="has-lede">Along the Scar borderlands—Cut territory where the world's seam wears thin—a Joined-Hands holding-circle strains to seal an open breach. If the casters fall, the Working breaks.</p>
-        <div class="has-stack" style="max-width:64ch;">
-          <p>You stand between the breach and the circle. Between waves, you lay containment wards across the approach. When the wave breaks, Hooked Ones, pack handlers, and Vrakoni war-beasts surge out of the In-Between toward the casters.</p>
-          <p>Hold the line across a 5-wave Standard Watch or a 10-wave Deep Watch until the hold-light fills and the breach shuts. Push too hard on Tension and let the rising Rust claim you—or lose the circle's integrity—and the watch is lost.</p>
-        </div>
+          <aside class="marginalia-rail" aria-label="Scarward sigil and notes">
+            <figure class="sigil-plate" style="margin:0;">
+              <svg class="sigil-plate__svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="Sigil of Scarward: breached holding circle and ward runes">
+                <circle cx="110" cy="110" r="92" stroke="#C69C46" stroke-width="1.2"/>
+                <circle cx="110" cy="110" r="62" stroke="#EAE1CE" stroke-width="1.3" stroke-dasharray="14 6"/>
+                <!-- Breach rift -->
+                <path d="M110 26L119 78L103 110L117 146L110 194" stroke="#9E2F1E" stroke-width="2.2"/>
+                <!-- Containment crossbars -->
+                <line x1="68" y1="84" x2="152" y2="84" stroke="#C69C46" stroke-width="1.15"/>
+                <line x1="68" y1="136" x2="152" y2="136" stroke="#C69C46" stroke-width="1.15"/>
+                <polygon points="110,94 126,110 110,126 94,110" fill="rgba(158,47,30,0.34)" stroke="#EAE1CE" stroke-width="1.2"/>
+              </svg>
+              <figcaption class="sigil-plate__caption">The Holding-Circle &amp; Scar Rift</figcaption>
+            </figure>
 
-        <hr class="has-rule">
-
-        <h2 class="has-heading" id="orders-title">Carry your Order's discipline across watches.</h2>
-        <div class="has-grid-2" style="margin-top:24px;">
-          <article class="has-panel has-stack">
-            <h3 class="has-heading" style="font-size:1.15rem;">Joined Hands — Holder</h3>
-            <p style="color:var(--has-muted);">Spool-drawn wards, barriers, and slows that steady the holding-circle and speed the containment Working—measured discipline with lower strain on the caster.</p>
-          </article>
-          <article class="has-panel has-stack">
-            <h3 class="has-heading" style="font-size:1.15rem;">Clenched Fist — Mender</h3>
-            <p style="color:var(--has-muted);">Heavy Tension strikes paired with mending—capable of patching circle integrity and bleeding off built-up Rust when Vrakoni press close to the line.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Core Systems -->
-    <section class="has-world" aria-labelledby="systems-title">
-      <div class="has-world__inner">
-        <h2 class="has-heading" id="systems-title">Wards, Workings, and the Rising Rust.</h2>
-        <div class="has-grid-3" style="margin-top:24px;">
-          <article class="has-mini">
-            <h3>Spool &amp; Tension</h3>
-            <p>Channel <strong>Spool</strong> for steady wards and slows, or lean on <strong>Tension</strong> for immediate force that pushes your strain dial higher.</p>
-          </article>
-          <article class="has-mini">
-            <h3>The Rust Dial (0–100)</h3>
-            <p>Watch your strain climb from <em>Clear</em> through <em>Shock, Fracture, Hooked,</em> and <em>Revelation-Break</em>. Overreaching or standing too close to Vrakoni and Hooked Ones drives it upward.</p>
-          </article>
-          <article class="has-mini">
-            <h3>Snap the Handler's Link</h3>
-            <p>Vrakoni packs are driven by Hooked-One handlers. Cut the handler down first and the command-link snaps—leaving linked beasts to collapse or turn feral.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Watch Guide -->
-    <section class="has-world has-world--deep" aria-labelledby="slice-title">
-      <div class="has-world__inner">
-        <h2 class="has-heading" id="slice-title">Standing the borderland watch.</h2>
-        <div class="has-grid-2" style="margin-top:24px;">
-          <div class="has-stack">
-            <h3 class="has-heading" style="font-size:1.15rem;">How a watch plays out</h3>
-            <ul style="line-height:1.7; color:var(--has-muted); padding-left:1.1em;">
-              <li>Choose your name, Order (<strong>Joined Hands Holder</strong> or <strong>Clenched Fist Mender</strong>), and Skein affinity (<em>Inborn</em> or <em>Capable</em>)</li>
-              <li>Keys <strong>1–3</strong> (or tap the bottom Working slots on touchscreens) select a Working</li>
-              <li><strong>Click or tap</strong> the approach to place wards and cast; <strong>Space</strong> or <strong>P</strong> pauses the watch</li>
-              <li>Pick between a 5-wave Standard Watch and a 10-wave Deep Watch, draft Attunements between waves, and invest Skein Marks into your Order's discipline tree</li>
-            </ul>
-          </div>
-          <aside class="has-panel" aria-label="Playable vertical slice" style="align-self:start;">
-            <h3 class="has-heading" style="font-size:1.1rem;">Enter the Scar</h3>
-            <p style="color:var(--has-muted);">Play the borderland slice on desktop, tablet, or phone—and see how long your circle holds when the Hollow Court arrives.</p>
-            <div class="has-actions">
-              <a class="has-btn has-btn--primary" href="./play/">Play <span translate="no">Scarward</span>
-                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            <div class="scholia-group">
+              <div class="scholia-note" id="sw-scholium-1">
+                <p class="scholia-note__body"><span class="scholia-note__mark">†</span> The Rust Dial (0–100) climbs from Clear through Shock, Fracture, Hooked, and Revelation-Break. Press keys 1–3 (or tap the bottom Working bar) and click or tap the lane to cast.</p>
+              </div>
             </div>
           </aside>
         </div>
-        <p style="font-family:var(--has-ledger); font-size:12px; color:var(--has-faint); margin-top:28px; max-width:none;"><span translate="no">Scarward</span> (working title) and <span translate="no">The Hook and the Skein</span>™ are original game projects by <span translate="no">Burnt Thumb Works</span>. © 2026 <span translate="no">Burnt Thumb Works</span>. All rights reserved.</p>
-      </div>
-    </section>
+
+        <nav class="folio-nav-footer" aria-label="Folio navigation">
+          <a class="folio-nav-link" href="/games/the-hook-and-skein/">← Back to The Last Watch</a>
+          <a class="folio-nav-link" href="/games/">All Games →</a>
+        </nav>
+      </section>
+
+    </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <div>
-        <div class="footer-brand footer-brand--crest">
-          <img src="../../assets/crest-ink.png" alt="Burnt Thumb Works crest" width="760" height="680">
+  <footer class="grimoire-footer">
+    <div class="tome-shell">
+      <div class="grimoire-footer__grid">
+        <div>
+          <p class="colophon-title" translate="no">Burnt Thumb Works</p>
+          <p class="colophon-text">Original games and local-first utilities — stewarded by <span translate="no">His Grace, The Duke of Errol, The Dude of <a href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Greenthumb Abbey</a></span>.</p>
+          <div class="colophon-abbey">
+            <a class="tome-btn tome-btn--quiet tome-btn--sm" href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Visit Greenthumb Abbey ↗</a>
+          </div>
         </div>
-        <p class="footer-blurb">Handcrafted games and dependable everyday tools — stewarded by <span translate="no">His Grace the Duke of Errol a Dude of Greenthumb Abbey</span>.</p>
-      </div>
-      <div class="footer-col">
-        <h2 class="footer-col__h">Games</h2>
-        <ul>
-          <li><a href="../">All Games</a></li>
-          <li><a href="./play/">Play <span translate="no">Scarward</span></a></li>
-          <li><a href="../the-hook-and-skein/" translate="no">The Hook and the Skein</a></li>
-          <li><a href="../fowl-play/" translate="no">Fowl Play</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h2 class="footer-col__h">Apps</h2>
-        <ul>
-          <li><a href="../../apps.html">All Apps</a></li>
-          <li><a href="../../garden-sage.html" translate="no">Garden Sage</a></li>
-          <li><a href="../../pantry-panda.html" translate="no">Pantry Panda</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bar">
-      <div class="footer-bar__inner">
-        <span>© <span data-year>2026</span> <span translate="no">Burnt Thumb Works</span></span>
-        <div class="codex-toggle-wrap">
-          <button type="button" class="codex-mode-btn" data-codex-toggle onclick="btwToggleCodexMode()" aria-label="Toggle codex display mode">
-            View: <span>Lite</span> | <strong style="color:var(--manuscript-rubric,#8F2D18);">Full Manuscript</strong>
-          </button>
+        <div>
+          <h2 class="footer-heading">Games</h2>
+          <ul class="footer-links">
+            <li><a href="/games/">All Games</a></li>
+            <li><a href="/games/fowl-play/" translate="no">Fowl Play</a></li>
+            <li><a href="/games/the-hook-and-skein/" translate="no">The Last Watch</a></li>
+          </ul>
         </div>
-        <a href="https://burntthumbworks.com/">burntthumbworks.com</a>
+        <div>
+          <h2 class="footer-heading">Utilities</h2>
+          <ul class="footer-links">
+            <li><a href="/apps.html">All Utilities</a></li>
+            <li><a href="/apps/retromaster-3000/" translate="no">RetroMaster 3000</a></li>
+            <li><a href="/garden-sage.html" translate="no">Garden Sage</a></li>
+            <li><a href="/pantry-panda.html" translate="no">Pantry Panda</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="grimoire-footer__bar">
+        <span>Appendix · Custodia Cicatricis · MS. BTW-<span data-year>2026</span> · © <span data-year>2026</span> <span translate="no">Burnt Thumb Works</span></span>
+        <span><a href="https://greenthumbabbey.com/" target="_blank" rel="noopener" translate="no">Greenthumb Abbey</a> · <a href="https://burntthumbworks.com/">burntthumbworks.com</a></span>
       </div>
     </div>
   </footer>
 
-  <script src="../../js/site.js"></script>
+  <script src="/js/grimoire.js"></script>
 </body>
 </html>

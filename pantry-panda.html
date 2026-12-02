@@ -3,204 +3,224 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pantry Panda — Burnt Thumb Works</title>
-  <meta name="description" content="Keep tabs on your kitchen, fridge, and pantry, and see what you can make with what you already have.">
+  <title>Pantry Panda | Burnt Thumb Works</title>
+  <meta name="description" content="Pantry Panda — Kitchen, fridge, and pantry inventory tracker that shows what meals you can make from what you already have.">
   <link rel="canonical" href="https://burntthumbworks.com/pantry-panda.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pantry Panda — Burnt Thumb Works">
-  <meta property="og:description" content="Keep tabs on your kitchen, fridge, and pantry, and see what you can make with what you already have.">
+  <meta property="og:description" content="Kitchen, fridge, and pantry inventory tracker that shows what meals you can make from what you already have.">
   <meta property="og:url" content="https://burntthumbworks.com/pantry-panda.html">
   <meta property="og:site_name" content="Burnt Thumb Works">
-  <meta name="theme-color" content="#F0E4C7">
-  <link rel="icon" href="assets/crest-mark.png" type="image/png">
-  <!-- Adaptive Codex Loader -->
-  <script src="js/codex-loader.js"></script>
-
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/site.css">
-  <link rel="stylesheet" href="css/manuscript.css">
-  <style>
-    .product-lead { display: grid; grid-template-columns: 1.25fr .75fr; gap: var(--space-16); align-items: start; }
-    .fact-panel { background: var(--surface-1); border: 1px solid var(--border-default); border-radius: var(--radius-lg); padding: var(--space-6); box-shadow: var(--shadow-sm); }
-    .fact-panel h2 { font-family: var(--font-sans); font-weight: var(--weight-bold); font-size: var(--text-xs); letter-spacing: .16em; text-transform: uppercase; color: var(--brass-700); margin: 0 0 var(--space-4); }
-    .fact-row { display: flex; justify-content: space-between; gap: var(--space-4); padding: var(--space-3) 0; border-top: 1px solid var(--border-subtle); font-size: var(--text-sm); }
-    .fact-row:first-of-type { border-top: 0; }
-    .fact-row dt { color: var(--fg-3); font-family: var(--font-mono); font-size: 12px; letter-spacing: .03em; }
-    .fact-row dd { margin: 0; color: var(--fg-1); font-weight: var(--weight-semibold); text-align: right; }
-    @media (max-width: 860px) { .product-lead { grid-template-columns: 1fr; gap: var(--space-10); } }
-  </style>
+  <meta name="theme-color" content="#0D0C0A">
+  <link rel="icon" href="/assets/crest-mark.png" type="image/png">
+  <link rel="stylesheet" href="/css/grimoire.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to manuscript</a>
 
-  <header class="site-header site-header--codex">
-    <div class="site-header__inner">
-      <a class="brand" href="index.html" aria-label="Burnt Thumb Works — home">
-        <img class="brand__mark" src="assets/crest-mark.png" alt="" width="44" height="44">
-        <span class="brand__name" translate="no">Burnt Thumb Works</span>
+  <header class="grimoire-header">
+    <div class="grimoire-header__inner">
+      <a class="grimoire-brand" href="/index.html" aria-label="Burnt Thumb Works — Grimoire">
+        <img class="grimoire-brand__logo" src="/assets/crest-mark.png" alt="" width="40" height="40" decoding="async">
+        <span class="grimoire-brand__name" translate="no">Burnt Thumb Works</span>
       </a>
-      <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
-        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
-      </button>
-      <nav class="nav" id="primary-nav" aria-label="Navigation">
-        <div class="ribbon-nav">
-          <a class="ribbon-tab" href="index.html">Home</a>
-          <a class="ribbon-tab" href="games/">Games</a>
-          <a class="ribbon-tab ribbon-tab--active" href="apps.html" aria-current="page">Apps</a>
-        </div>
+
+      <nav class="grimoire-nav" id="grimoire-nav" aria-label="Primary navigation">
+        <a class="grimoire-nav__link" href="/index.html">Grimoire</a>
+        <a class="grimoire-nav__link" href="/games/">Games</a>
+        <a class="grimoire-nav__link" href="/apps.html" aria-current="page">Utilities</a>
       </nav>
+
+      <div class="grimoire-header__action">
+        <button class="index-trigger" type="button" data-toc-open aria-haspopup="dialog" aria-expanded="false" aria-controls="folio-index-drawer">
+          <svg class="index-trigger__glyph" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="15" height="15" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="6.5" y1="2.5" x2="6.5" y2="17.5" stroke="currentColor" stroke-width="1.1"/>
+            <line x1="9.5" y1="7" x2="14.5" y2="7" stroke="currentColor" stroke-width="1.1"/>
+            <line x1="9.5" y1="10" x2="14.5" y2="10" stroke="currentColor" stroke-width="1.1"/>
+            <line x1="9.5" y1="13" x2="13" y2="13" stroke="currentColor" stroke-width="1.1"/>
+          </svg>
+          <span class="index-trigger__label">Index</span>
+        </button>
+        <button class="mobile-nav-btn" type="button" data-mobile-nav-toggle aria-label="Open navigation" aria-controls="grimoire-nav" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <line x1="3" y1="5.5" x2="17" y2="5.5" stroke="currentColor" stroke-width="1.4"/>
+            <line x1="3" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="1.4"/>
+            <line x1="3" y1="14.5" x2="17" y2="14.5" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="main">
-    <div class="page-head page-head--manuscript">
-      <div class="wrap">
-        <div class="studio-hero-split">
-          <div>
-            <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <a href="apps.html">Apps</a> <span>/</span> <span translate="no">Pantry Panda</span></nav>
-            <h1 class="page-head__title" translate="no">Pantry Panda</h1>
-            <p class="page-head__sub">Keep tabs on your kitchen, fridge, and pantry, and see what you can make with what you already have.</p>
-            <div style="margin-top: var(--space-5); display: flex; gap: var(--space-3); flex-wrap: wrap;">
-              <a class="btn btn--primary" href="apps/pantry-panda/demo/">Open Live Slice →</a>
-              <a class="btn btn--secondary" href="apps/pantry-panda/">App Entry</a>
-            </div>
-          </div>
-          <div class="studio-hero-plate-wrap">
-            <img class="studio-hero-plate" src="assets/manuscript/apps/pantry-panda-guardian.png" alt="Pantry Panda studio plate" width="347" height="480" decoding="async">
-          </div>
-        </div>
+  <div class="toc-backdrop" id="folio-index-drawer" hidden>
+    <aside class="toc-drawer" role="dialog" aria-modal="true" aria-labelledby="toc-title">
+      <div class="toc-drawer__head">
+        <h2 class="toc-drawer__title" id="toc-title">Index</h2>
+        <button class="toc-close" type="button" data-toc-close aria-label="Close Index">Close</button>
       </div>
-    </div>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="/index.html"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><rect x="3" y="2.5" width="14" height="15" stroke="currentColor" stroke-width="1.2"/><line x1="6.5" y1="2.5" x2="6.5" y2="17.5" stroke="currentColor" stroke-width="1.1"/></svg></span><span class="toc-link__name">Grimoire</span><span class="toc-link__meta">Home</span></a></li>
+        <li><a class="toc-link" href="/games/"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.2"/><polygon points="10,6 13,10 10,14 7,10" fill="#9E2F1E" stroke="#EAE1CE" stroke-width="0.9"/></svg></span><span class="toc-link__name">Games</span><span class="toc-link__meta">2 Works</span></a></li>
+        <li><a class="toc-link" href="/apps.html"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><polygon points="6.5,2.5 13.5,2.5 17.5,6.5 17.5,13.5 13.5,17.5 6.5,17.5 2.5,13.5 2.5,6.5" stroke="currentColor" stroke-width="1.2"/><circle cx="10" cy="10" r="2.5" fill="#9E2F1E"/></svg></span><span class="toc-link__name">Utilities</span><span class="toc-link__meta">3 Works</span></a></li>
+      </ul>
+      <p class="toc-section-label">Works</p>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="/games/fowl-play/"><span class="toc-link__num">I</span><span class="toc-link__name" translate="no">Fowl Play</span><span class="toc-link__meta">Combat Racer</span></a></li>
+        <li><a class="toc-link" href="/games/the-hook-and-skein/"><span class="toc-link__num">II</span><span class="toc-link__name" translate="no">The Last Watch</span><span class="toc-link__meta">Survival RPG</span></a></li>
+        <li><a class="toc-link" href="/apps/retromaster-3000/"><span class="toc-link__num">III</span><span class="toc-link__name" translate="no">RetroMaster 3000</span><span class="toc-link__meta">LAN Console Hub</span></a></li>
+        <li><a class="toc-link" href="/garden-sage.html"><span class="toc-link__num">IV</span><span class="toc-link__name" translate="no">Garden Sage</span><span class="toc-link__meta">Garden Planner</span></a></li>
+        <li><a class="toc-link" href="/pantry-panda.html"><span class="toc-link__num">V</span><span class="toc-link__name" translate="no">Pantry Panda</span><span class="toc-link__meta">Kitchen Ledger</span></a></li>
+      </ul>
+      <p class="toc-section-label">Stewardship</p>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="https://greenthumbabbey.com/" target="_blank" rel="noopener"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><path d="M4 17V9A6 6 0 0 1 16 9V17" stroke="currentColor" stroke-width="1.2"/><line x1="2.5" y1="17" x2="17.5" y2="17" stroke="currentColor" stroke-width="1.2"/><circle cx="10" cy="9.5" r="2" fill="#9E2F1E"/></svg></span><span class="toc-link__name" translate="no">Greenthumb Abbey</span><span class="toc-link__meta">Visit ↗</span></a></li>
+      </ul>
+    </aside>
+  </div>
 
-    <section class="section" aria-label="About Pantry Panda">
-      <div class="wrap">
-        <div class="product-lead">
-          <div class="prose">
-            <p class="lede">Figuring out dinner shouldn't start with ten minutes of staring into the cabinets wondering what's tucked behind the olive oil.</p>
-            <p><span translate="no">Pantry Panda</span> gives you a clear look at what's sitting in your pantry, fridge, freezer, and spice rack. Match recipes to what's already on your shelves, cross off ingredients with a tap as you cook, and catch produce before it wilts.</p>
-            <h3>What's ready to try</h3>
-            <p>The live web slice lets you sort ingredients by kitchen spot, see recipes you can cook right now (or with one missing item), build a grocery list from what's running low, and restock your shelves when you get home from the store.</p>
+  <main id="main" class="grimoire-main">
+    <div class="tome-shell tome-page">
+
+      <section class="folio-frame" aria-labelledby="pp-title">
+        <nav class="breadcrumb-line" aria-label="Breadcrumb">
+          <a href="/index.html">Grimoire</a>
+          <span aria-hidden="true">/</span>
+          <a href="/apps.html">Utilities</a>
+          <span aria-hidden="true">/</span>
+          <span translate="no">Pantry Panda</span>
+        </nav>
+
+        <div class="manuscript-spread">
+          <div class="manuscript-leaf">
+            <h1 class="tome-h1" id="pp-title" translate="no">Pantry Panda</h1>
+            <p class="tome-subtitle">Keep tabs on your kitchen, fridge, and pantry—and see what meals you can cook from what is already on your shelves.</p>
+
+            <div class="manuscript-prose">
+              <p>
+                <span class="drop-cap" aria-hidden="true">F</span>iguring out supper should not start with ten minutes of staring into open cabinets wondering what sits behind the olive oil.<button class="note-ref" type="button" data-note-target="pp-scholium-1" aria-expanded="false" aria-label="Read margin note on local kitchen ledger">†</button> <span translate="no">Pantry Panda</span> maps every ingredient across your pantry, refrigerator, freezer, and spice rack, highlights produce before it spoils, and surfaces deterministic recipes you can cook tonight.
+              </p>
+            </div>
+
+            <div class="folio-actions">
+              <a class="tome-btn tome-btn--primary" href="/apps/pantry-panda/demo/">Open Live Slice</a>
+              <a class="tome-btn tome-btn--secondary" href="/apps.html">All Utilities</a>
+            </div>
+
+            <hr class="brass-rule">
+
+            <h2 class="tome-h2">Two Kitchen Philosophies</h2>
+            <p class="manuscript-prose">Switch anytime between frequent fresh-market trips and a deeply stocked staple larder without re-entering a single shelf.</p>
+
+            <div class="dual-columns" aria-label="Dual shopping philosophies">
+              <div class="dual-columns__col">
+                <h3 class="tome-h3" style="margin-top:0;">Shop Like a European</h3>
+                <p class="manuscript-prose" style="font-size:0.98rem;">Smaller, frequent trips for fresh bread, greens, and seasonal produce—focused on what should be cooked over the next two days so nothing wilts in the crisper drawer.</p>
+              </div>
+              <div class="dual-columns__col">
+                <h3 class="tome-h3" style="margin-top:0;">Shop Like a Prepper</h3>
+                <p class="manuscript-prose" style="font-size:0.98rem;">Steady staple reserves—rice, beans, tinned tomatoes, cooking oils, and freezer cuts—with quiet prompts when backup shelves dip low and batch-cooking suggestions.</p>
+              </div>
+            </div>
+
+            <hr class="brass-rule">
+
+            <ol class="manuscript-list">
+              <li>
+                <span class="manuscript-list__num">01</span>
+                <div class="manuscript-list__body"><strong>Sort by Kitchen Location.</strong> Pantry, fridge, freezer, and spice rack stay neatly separated so ingredients stop getting lost in back corners.</div>
+              </li>
+              <li>
+                <span class="manuscript-list__num">02</span>
+                <div class="manuscript-list__body"><strong>Deterministic Recipe Matching.</strong> See meals ready to cook right now alongside dishes that need just one quick pickup on the way home.</div>
+              </li>
+              <li>
+                <span class="manuscript-list__num">03</span>
+                <div class="manuscript-list__body"><strong>Restock Straight to the Shelf.</strong> Build a grocery list from low staples and check items directly back into inventory after unloading bags.</div>
+              </li>
+            </ol>
           </div>
-          <aside class="fact-panel" aria-label="At a glance">
-            <h2>At a glance</h2>
-            <dl>
-              <div class="fact-row"><dt>Type</dt><dd>Kitchen &amp; meal helper</dd></div>
-              <div class="fact-row"><dt>Status</dt><dd>Live slice ready</dd></div>
-              <div class="fact-row"><dt>Studio</dt><dd translate="no">Burnt Thumb Works</dd></div>
+
+          <aside class="marginalia-rail" aria-label="Pantry Panda sigil and specification ledger">
+            <figure class="sigil-plate" style="margin:0;">
+              <svg class="sigil-plate__svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="Sigil of Pantry Panda: balanced larder scales over a hearth vessel">
+                <circle cx="110" cy="110" r="94" stroke="#C69C46" stroke-width="1.2"/>
+                <path d="M48 164V102A62 62 0 0 1 172 102V164" stroke="rgba(198,156,70,0.48)" stroke-width="1"/>
+                <line x1="42" y1="164" x2="178" y2="164" stroke="#C69C46" stroke-width="1.2"/>
+                <line x1="110" y1="54" x2="110" y2="164" stroke="#EAE1CE" stroke-width="1.4"/>
+                <line x1="60" y1="78" x2="160" y2="78" stroke="#C69C46" stroke-width="1.4"/>
+                <circle cx="110" cy="54" r="5" fill="#9E2F1E" stroke="#C69C46" stroke-width="1.1"/>
+                <line x1="66" y1="78" x2="54" y2="116" stroke="rgba(234,225,206,0.7)" stroke-width="0.9"/>
+                <line x1="66" y1="78" x2="78" y2="116" stroke="rgba(234,225,206,0.7)" stroke-width="0.9"/>
+                <path d="M48 116H84C82 126 74 131 66 131C58 131 50 126 48 116Z" stroke="#EAE1CE" stroke-width="1.2" fill="rgba(198,156,70,0.18)"/>
+                <line x1="154" y1="78" x2="142" y2="116" stroke="rgba(234,225,206,0.7)" stroke-width="0.9"/>
+                <line x1="154" y1="78" x2="166" y2="116" stroke="rgba(234,225,206,0.7)" stroke-width="0.9"/>
+                <path d="M136 116H172C170 126 162 131 154 131C146 131 138 126 136 116Z" stroke="#EAE1CE" stroke-width="1.2" fill="rgba(158,47,30,0.28)"/>
+                <polygon points="110,148 122,164 110,180 98,164" fill="#0D0C0A" stroke="#C69C46" stroke-width="1.15"/>
+                <circle cx="110" cy="164" r="3" fill="#9E2F1E"/>
+              </svg>
+              <figcaption class="sigil-plate__caption">Balanced Larder &amp; Hearth Scale</figcaption>
+            </figure>
+
+            <dl class="spec-ledger" style="margin-top:0;">
+              <div class="spec-ledger__row"><dt>Discipline</dt><dd>Kitchen &amp; larder inventory</dd></div>
+              <div class="spec-ledger__row"><dt>Zones</dt><dd>Pantry · Fridge · Freezer · Spices</dd></div>
+              <div class="spec-ledger__row"><dt>Modes</dt><dd>European (fresh) &amp; Prepper (staples)</dd></div>
+              <div class="spec-ledger__row"><dt>Runtime</dt><dd>Zero external calls · local browser slice</dd></div>
             </dl>
-            <a class="btn btn--primary" href="apps/pantry-panda/demo/" style="width:100%; justify-content:center; margin-top: var(--space-4);">Open Live Slice →</a>
-            <p style="font-family: var(--font-serif); font-size: 14px; color: var(--fg-2); line-height: var(--leading-normal); margin: var(--space-4) 0 0;">Got a kitchen habit or recipe idea you wish it handled? We'd love to hear it.</p>
-            <a class="btn btn--secondary" data-email data-subject="Pantry Panda — feedback" href="#" style="width:100%; justify-content:center; margin-top: var(--space-3);">Share a thought</a>
+
+            <div class="scholia-group">
+              <div class="scholia-note" id="pp-scholium-1">
+                <p class="scholia-note__body"><span class="scholia-note__mark">†</span> Deterministic matching keeps suggestions grounded strictly in what sits on your actual shelves today.</p>
+              </div>
+            </div>
           </aside>
         </div>
-      </div>
-    </section>
 
-    <section class="section" style="background: var(--surface-2); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
-      <div class="wrap">
-        <div class="section__head section__head--center">
-          <h2 class="section__title">Two ways to run your kitchen</h2>
-          <p class="section__lede" style="margin-left:auto;margin-right:auto;">
-            Switch anytime between shopping fresh every couple of days and keeping a well-stocked pantry for busy weeks.
-          </p>
-        </div>
-
-        <div class="grid grid--2" style="gap: var(--space-6); margin-top: var(--space-8);">
-          <div class="card" style="border-top: 4px solid #2E7D32;">
-            <div style="font-size: 28px; margin-bottom: var(--space-2);">🥖</div>
-            <h3 class="card__title">Shop Like a European</h3>
-            <p class="card__body">
-              Smaller, more frequent trips for fresh bread, greens, and seasonal produce—focused on what needs to be cooked in the next day or two so nothing spoils in the crisper drawer.
-            </p>
-            <div style="margin-top: var(--space-4); font-size: 13px; color: var(--fg-3);">
-              <strong>Best for:</strong> Quick weeknight meals, small kitchens, and fresh market runs.
-            </div>
-          </div>
-
-          <div class="card" style="border-top: 4px solid #B5751B;">
-            <div style="font-size: 28px; margin-bottom: var(--space-2);">🥫</div>
-            <h3 class="card__title">Shop Like a Prepper</h3>
-            <p class="card__body">
-              Keep steady staples on hand—rice, beans, canned tomatoes, cooking oils, and freezer meats—with gentle nudges when your backup shelves dip low and hearty batch-cooking ideas.
-            </p>
-            <div style="margin-top: var(--space-4); font-size: 13px; color: var(--fg-3);">
-              <strong>Best for:</strong> Bulk club hauls, family pantries, and fewer trips to the store.
-            </div>
-          </div>
-        </div>
-
-        <div style="text-align: center; margin-top: var(--space-8);">
-          <a class="btn btn--primary btn--lg" href="apps/pantry-panda/demo/">Try Both Modes in the Live Slice →</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--alt" aria-labelledby="more-title">
-      <div class="wrap">
-        <div class="section__head section__head--center">
-          <h2 class="section__title" id="more-title">Explore More</h2>
-          <p class="section__lede" style="margin-left:auto;margin-right:auto;">Original games and practical helpers from <span translate="no">Burnt Thumb Works</span>.</p>
-        </div>
-        <div style="display:flex; gap: var(--space-4); justify-content:center; flex-wrap:wrap;">
-          <a class="btn btn--primary btn--lg" href="games/">Browse Games <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          <a class="btn btn--secondary btn--lg" href="garden-sage.html" translate="no">Garden Sage</a>
-          <a class="btn btn--secondary btn--lg" href="apps.html">All Apps</a>
-        </div>
-
-        <nav class="folio-pagination" aria-label="Page navigation" style="margin-top: var(--space-10);">
-          <a class="folio-turn-btn folio-turn-btn--prev" href="garden-sage.html">
-            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
-            <span>⟵ <span translate="no">Garden Sage</span></span>
-          </a>
-          <a class="folio-turn-btn folio-turn-btn--next" href="apps.html">
-            <span>All Apps ⟶</span>
-            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-          </a>
+        <nav class="folio-nav-footer" aria-label="Folio navigation">
+          <a class="folio-nav-link" href="/garden-sage.html">← Prev: Garden Sage</a>
+          <a class="folio-nav-link" href="/index.html">Return to Grimoire →</a>
         </nav>
-      </div>
-    </section>
+      </section>
+
+    </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <div>
-        <div class="footer-brand footer-brand--crest">
-          <img src="assets/crest-ink.png" alt="Burnt Thumb Works crest" width="760" height="680">
+  <footer class="grimoire-footer">
+    <div class="tome-shell">
+      <div class="grimoire-footer__grid">
+        <div>
+          <p class="colophon-title" translate="no">Burnt Thumb Works</p>
+          <p class="colophon-text">Original games and local-first utilities — stewarded by <span translate="no">His Grace, The Duke of Errol, The Dude of <a href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Greenthumb Abbey</a></span>.</p>
+          <div class="colophon-abbey">
+            <a class="tome-btn tome-btn--quiet tome-btn--sm" href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Visit Greenthumb Abbey ↗</a>
+          </div>
         </div>
-        <p class="footer-blurb">Handcrafted games and dependable everyday tools — stewarded by <span translate="no">His Grace the Duke of Errol a Dude of Greenthumb Abbey</span>.</p>
-      </div>
-      <div class="footer-col">
-        <h2 class="footer-col__h">Games</h2>
-        <ul>
-          <li><a href="games/">All Games</a></li>
-          <li><a href="games/fowl-play/" translate="no">Fowl Play</a></li>
-          <li><a href="games/the-hook-and-skein/" translate="no">The Hook and the Skein</a></li>
-          <li><a href="games/scarward/" translate="no">Scarward</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h2 class="footer-col__h">Apps</h2>
-        <ul>
-          <li><a href="apps.html">All Apps</a></li>
-          <li><a href="garden-sage.html" translate="no">Garden Sage</a></li>
-          <li><a href="pantry-panda.html" translate="no">Pantry Panda</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bar">
-      <div class="footer-bar__inner">
-        <span>© <span data-year>2026</span> <span translate="no">Burnt Thumb Works</span></span>
-        <div class="codex-toggle-wrap">
-          <button type="button" class="codex-mode-btn" data-codex-toggle onclick="btwToggleCodexMode()" aria-label="Toggle codex display mode">
-            View: <span>Lite</span> | <strong style="color:var(--manuscript-rubric,#8F2D18);">Full Manuscript</strong>
-          </button>
+        <div>
+          <h2 class="footer-heading">Games</h2>
+          <ul class="footer-links">
+            <li><a href="/games/">All Games</a></li>
+            <li><a href="/games/fowl-play/" translate="no">Fowl Play</a></li>
+            <li><a href="/games/the-hook-and-skein/" translate="no">The Last Watch</a></li>
+          </ul>
         </div>
-        <a href="https://burntthumbworks.com/">burntthumbworks.com</a>
+        <div>
+          <h2 class="footer-heading">Utilities</h2>
+          <ul class="footer-links">
+            <li><a href="/apps.html">All Utilities</a></li>
+            <li><a href="/apps/retromaster-3000/" translate="no">RetroMaster 3000</a></li>
+            <li><a href="/garden-sage.html" translate="no">Garden Sage</a></li>
+            <li><a href="/pantry-panda.html" translate="no">Pantry Panda</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="grimoire-footer__bar">
+        <span>Liber V · Penarium · MS. BTW-<span data-year>2026</span> · © <span data-year>2026</span> <span translate="no">Burnt Thumb Works</span></span>
+        <span><a href="https://greenthumbabbey.com/" target="_blank" rel="noopener" translate="no">Greenthumb Abbey</a> · <a href="https://burntthumbworks.com/">burntthumbworks.com</a></span>
       </div>
     </div>
   </footer>
 
-  <script src="js/site.js"></script>
+  <script src="/js/grimoire.js"></script>
 </body>
 </html>

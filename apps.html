@@ -3,175 +3,285 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Utility Software — Burnt Thumb Works</title>
-  <meta name="description" content="Zero-subscription desktop and home utility software by Burnt Thumb Works: RetroMaster 3000, Garden Sage, and Pantry Panda.">
+  <title>Utilities — Burnt Thumb Works</title>
+  <meta name="description" content="Local-first utilities in the Burnt Thumb Works Digital Grimoire: RetroMaster 3000, Garden Sage, and Pantry Panda.">
   <link rel="canonical" href="https://burntthumbworks.com/apps.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Utility Software — Burnt Thumb Works">
+  <meta property="og:title" content="Utilities — Burnt Thumb Works">
   <meta property="og:description" content="RetroMaster 3000, Garden Sage, and Pantry Panda by Burnt Thumb Works.">
   <meta property="og:url" content="https://burntthumbworks.com/apps.html">
   <meta property="og:site_name" content="Burnt Thumb Works">
-  <meta property="og:image" content="https://burntthumbworks.com/assets/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Burnt Thumb Works studio crest and software">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Utility Software — Burnt Thumb Works">
-  <meta name="twitter:description" content="RetroMaster 3000, Garden Sage, and Pantry Panda by Burnt Thumb Works.">
-  <meta name="twitter:image" content="https://burntthumbworks.com/assets/og-image.png">
-  <meta name="theme-color" content="#0D0F12">
-  <link rel="icon" href="assets/crest-mark.png" type="image/png">
-  <link rel="apple-touch-icon" href="assets/crest-mark.png">
-
-  <script src="js/codex-loader.js"></script>
-
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/site.css">
-  <link rel="stylesheet" href="css/manuscript.css">
+  <meta name="theme-color" content="#0D0C0A">
+  <link rel="icon" href="/assets/crest-mark.png" type="image/png">
+  <link rel="stylesheet" href="/css/grimoire.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to manuscript</a>
 
-  <header class="site-header site-header--codex">
-    <div class="site-header__inner">
-      <a class="brand" href="index.html" aria-label="Burnt Thumb Works — home">
-        <img class="brand__mark" src="assets/crest-mark.png" alt="" width="44" height="44">
-        <span class="brand__name" translate="no">Burnt Thumb Works</span>
+  <header class="grimoire-header">
+    <div class="grimoire-header__inner">
+      <a class="grimoire-brand" href="/index.html" aria-label="Burnt Thumb Works — Grimoire">
+        <img class="grimoire-brand__logo" src="/assets/crest-mark.png" alt="" width="40" height="40" decoding="async">
+        <span class="grimoire-brand__name" translate="no">Burnt Thumb Works</span>
       </a>
-      <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
-        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
-      </button>
-      <nav class="nav" id="primary-nav" aria-label="Navigation">
-        <div class="ribbon-nav">
-          <a class="ribbon-tab" href="index.html">Home</a>
-          <a class="ribbon-tab" href="games/">Games</a>
-          <a class="ribbon-tab ribbon-tab--active" href="apps.html" aria-current="page">Apps</a>
-        </div>
+
+      <nav class="grimoire-nav" id="grimoire-nav" aria-label="Primary navigation">
+        <a class="grimoire-nav__link" href="/index.html">Grimoire</a>
+        <a class="grimoire-nav__link" href="/games/">Games</a>
+        <a class="grimoire-nav__link" href="/apps.html" aria-current="page">Utilities</a>
       </nav>
+
+      <div class="grimoire-header__action">
+        <button class="index-trigger" type="button" data-toc-open aria-haspopup="dialog" aria-expanded="false" aria-controls="folio-index-drawer">
+          <svg class="index-trigger__glyph" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="15" height="15" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="6.5" y1="2.5" x2="6.5" y2="17.5" stroke="currentColor" stroke-width="1.1"/>
+            <line x1="9.5" y1="7" x2="14.5" y2="7" stroke="currentColor" stroke-width="1.1"/>
+            <line x1="9.5" y1="10" x2="14.5" y2="10" stroke="currentColor" stroke-width="1.1"/>
+            <line x1="9.5" y1="13" x2="13" y2="13" stroke="currentColor" stroke-width="1.1"/>
+          </svg>
+          <span class="index-trigger__label">Index</span>
+        </button>
+        <button class="mobile-nav-btn" type="button" data-mobile-nav-toggle aria-label="Open navigation" aria-controls="grimoire-nav" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <line x1="3" y1="5.5" x2="17" y2="5.5" stroke="currentColor" stroke-width="1.4"/>
+            <line x1="3" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="1.4"/>
+            <line x1="3" y1="14.5" x2="17" y2="14.5" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="main">
-    <div class="page-head page-head--manuscript">
-      <div class="wrap">
-        <div class="studio-hero-split">
-          <div>
-            <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Apps</span></nav>
-            <h1 class="page-head__title">Desktop &amp; Home Utilities</h1>
-            <p class="page-head__sub">Self-hosted tools built to run on your own hardware—zero accounts, zero telemetry, zero monthly fees.</p>
-          </div>
-          <div class="studio-hero-plate-wrap studio-hero-plate-wrap--crest">
-            <img class="studio-hero-plate" src="assets/crest-ink.png" alt="Burnt Thumb Works crest" width="760" height="680" fetchpriority="high">
-          </div>
-        </div>
+  <div class="toc-backdrop" id="folio-index-drawer" hidden>
+    <aside class="toc-drawer" role="dialog" aria-modal="true" aria-labelledby="toc-title">
+      <div class="toc-drawer__head">
+        <h2 class="toc-drawer__title" id="toc-title">Index</h2>
+        <button class="toc-close" type="button" data-toc-close aria-label="Close Index">Close</button>
       </div>
-    </div>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="/index.html"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><rect x="3" y="2.5" width="14" height="15" stroke="currentColor" stroke-width="1.2"/><line x1="6.5" y1="2.5" x2="6.5" y2="17.5" stroke="currentColor" stroke-width="1.1"/></svg></span><span class="toc-link__name">Grimoire</span><span class="toc-link__meta">Home</span></a></li>
+        <li><a class="toc-link" href="/games/"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.2"/><polygon points="10,6 13,10 10,14 7,10" fill="#9E2F1E" stroke="#EAE1CE" stroke-width="0.9"/></svg></span><span class="toc-link__name">Games</span><span class="toc-link__meta">2 Works</span></a></li>
+        <li><a class="toc-link" href="/apps.html"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><polygon points="6.5,2.5 13.5,2.5 17.5,6.5 17.5,13.5 13.5,17.5 6.5,17.5 2.5,13.5 2.5,6.5" stroke="currentColor" stroke-width="1.2"/><circle cx="10" cy="10" r="2.5" fill="#9E2F1E"/></svg></span><span class="toc-link__name">Utilities</span><span class="toc-link__meta">3 Works</span></a></li>
+      </ul>
+      <p class="toc-section-label">Works</p>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="/games/fowl-play/"><span class="toc-link__num">I</span><span class="toc-link__name" translate="no">Fowl Play</span><span class="toc-link__meta">Combat Racer</span></a></li>
+        <li><a class="toc-link" href="/games/the-hook-and-skein/"><span class="toc-link__num">II</span><span class="toc-link__name" translate="no">The Last Watch</span><span class="toc-link__meta">Survival RPG</span></a></li>
+        <li><a class="toc-link" href="/apps/retromaster-3000/"><span class="toc-link__num">III</span><span class="toc-link__name" translate="no">RetroMaster 3000</span><span class="toc-link__meta">LAN Console Hub</span></a></li>
+        <li><a class="toc-link" href="/garden-sage.html"><span class="toc-link__num">IV</span><span class="toc-link__name" translate="no">Garden Sage</span><span class="toc-link__meta">Garden Planner</span></a></li>
+        <li><a class="toc-link" href="/pantry-panda.html"><span class="toc-link__num">V</span><span class="toc-link__name" translate="no">Pantry Panda</span><span class="toc-link__meta">Kitchen Ledger</span></a></li>
+      </ul>
+      <p class="toc-section-label">Stewardship</p>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="https://greenthumbabbey.com/" target="_blank" rel="noopener"><span class="toc-link__num" aria-hidden="true"><svg class="toc-link__glyph" viewBox="0 0 20 20" fill="none"><path d="M4 17V9A6 6 0 0 1 16 9V17" stroke="currentColor" stroke-width="1.2"/><line x1="2.5" y1="17" x2="17.5" y2="17" stroke="currentColor" stroke-width="1.2"/><circle cx="10" cy="9.5" r="2" fill="#9E2F1E"/></svg></span><span class="toc-link__name" translate="no">Greenthumb Abbey</span><span class="toc-link__meta">Visit ↗</span></a></li>
+      </ul>
+    </aside>
+  </div>
 
-    <div class="studio-divider" aria-hidden="true">
-      <img src="assets/manuscript/ornaments/manuscript-border-ribbon.png" alt="" width="1200" height="375" loading="lazy" decoding="async">
-    </div>
+  <main id="main" class="grimoire-main">
+    <div class="tome-shell tome-page">
 
-    <section class="section" aria-labelledby="apps-heading">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 class="section__title" id="apps-heading">Studio Utilities</h2>
-          <p class="section__lede">Three practical tools for your living room, garden beds, and kitchen pantry.</p>
-        </div>
-        <div class="grid grid--3" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: var(--space-6);">
-
-          <article class="card card--manuscript">
-            <div class="card-plate-slot" style="aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center;">
-              <img src="assets/apps/retromaster-3000-cover.png" alt="RetroMaster 3000 3D arcade dashboard cover" width="1280" height="720" loading="lazy" decoding="async" style="border-radius: var(--radius-md); object-fit: contain; max-height: 100%; width: 100%;">
-            </div>
-            <h3 class="card__title card__title--lg" translate="no">RetroMaster 3000</h3>
-            <p class="card__body">Self-hosted 3D retro arcade &amp; LAN console hub for PC, Fire TV &amp; Google TV (BYO-ROMs/BIOS/Emulators, $0/month) with multi-drive scanning, Home Portal, offline QR codes, and wireless phone gamepad.</p>
-            <p style="display:flex; gap: var(--space-3); flex-wrap:wrap; margin-top: var(--space-4);">
-              <a class="btn btn--primary" href="apps/retromaster-3000/">Overview &amp; Specs
-                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            </p>
-          </article>
-
-          <article class="card card--manuscript">
-            <div class="card-plate-slot">
-              <img src="assets/manuscript/apps/garden-sage-botanical.png" alt="Garden Sage woodcut illustration" width="432" height="480" loading="lazy" decoding="async" style="max-height: 180px; width: auto;">
-            </div>
-            <h3 class="card__title card__title--lg" translate="no">Garden Sage</h3>
-            <p class="card__body">A straightforward garden planner to track your raised beds, seed trays, planting timing, and crop health notes without account lock-in.</p>
-            <p style="display:flex; gap: var(--space-3); flex-wrap:wrap; margin-top: var(--space-4);">
-              <a class="btn btn--primary" href="garden-sage.html">Overview &amp; Specs
-                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            </p>
-          </article>
-
-          <article class="card card--manuscript">
-            <div class="card-plate-slot">
-              <img src="assets/manuscript/apps/pantry-panda-harvest.png" alt="Pantry Panda woodcut illustration" width="347" height="480" loading="lazy" decoding="async" style="max-height: 180px; width: auto;">
-            </div>
-            <h3 class="card__title card__title--lg" translate="no">Pantry Panda</h3>
-            <p class="card__body">Keep tabs on your kitchen, fridge, and pantry shelves, and see what meals you can make with what you already have.</p>
-            <p style="display:flex; gap: var(--space-3); flex-wrap:wrap; margin-top: var(--space-4);">
-              <a class="btn btn--primary" href="pantry-panda.html">Overview &amp; Specs
-                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            </p>
-          </article>
-
-        </div>
-
-        <nav class="folio-pagination" aria-label="Page navigation">
-          <a class="folio-turn-btn folio-turn-btn--prev" href="games/">
-            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
-            <span>⟵ Games</span>
-          </a>
-          <a class="folio-turn-btn folio-turn-btn--next" href="index.html">
-            <span>Back to Home ⟶</span>
-            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-          </a>
+      <header class="tome-intro">
+        <nav class="breadcrumb-line" aria-label="Breadcrumb">
+          <a href="/index.html">Grimoire</a>
+          <span aria-hidden="true">/</span>
+          <span>Utilities</span>
         </nav>
-      </div>
-    </section>
+        <h1 class="tome-h1" id="utilities-tome-title">Desktop &amp; Home Utilities</h1>
+        <p class="tome-subtitle">Three practical instruments for your living-room screens, garden beds, and kitchen pantry—built to run locally on your own hardware.</p>
+      </header>
+
+      <!-- FOLIO III: RETROMASTER 3000 -->
+      <section class="folio-frame" aria-labelledby="retromaster-heading">
+        <div class="manuscript-spread">
+          <div class="manuscript-leaf">
+            <h2 class="tome-h2" id="retromaster-heading" translate="no">RetroMaster 3000</h2>
+            <div class="manuscript-prose">
+              <p>
+                <span class="drop-cap" aria-hidden="true">A</span> self-hosted 3D retro arcade and LAN console hub for PC, Fire TV, and Google TV.<button class="note-ref" type="button" data-note-target="u-rm-1" aria-expanded="false" aria-label="Read margin note on RetroMaster 3000 legal boundary">†</button> Bring your own legally owned ROMs, BIOS files, and local emulators at $0/month—complete with multi-drive auto-scanning, built-in Home Portal, offline QR pairing, wireless phone gamepad, and Wi-Fi ADB APK push.
+              </p>
+            </div>
+            <dl class="spec-ledger">
+              <div class="spec-ledger__row"><dt>Platforms</dt><dd>Windows PC, Fire TV &amp; Google TV over home LAN</dd></div>
+              <div class="spec-ledger__row"><dt>Ownership</dt><dd>Bring your own legally owned ROMs, BIOS &amp; emulators ($0/month)</dd></div>
+              <div class="spec-ledger__row"><dt>LAN Companion</dt><dd>Built-in Home Portal (<code>/portal</code>), offline QR codes &amp; wireless phone gamepad</dd></div>
+            </dl>
+            <div class="folio-actions">
+              <a class="tome-btn tome-btn--primary" href="/apps/retromaster-3000/">RetroMaster 3000 Page</a>
+            </div>
+          </div>
+
+          <aside class="marginalia-rail" aria-label="RetroMaster 3000 sigil and notes">
+            <figure class="sigil-plate" style="margin:0;">
+              <svg class="sigil-plate__svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="Sigil of RetroMaster 3000: octagonal cathode frame and directional cross-key">
+                <polygon points="72,18 148,18 202,72 202,148 148,202 72,202 18,148 18,72" stroke="#C69C46" stroke-width="1.2"/>
+                <polygon points="78,28 142,28 192,78 192,142 142,192 78,192 28,142 28,78" stroke="rgba(198,156,70,0.35)" stroke-width="0.8"/>
+                <rect x="52" y="64" width="116" height="84" rx="10" stroke="#EAE1CE" stroke-width="1.4" fill="rgba(158,47,30,0.16)"/>
+                <rect x="60" y="72" width="100" height="68" rx="6" stroke="rgba(198,156,70,0.55)" stroke-width="0.9"/>
+                <path d="M90 92H100V101H109V111H100V120H90V111H81V101H90V92Z" stroke="#EAE1CE" stroke-width="1.2" fill="rgba(198,156,70,0.18)"/>
+                <circle cx="130" cy="111" r="6" stroke="#C69C46" stroke-width="1.2"/>
+                <circle cx="144" cy="99" r="6" fill="#9E2F1E" stroke="#EAE1CE" stroke-width="1.1"/>
+                <path d="M96 48C104 42 116 42 124 48" stroke="#C69C46" stroke-width="1.1"/>
+                <path d="M102 55C107 51 113 51 118 55" stroke="#EAE1CE" stroke-width="1"/>
+                <circle cx="110" cy="168" r="3" fill="#C69C46"/>
+                <line x1="74" y1="168" x2="146" y2="168" stroke="rgba(198,156,70,0.5)" stroke-width="0.9"/>
+                <circle cx="74" cy="168" r="2.2" fill="#9E2F1E"/>
+                <circle cx="146" cy="168" r="2.2" fill="#9E2F1E"/>
+              </svg>
+              <figcaption class="sigil-plate__caption">Cathode Compass &amp; LAN Nodes</figcaption>
+            </figure>
+            <div class="scholia-group">
+              <div class="scholia-note" id="u-rm-1">
+                <p class="scholia-note__body"><span class="scholia-note__mark">†</span> Original launcher software only—no copyrighted ROMs, BIOS files, or third-party emulators are included.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- FOLIO IV: GARDEN SAGE -->
+      <section class="folio-frame" aria-labelledby="garden-sage-heading">
+        <div class="manuscript-spread">
+          <div class="manuscript-leaf">
+            <h2 class="tome-h2" id="garden-sage-heading" translate="no">Garden Sage</h2>
+            <div class="manuscript-prose">
+              <p>
+                <span class="drop-cap" aria-hidden="true">A</span> straightforward, offline-first planner for raised beds, seed trays, and seasonal planting schedules.<button class="note-ref" type="button" data-note-target="u-gs-1" aria-expanded="false" aria-label="Read margin note on Garden Sage">†</button> Keep track of what went into which bed, align sowing dates with your local frost window, and look up plain-English crop checks without cloud clutter.
+              </p>
+            </div>
+            <dl class="spec-ledger">
+              <div class="spec-ledger__row"><dt>Tracked Spaces</dt><dd>Raised beds, backyard rows, containers &amp; indoor seed trays</dd></div>
+              <div class="spec-ledger__row"><dt>Seasonal Timing</dt><dd>Zone-aware frost dates, sowing windows &amp; harvest ledger</dd></div>
+              <div class="spec-ledger__row"><dt>Mode</dt><dd>Offline-first client-side web slice</dd></div>
+            </dl>
+            <div class="folio-actions">
+              <a class="tome-btn tome-btn--primary" href="/apps/garden-sage/demo/">Open Live Slice</a>
+              <a class="tome-btn tome-btn--secondary" href="/garden-sage.html">Garden Sage Page</a>
+            </div>
+          </div>
+
+          <aside class="marginalia-rail" aria-label="Garden Sage sigil and notes">
+            <figure class="sigil-plate" style="margin:0;">
+              <svg class="sigil-plate__svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="Sigil of Garden Sage: quartered raised bed dial and sprouting sage leaf">
+                <circle cx="110" cy="110" r="94" stroke="#C69C46" stroke-width="1.2"/>
+                <circle cx="110" cy="110" r="82" stroke="rgba(198,156,70,0.34)" stroke-width="0.8" stroke-dasharray="4 4"/>
+                <rect x="52" y="52" width="116" height="116" stroke="rgba(198,156,70,0.65)" stroke-width="1"/>
+                <line x1="110" y1="30" x2="110" y2="190" stroke="#C69C46" stroke-width="1"/>
+                <line x1="30" y1="110" x2="190" y2="110" stroke="rgba(198,156,70,0.45)" stroke-width="0.9"/>
+                <path d="M110 158V70" stroke="#EAE1CE" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M110 132C88 128 76 112 78 92C96 94 108 106 110 128Z" fill="rgba(158,47,30,0.3)" stroke="#EAE1CE" stroke-width="1.2"/>
+                <path d="M110 116C132 112 144 96 142 76C124 78 112 90 110 112Z" fill="rgba(198,156,70,0.22)" stroke="#EAE1CE" stroke-width="1.2"/>
+                <path d="M110 70C102 60 103 48 110 42C117 48 118 60 110 70Z" fill="#9E2F1E" stroke="#C69C46" stroke-width="1"/>
+                <circle cx="52" cy="52" r="3" fill="#C69C46"/>
+                <circle cx="168" cy="52" r="3" fill="#C69C46"/>
+                <circle cx="52" cy="168" r="3" fill="#C69C46"/>
+                <circle cx="168" cy="168" r="3" fill="#C69C46"/>
+              </svg>
+              <figcaption class="sigil-plate__caption">Quartered Bed &amp; Frost Meridian</figcaption>
+            </figure>
+            <div class="scholia-group">
+              <div class="scholia-note" id="u-gs-1">
+                <p class="scholia-note__body"><span class="scholia-note__mark">†</span> Try the bed tracker, hardiness zone selector, and crop diagnostics immediately in the live browser slice.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- FOLIO V: PANTRY PANDA -->
+      <section class="folio-frame" aria-labelledby="pantry-panda-heading">
+        <div class="manuscript-spread">
+          <div class="manuscript-leaf">
+            <h2 class="tome-h2" id="pantry-panda-heading" translate="no">Pantry Panda</h2>
+            <div class="manuscript-prose">
+              <p>
+                <span class="drop-cap" aria-hidden="true">A</span> calm kitchen, fridge, and pantry inventory tracker that shows what meals you can make from what you already have on your shelves.<button class="note-ref" type="button" data-note-target="u-pp-1" aria-expanded="false" aria-label="Read margin note on Pantry Panda modes">†</button> Catch produce before it wilts, match deterministic recipes on hand, and restock from a running grocery list.
+              </p>
+            </div>
+            <dl class="spec-ledger">
+              <div class="spec-ledger__row"><dt>Kitchen Zones</dt><dd>Pantry, refrigerator, freezer &amp; spice rack</dd></div>
+              <div class="spec-ledger__row"><dt>Shopping Rhythms</dt><dd>Shop Like a European (fresh) · Shop Like a Prepper (staples)</dd></div>
+              <div class="spec-ledger__row"><dt>Recipe Engine</dt><dd>Deterministic on-hand and one-item-away meal matching</dd></div>
+            </dl>
+            <div class="folio-actions">
+              <a class="tome-btn tome-btn--primary" href="/apps/pantry-panda/demo/">Open Live Slice</a>
+              <a class="tome-btn tome-btn--secondary" href="/pantry-panda.html">Pantry Panda Page</a>
+            </div>
+          </div>
+
+          <aside class="marginalia-rail" aria-label="Pantry Panda sigil and notes">
+            <figure class="sigil-plate" style="margin:0;">
+              <svg class="sigil-plate__svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="Sigil of Pantry Panda: balanced larder scales over a hearth vessel">
+                <circle cx="110" cy="110" r="94" stroke="#C69C46" stroke-width="1.2"/>
+                <path d="M48 164V102A62 62 0 0 1 172 102V164" stroke="rgba(198,156,70,0.48)" stroke-width="1"/>
+                <line x1="42" y1="164" x2="178" y2="164" stroke="#C69C46" stroke-width="1.2"/>
+                <line x1="110" y1="54" x2="110" y2="164" stroke="#EAE1CE" stroke-width="1.4"/>
+                <line x1="60" y1="78" x2="160" y2="78" stroke="#C69C46" stroke-width="1.4"/>
+                <circle cx="110" cy="54" r="5" fill="#9E2F1E" stroke="#C69C46" stroke-width="1.1"/>
+                <line x1="66" y1="78" x2="54" y2="116" stroke="rgba(234,225,206,0.7)" stroke-width="0.9"/>
+                <line x1="66" y1="78" x2="78" y2="116" stroke="rgba(234,225,206,0.7)" stroke-width="0.9"/>
+                <path d="M48 116H84C82 126 74 131 66 131C58 131 50 126 48 116Z" stroke="#EAE1CE" stroke-width="1.2" fill="rgba(198,156,70,0.18)"/>
+                <line x1="154" y1="78" x2="142" y2="116" stroke="rgba(234,225,206,0.7)" stroke-width="0.9"/>
+                <line x1="154" y1="78" x2="166" y2="116" stroke="rgba(234,225,206,0.7)" stroke-width="0.9"/>
+                <path d="M136 116H172C170 126 162 131 154 131C146 131 138 126 136 116Z" stroke="#EAE1CE" stroke-width="1.2" fill="rgba(158,47,30,0.28)"/>
+                <polygon points="110,148 122,164 110,180 98,164" fill="#0D0C0A" stroke="#C69C46" stroke-width="1.15"/>
+                <circle cx="110" cy="164" r="3" fill="#9E2F1E"/>
+              </svg>
+              <figcaption class="sigil-plate__caption">Balanced Larder &amp; Hearth Scale</figcaption>
+            </figure>
+            <div class="scholia-group">
+              <div class="scholia-note" id="u-pp-1">
+                <p class="scholia-note__body"><span class="scholia-note__mark">†</span> Runs entirely in local browser storage with zero external calls—ideal for quick shelf checks before heading to the store.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <nav class="folio-nav-footer" aria-label="Tome navigation">
+          <a class="folio-nav-link" href="/games/">← Return to Games</a>
+          <a class="folio-nav-link" href="/index.html">Back to Grimoire →</a>
+        </nav>
+      </section>
+
+    </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <div>
-        <div class="footer-brand footer-brand--crest">
-          <img src="assets/crest-ink.png" alt="Burnt Thumb Works crest" width="760" height="680" loading="lazy" decoding="async">
+  <footer class="grimoire-footer">
+    <div class="tome-shell">
+      <div class="grimoire-footer__grid">
+        <div>
+          <p class="colophon-title" translate="no">Burnt Thumb Works</p>
+          <p class="colophon-text">Original games and local-first utilities — stewarded by <span translate="no">His Grace, The Duke of Errol, The Dude of <a href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Greenthumb Abbey</a></span>.</p>
+          <div class="colophon-abbey">
+            <a class="tome-btn tome-btn--quiet tome-btn--sm" href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Visit Greenthumb Abbey ↗</a>
+          </div>
         </div>
-        <p class="footer-blurb">Original games and zero-subscription utility software — stewarded by <span translate="no">His Grace the Duke of Errol a Dude of Greenthumb Abbey</span>.</p>
-      </div>
-      <div class="footer-col">
-        <h2 class="footer-col__h">Games</h2>
-        <ul>
-          <li><a href="games/">All Games</a></li>
-          <li><a href="games/fowl-play/" translate="no">Fowl Play</a></li>
-          <li><a href="games/the-hook-and-skein/" translate="no">The Last Watch</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h2 class="footer-col__h">Utilities &amp; Press</h2>
-        <ul>
-          <li><a href="apps.html">All Utilities</a></li>
-          <li><a href="apps/retromaster-3000/" translate="no">RetroMaster 3000</a></li>
-          <li><a href="garden-sage.html" translate="no">Garden Sage</a></li>
-          <li><a href="pantry-panda.html" translate="no">Pantry Panda</a></li>
-          <li><a href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Greenthumb Abbey Press &rarr;</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bar">
-      <div class="footer-bar__inner">
-        <span>© <span data-year>2026</span> <span translate="no">Burnt Thumb Works</span></span>
-        <div class="codex-toggle-wrap">
-          <button type="button" class="codex-mode-btn" data-codex-toggle onclick="btwToggleCodexMode()" aria-label="Toggle codex display mode">
-            View: <span>Lite</span> | <strong style="color:var(--manuscript-rubric,#8F2D18);">Full Manuscript</strong>
-          </button>
+        <div>
+          <h2 class="footer-heading">Games</h2>
+          <ul class="footer-links">
+            <li><a href="/games/">All Games</a></li>
+            <li><a href="/games/fowl-play/" translate="no">Fowl Play</a></li>
+            <li><a href="/games/the-hook-and-skein/" translate="no">The Last Watch</a></li>
+          </ul>
         </div>
-        <a href="https://burntthumbworks.com/">burntthumbworks.com</a>
+        <div>
+          <h2 class="footer-heading">Utilities</h2>
+          <ul class="footer-links">
+            <li><a href="/apps.html">All Utilities</a></li>
+            <li><a href="/apps/retromaster-3000/" translate="no">RetroMaster 3000</a></li>
+            <li><a href="/garden-sage.html" translate="no">Garden Sage</a></li>
+            <li><a href="/pantry-panda.html" translate="no">Pantry Panda</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="grimoire-footer__bar">
+        <span>Liber Instrumentorum · MS. BTW-<span data-year>2026</span> · © <span data-year>2026</span> <span translate="no">Burnt Thumb Works</span></span>
+        <span><a href="https://greenthumbabbey.com/" target="_blank" rel="noopener" translate="no">Greenthumb Abbey</a> · <a href="https://burntthumbworks.com/">burntthumbworks.com</a></span>
       </div>
     </div>
   </footer>
 
-  <script src="js/site.js"></script>
+  <script src="/js/grimoire.js"></script>
 </body>
 </html>
