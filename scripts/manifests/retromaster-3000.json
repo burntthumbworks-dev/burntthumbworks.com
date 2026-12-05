@@ -1,0 +1,8 @@
+{
+  "updatedAt": "2026-12-02",
+  "recentUpdates": [
+    { "date": "2026-12-02", "summary": "Refined gamepad, Home Portal, and virtual-pad controls for a smoother couch-side experience." },
+    { "date": "2026-12-01", "summary": "Sturdier remote-access tunnel with automatic restart, and smarter multi-game .zip library scanning." },
+    { "date": "2026-11-14", "summary": "Offline ISO-18004 QR pairing, Home Portal (/portal), wireless phone gamepad (/controller), and Wi-Fi ADB TV push." }
+  ]
+}

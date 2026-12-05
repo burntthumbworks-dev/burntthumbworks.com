@@ -1,5 +1,6 @@
 {
   "description": "Registry mapping each Burnt Thumb Works project to its source GitHub repository and allowed public website sync mode. Never syncs installers, executables, or private source code.",
+  "localManifestDir": "scripts/manifests",
   "blockedExtensions": [
     ".exe",
     ".msi",
@@ -24,7 +25,7 @@
   "projects": [
     {
       "slug": "fowl-play",
-      "repo": "burntthumbworks-dev/fowl-play",
+      "repo": "burntthumbworks-dev/FowlPlayAiStudio",
       "branch": "main",
       "stage": "Beta",
       "distribution": "playable-demo",
@@ -80,7 +81,7 @@
     },
     {
       "slug": "garden-sage",
-      "repo": "burntthumbworks-dev/garden-sage",
+      "repo": "burntthumbworks-dev/Garden-Sage",
       "branch": "main",
       "stage": "Preview",
       "distribution": "video-preview-and-live-slice",
@@ -94,7 +95,7 @@
     },
     {
       "slug": "pantry-panda",
-      "repo": "burntthumbworks-dev/pantry-panda",
+      "repo": "burntthumbworks-dev/Pantry-Panda",
       "branch": "main",
       "stage": "Preview",
       "distribution": "video-preview-and-live-slice",

@@ -59,7 +59,9 @@ jobs:
         run: |
           git config user.name "burnt-thumb-sync[bot]"
           git config user.email "actions@burntthumbworks.com"
-          git add data/projects.json assets/previews games apps
+          for p in data/projects.json assets/previews games apps; do
+            if [ -e "$p" ]; then git add "$p"; fi
+          done
           if git diff --cached --quiet; then
             echo "No changes to publish."
             exit 0

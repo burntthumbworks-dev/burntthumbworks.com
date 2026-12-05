@@ -127,6 +127,20 @@ async function syncFirstMatchingAsset(repo, branch, candidatePaths, destRelPath)
   return null;
 }
 
+// Local public-safe manifest fallback (scripts/manifests/<slug>.json).
+// Used when a project repo has no grimoire-manifest.json of its own; a remote manifest always wins.
+function loadLocalManifest(slug) {
+  if (!config.localManifestDir) return null;
+  const p = path.join(ROOT, config.localManifestDir, `${slug}.json`);
+  if (!fs.existsSync(p)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(p, "utf8"));
+  } catch (err) {
+    console.warn(`[sync] Local manifest parse skipped for ${slug}: ${err.message}`);
+    return null;
+  }
+}
+
 function checkLocalPreviewExists(srcPath) {
   if (!srcPath) return false;
   const rel = srcPath.replace(/^\/+/, "");
@@ -174,7 +188,7 @@ async function run() {
       continue;
     }
 
-    // 1. Pull optional public-safe grimoire-manifest.json
+    // 1. Pull optional public-safe grimoire-manifest.json (falls back to local manifest)
     let manifest = null;
     if (proj.manifestPath) {
       try {
@@ -183,6 +197,10 @@ async function run() {
       } catch (err) {
         console.warn(`[sync] Manifest parse skipped for ${proj.slug}: ${err.message}`);
       }
+    }
+    if (!manifest) {
+      manifest = loadLocalManifest(proj.slug);
+      if (manifest) console.log(`[sync] Using local manifest for ${proj.slug}`);
     }
 
     // 2. Sync playable demo / live slice ONLY when distribution permits it

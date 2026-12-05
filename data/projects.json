@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-02T00:00:00Z",
+  "syncedAt": "2026-12-05T06:42:36.505Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -10,7 +10,7 @@
       "stageDetail": "Beta · Playable Browser Demo",
       "distribution": "playable-demo",
       "version": "Beta",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-05",
       "liveSliceUrl": "/games/fowl-play/play/",
       "liveSliceLabel": "Play Beta",
       "pageUrl": "/games/fowl-play/",
@@ -23,8 +23,16 @@
       "latestNote": "17 folk-storybook wagons, 12 spline circuits, and 6 battle arenas playable now in the browser beta.",
       "recentUpdates": [
         {
-          "date": "2026-12-02",
-          "summary": "Public browser Beta wired directly into the Digital Grimoire for automated build updates."
+          "date": "2026-12-05",
+          "summary": "Adaptive camera field of view with responsive resizing for every screen, plus optional cloud profile sync."
+        },
+        {
+          "date": "2026-12-01",
+          "summary": "Handbrake drifting with fresh audio, and the enchanted gallop ceiling raised to 54."
+        },
+        {
+          "date": "2026-11-30",
+          "summary": "Race performance validation and cloud save groundwork laid into the new studio build."
         },
         {
           "date": "2026-11-18",
@@ -40,7 +48,7 @@
       "stageDetail": "Alpha · Playable Opening Chapter",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-01",
       "liveSliceUrl": "/games/the-hook-and-skein/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/the-hook-and-skein/",
@@ -70,7 +78,7 @@
       "stageDetail": "Alpha · Playable Borderland Watch",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-01",
       "liveSliceUrl": "/games/scarward/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/scarward/",
@@ -110,7 +118,11 @@
       "recentUpdates": [
         {
           "date": "2026-12-02",
-          "summary": "Folio configured for automated video preview and development ledger updates (no public installer distribution)."
+          "summary": "Refined gamepad, Home Portal, and virtual-pad controls for a smoother couch-side experience."
+        },
+        {
+          "date": "2026-12-01",
+          "summary": "Sturdier remote-access tunnel with automatic restart, and smarter multi-game .zip library scanning."
         },
         {
           "date": "2026-11-14",
@@ -126,7 +138,7 @@
       "stageDetail": "Video Preview · Live Slice Active Until Online Launch",
       "distribution": "video-preview-and-live-slice",
       "version": "Preview",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-05",
       "liveSliceUrl": "/apps/garden-sage/demo/",
       "liveSliceLabel": "Open Live Slice",
       "pageUrl": "/garden-sage.html",
@@ -139,8 +151,12 @@
       "latestNote": "Video preview slot ready alongside the temporary live web slice while the hosted online edition is prepared.",
       "recentUpdates": [
         {
-          "date": "2026-12-02",
-          "summary": "Wired for automated preview video, live-slice refresh, and online launch URL switchover."
+          "date": "2026-12-05",
+          "summary": "Rebuilt on a faster web foundation, with sign-in and saved garden records under way for the online edition."
+        },
+        {
+          "date": "2026-11-10",
+          "summary": "Photo Loop plant snapshots and an extension-backed growing knowledge engine."
         },
         {
           "date": "2026-11-10",
@@ -156,7 +172,7 @@
       "stageDetail": "Video Preview · Live Slice Active Until Online Launch",
       "distribution": "video-preview-and-live-slice",
       "version": "Preview",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-05",
       "liveSliceUrl": "/apps/pantry-panda/demo/",
       "liveSliceLabel": "Open Live Slice",
       "pageUrl": "/pantry-panda.html",
@@ -169,8 +185,12 @@
       "latestNote": "Video preview slot ready alongside the temporary live web slice while the hosted online edition is prepared.",
       "recentUpdates": [
         {
-          "date": "2026-12-02",
-          "summary": "Wired for automated preview video, live-slice refresh, and online launch URL switchover."
+          "date": "2026-12-05",
+          "summary": "Installable web-app support so the larder travels on your phone's home screen, plus grocery-list groundwork."
+        },
+        {
+          "date": "2026-12-05",
+          "summary": "Modernised build and a sharpened project scope ahead of the hosted online edition."
         },
         {
           "date": "2026-11-10",
