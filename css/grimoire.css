@@ -1012,8 +1012,7 @@ img, svg {
 
 .sigil-plate__video {
   display: block;
-  width: 100%;
-  max-width: 320px;
+  width: min(220px, 100%);
   height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
