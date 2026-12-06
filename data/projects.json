@@ -7,7 +7,7 @@
       "title": "Fowl Play",
       "category": "game",
       "stage": "Beta",
-      "stageDetail": "Beta · Playable Browser Demo",
+      "stageDetail": "Beta · Playable Browser & PWA",
       "distribution": "playable-demo",
       "version": "Beta",
       "updatedAt": "2026-12-05",
@@ -45,7 +45,7 @@
       "title": "The Hook and the Skein",
       "category": "game",
       "stage": "Alpha",
-      "stageDetail": "Alpha · Playable Opening Chapter",
+      "stageDetail": "Alpha · Browser Slice & Mobile (Expo)",
       "distribution": "playable-demo",
       "version": "Alpha",
       "updatedAt": "2026-12-05",
@@ -109,10 +109,10 @@
       "title": "RetroMaster 3000",
       "category": "utility",
       "stage": "Video Preview",
-      "stageDetail": "Video Preview · Showcase Only",
+      "stageDetail": "Video Preview · Live Gameplay & LAN Showcase",
       "distribution": "video-preview",
       "version": "Preview",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-05",
       "liveSliceUrl": null,
       "liveSliceLabel": null,
       "pageUrl": "/apps/retromaster-3000/",
@@ -120,7 +120,7 @@
         "available": true,
         "src": "/assets/previews/retromaster-3000-preview.webm",
         "poster": "/assets/apps/retromaster-3000-cover.png",
-        "caption": "RetroMaster 3000 — 3D Console Hub & LAN Home Portal Reel"
+        "caption": "RetroMaster 3000 — Personal 3D Arcade, Live Gameplay & Family Portal"
       },
       "latestNote": "Showcased via video preview only. Self-hosted 3D arcade hub for PC, Fire TV, and Google TV over home LAN.",
       "recentUpdates": [
@@ -142,21 +142,21 @@
       "slug": "garden-sage",
       "title": "Garden Sage",
       "category": "utility",
-      "stage": "Preview",
-      "stageDetail": "Video Preview · Live Slice Active Until Online Launch",
+      "stage": "PWA",
+      "stageDetail": "Installable PWA · Video Preview & Web Slice",
       "distribution": "video-preview-and-live-slice",
-      "version": "Preview",
+      "version": "PWA",
       "updatedAt": "2026-12-05",
       "liveSliceUrl": "/apps/garden-sage/demo/",
-      "liveSliceLabel": "Open Live Slice",
+      "liveSliceLabel": "Launch Web Slice",
       "pageUrl": "/garden-sage.html",
       "videoPreview": {
         "available": true,
         "src": "/assets/previews/garden-sage-preview.webm",
         "poster": "/assets/manuscript/apps/garden-sage-flora.png",
-        "caption": "Garden Sage — Raised Beds, Seed Trays & Frost Window Preview"
+        "caption": "Garden Sage — Interactive PWA Walkthrough & Raised-Bed Diagnostics"
       },
-      "latestNote": "Video preview slot ready alongside the temporary live web slice while the hosted online edition is prepared.",
+      "latestNote": "Rebuilt as an installable PWA (Vite + React + TypeScript) with Photo Loop plant snapshots, zone-aware frost windows, and crop diagnostics.",
       "recentUpdates": [
         {
           "date": "2026-12-05",
@@ -176,21 +176,21 @@
       "slug": "pantry-panda",
       "title": "Pantry Panda",
       "category": "utility",
-      "stage": "Preview",
-      "stageDetail": "Video Preview · Live Slice Active Until Online Launch",
+      "stage": "PWA",
+      "stageDetail": "Installable PWA · Video Preview & Web Slice",
       "distribution": "video-preview-and-live-slice",
-      "version": "Preview",
+      "version": "PWA",
       "updatedAt": "2026-12-05",
       "liveSliceUrl": "/apps/pantry-panda/demo/",
-      "liveSliceLabel": "Open Live Slice",
+      "liveSliceLabel": "Launch Web Slice",
       "pageUrl": "/pantry-panda.html",
       "videoPreview": {
         "available": true,
         "src": "/assets/previews/pantry-panda-preview.webm",
         "poster": "/assets/manuscript/apps/pantry-panda-guardian.png",
-        "caption": "Pantry Panda — Kitchen Larder & Meal Matching Preview"
+        "caption": "Pantry Panda — Interactive PWA Walkthrough & Meal Matching"
       },
-      "latestNote": "Video preview slot ready alongside the temporary live web slice while the hosted online edition is prepared.",
+      "latestNote": "Rebuilt as an installable PWA (Vite + React + TypeScript + vite-plugin-pwa) with dual European/Prepper rhythms and deterministic meal matching.",
       "recentUpdates": [
         {
           "date": "2026-12-05",

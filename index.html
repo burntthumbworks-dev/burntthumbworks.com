@@ -182,92 +182,44 @@
   <main id="main" class="grimoire-main">
     <div class="tome-shell tome-page">
 
-      <!-- ============ SPREAD 00: FRONTISPIECE ============ -->
-      <section class="folio-frame" aria-labelledby="frontispiece-title">
-        <div class="manuscript-spread">
-          <div class="manuscript-leaf">
-            <h1 class="tome-h1" id="frontispiece-title">The Digital Grimoire of <span translate="no">Burnt Thumb Works</span></h1>
+      <!-- ============ SPREAD 00: OPEN BRASS-RAIL FRONTISPIECE ============ -->
+      <section class="open-intro" aria-labelledby="frontispiece-title">
+        <div class="brass-rail">
+          <p class="folio-eyebrow">LIBER I · <span translate="no">BURNT THUMB WORKS</span> · MS. BTW-2026</p>
+          <h1 class="tome-h1" id="frontispiece-title">The Digital Grimoire of <span translate="no">Burnt Thumb Works</span></h1>
 
-            <p class="tome-subtitle">Original browser games and local-first household utilities crafted to run cleanly on the machine in front of you.</p>
+          <p class="tome-subtitle">Original browser games, tactical worlds, and installable local-first PWAs crafted to run cleanly on the machine in front of you.</p>
 
-            <div class="manuscript-prose">
-              <p>
-                <span class="drop-cap" aria-hidden="true">S</span>tewarded by <strong translate="no">His Grace the Duke of Errol a Dude of <a href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Greenthumb Abbey</a></strong>, this bound ledger records five self-contained works.<button class="note-ref" type="button" data-note-target="front-note-1" aria-expanded="false" aria-label="Read margin annotation on stewardship">†</button> Each entry belongs either to the games wing—cautionary folklore racing and persistent survival beneath the Black Spine—or to practical utilities built for living rooms, garden beds, and kitchen shelves.<button class="note-ref" type="button" data-note-target="front-note-2" aria-expanded="false" aria-label="Read margin annotation on local ownership">§</button>
-              </p>
-              <p>
-                Turn the chapters below to inspect each work's sigil, specifications, and playable build directly from the binding, or open the separate <a href="/games/">Games</a> and <a href="/apps.html">Utilities</a> pages.
-              </p>
-            </div>
-
-            <div class="folio-actions">
-              <a class="tome-btn tome-btn--primary" href="#folio-reader">
-                Explore the Works
-                <svg class="tome-btn__mark" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-                  <path d="M3 9H14.5M10.5 5L14.5 9L10.5 13" stroke="currentColor" stroke-width="1.3"/>
-                </svg>
-              </a>
-              <a class="tome-btn tome-btn--secondary" href="/games/">Browse Games</a>
-              <a class="tome-btn tome-btn--secondary" href="/apps.html">Browse Utilities</a>
-            </div>
+          <div class="manuscript-prose">
+            <p>
+              <span class="drop-cap" aria-hidden="true">S</span>tewarded by <strong translate="no">His Grace the Duke of Errol a Dude of <a href="https://greenthumbabbey.com/" target="_blank" rel="noopener">Greenthumb Abbey</a></strong>, this bound ledger records five self-contained works.<button class="note-ref" type="button" data-note-target="front-note-1" aria-expanded="false" aria-label="Read margin annotation on stewardship">†</button> Each entry belongs either to the games wing—cautionary folklore racing, persistent survival beneath the Black Spine, and tactical isometric JRPG combat—or to installable household PWAs and LAN utilities built for living rooms, garden beds, and kitchen shelves.<button class="note-ref" type="button" data-note-target="front-note-2" aria-expanded="false" aria-label="Read margin annotation on local ownership">§</button>
+            </p>
           </div>
 
-          <aside class="marginalia-rail" aria-label="House seal and marginalia">
-            <figure class="sigil-plate" style="margin:0;">
-              <!-- Bespoke House Astrolabe & Burnt-Thumb Seal SVG -->
-              <svg class="sigil-plate__svg sigil-plate__svg--seal" viewBox="0 0 260 260" fill="none" role="img" aria-label="Engraved brass seal of Burnt Thumb Works">
-                <!-- Outer graduated brass astrolabe rings -->
-                <circle cx="130" cy="130" r="118" stroke="#C69C46" stroke-width="1.2"/>
-                <circle cx="130" cy="130" r="111" stroke="#C69C46" stroke-width="0.65" stroke-dasharray="3 4"/>
-                <circle cx="130" cy="130" r="96" stroke="#C69C46" stroke-width="1"/>
-                <circle cx="130" cy="130" r="68" stroke="rgba(198,156,70,0.45)" stroke-width="0.8"/>
-
-                <!-- Cardinal & ordinal compass hairlines -->
-                <line x1="130" y1="8" x2="130" y2="252" stroke="rgba(198,156,70,0.34)" stroke-width="0.8"/>
-                <line x1="8" y1="130" x2="252" y2="130" stroke="rgba(198,156,70,0.34)" stroke-width="0.8"/>
-                <line x1="46" y1="46" x2="214" y2="214" stroke="rgba(198,156,70,0.2)" stroke-width="0.7"/>
-                <line x1="214" y1="46" x2="46" y2="214" stroke="rgba(198,156,70,0.2)" stroke-width="0.7"/>
-
-                <!-- Inscribed diamond escutcheon -->
-                <polygon points="130,34 226,130 130,226 34,130" stroke="#C69C46" stroke-width="1.15"/>
-                <polygon points="130,44 216,130 130,216 44,130" stroke="rgba(198,156,70,0.35)" stroke-width="0.75"/>
-
-                <!-- Corner cardinal diamond pips -->
-                <polygon points="130,14 134,20 130,26 126,20" fill="#9E2F1E" stroke="#C69C46" stroke-width="0.8"/>
-                <polygon points="130,234 134,240 130,246 126,240" fill="#9E2F1E" stroke="#C69C46" stroke-width="0.8"/>
-                <polygon points="14,130 20,126 26,130 20,134" fill="#C69C46"/>
-                <polygon points="234,130 240,126 246,130 240,134" fill="#C69C46"/>
-
-                <!-- Central Flame-Touched Thumbprint Monogram -->
-                <path d="M130 74C151 96 160 116 160 138C160 158 146.5 174 130 174C113.5 174 100 158 100 138C100 116 109 96 130 74Z" stroke="#EAE1CE" stroke-width="1.5"/>
-                <path d="M130 92C144 109 150 123 150 138C150 151.5 141 162 130 162C119 162 110 151.5 110 138C110 123 116 109 130 92Z" fill="rgba(158,47,30,0.36)" stroke="#C69C46" stroke-width="1"/>
-                <!-- Thumb whorl lines -->
-                <path d="M121 141C121 131 125 123 130 123C135 123 139 131 139 141C139 148 135 153 130 153" stroke="#EAE1CE" stroke-width="1.15" stroke-linecap="round"/>
-                <path d="M126 141C126 135 127.8 131 130 131C132.2 131 134 135 134 141" stroke="#C69C46" stroke-width="1.1" stroke-linecap="round"/>
-                <circle cx="130" cy="142" r="2.2" fill="#9E2F1E" stroke="#EAE1CE" stroke-width="0.9"/>
-
-                <!-- Ordinal Folio Stars -->
-                <circle cx="88" cy="88" r="2.2" fill="#C69C46"/>
-                <circle cx="172" cy="88" r="2.2" fill="#C69C46"/>
-                <circle cx="88" cy="172" r="2.2" fill="#C69C46"/>
-                <circle cx="172" cy="172" r="2.2" fill="#C69C46"/>
+          <div class="folio-actions">
+            <a class="tome-btn tome-btn--primary" href="#folio-reader">
+              Explore the Works
+              <svg class="tome-btn__mark" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M3 9H14.5M10.5 5L14.5 9L10.5 13" stroke="currentColor" stroke-width="1.3"/>
               </svg>
-              <figcaption class="sigil-plate__caption">House Seal · Obsidian &amp; Brass</figcaption>
-            </figure>
+            </a>
+            <a class="tome-btn tome-btn--secondary" href="/games/">Browse Games</a>
+            <a class="tome-btn tome-btn--secondary" href="/apps.html">Browse Utilities</a>
+          </div>
 
-            <div class="scholia-group">
-              <div class="scholia-note" id="front-note-1">
-                <p class="scholia-note__body"><span class="scholia-note__mark">†</span> All five works are maintained under the banner of His Grace the Duke of Errol a Dude of Greenthumb Abbey.</p>
-              </div>
-              <div class="scholia-note" id="front-note-2">
-                <p class="scholia-note__body"><span class="scholia-note__mark">§</span> Zero accounts required, zero recurring fees, and zero external framework weight—built to remain usable years after download.</p>
-              </div>
-            </div>
-
-            <figure class="marginalia-crest">
-              <img src="/assets/manuscript/ornaments/heraldic-lion-rampant.png" alt="Heraldic lion rampant engraving" width="379" height="474" loading="lazy" decoding="async">
-            </figure>
-          </aside>
+          <div class="steward-footnote" id="front-note-1">
+            <span class="steward-footnote__mark">†</span> No downloadable installers or binaries are issued from this desk. Games launch directly in your browser; utilities are showcased via live-action preview reels and installable PWA slices.
+          </div>
+          <div class="steward-footnote" id="front-note-2" style="margin-top:8px;padding-top:8px;border-top:0;">
+            <span class="steward-footnote__mark">§</span> Zero accounts required for public demos, zero recurring fees, and zero external framework bloat.
+          </div>
         </div>
+
+        <aside class="marginalia-rail" aria-label="House guardian engraving">
+          <figure class="marginalia-crest">
+            <img src="/assets/manuscript/ornaments/heraldic-lion-rampant.png" alt="Heraldic lion rampant engraving" width="379" height="474" decoding="async">
+          </figure>
+        </aside>
       </section>
 
       <div class="ornament-divider" aria-hidden="true">
