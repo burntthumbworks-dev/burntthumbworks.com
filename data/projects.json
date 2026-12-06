@@ -15,8 +15,8 @@
       "liveSliceLabel": "Play Beta",
       "pageUrl": "/games/fowl-play/",
       "videoPreview": {
-        "available": false,
-        "src": "/assets/previews/fowl-play-preview.mp4",
+        "available": true,
+        "src": "/assets/previews/fowl-play-preview.webm",
         "poster": "/assets/manuscript/games/fowl-play-steed.png",
         "caption": "Fowl Play — Beta Gameplay Preview"
       },
@@ -53,8 +53,8 @@
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/the-hook-and-skein/",
       "videoPreview": {
-        "available": false,
-        "src": "/assets/previews/the-hook-and-skein-preview.mp4",
+        "available": true,
+        "src": "/assets/previews/the-hook-and-skein-preview.webm",
         "poster": "/assets/manuscript/games/hook-and-skein-weaver.png",
         "caption": "The Hook and the Skein — Alpha Preview"
       },
@@ -87,8 +87,8 @@
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/scarward/",
       "videoPreview": {
-        "available": false,
-        "src": "/assets/previews/scarward-preview.mp4",
+        "available": true,
+        "src": "/assets/previews/scarward-preview.webm",
         "poster": "/assets/manuscript/games/scarward-vrakoni-beast.png",
         "caption": "Scarward — Tactical Isometric JRPG Preview"
       },

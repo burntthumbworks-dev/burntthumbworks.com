@@ -1001,6 +1001,15 @@ img, svg {
   height: auto;
 }
 
+.sigil-plate__img {
+  display: block;
+  width: min(192px, 100%);
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid rgba(198, 156, 70, 0.35);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
 .sigil-plate__svg--seal {
   width: min(290px, 100%);
 }
