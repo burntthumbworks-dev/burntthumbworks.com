@@ -80,10 +80,12 @@ async function syncDirectoryTree(repo, branch, sourceDir, destRelDir) {
   const tree = await ghJson(treeUrl);
   if (!tree || !Array.isArray(tree.tree)) return 0;
 
-  const prefix = sourceDir.replace(/^\/+|\/+$/g, "") + "/";
+  const cleanSource = (sourceDir || "").replace(/^\/+|\/+$/g, "");
+  const prefix = cleanSource ? cleanSource + "/" : "";
   const files = tree.tree.filter((item) => {
     if (item.type !== "blob") return false;
-    if (!item.path.startsWith(prefix)) return false;
+    if (prefix && !item.path.startsWith(prefix)) return false;
+    if (!prefix && item.path === "grimoire-manifest.json") return false;
     return isSafeWebFile(item.path);
   });
 
@@ -91,6 +93,7 @@ async function syncDirectoryTree(repo, branch, sourceDir, destRelDir) {
 
   const destRoot = path.join(ROOT, destRelDir);
   if (!DRY_RUN) {
+    fs.rmSync(destRoot, { recursive: true, force: true });
     fs.mkdirSync(destRoot, { recursive: true });
   }
 
@@ -188,14 +191,19 @@ async function run() {
       continue;
     }
 
-    // 1. Pull optional public-safe grimoire-manifest.json (falls back to local manifest)
+    // 1. Pull optional public-safe grimoire-manifest.json (main -> demoBranch -> local manifest)
     let manifest = null;
     if (proj.manifestPath) {
-      try {
-        const raw = await ghRawBuffer(proj.repo, proj.branch, proj.manifestPath);
-        if (raw) manifest = JSON.parse(raw.toString("utf8"));
-      } catch (err) {
-        console.warn(`[sync] Manifest parse skipped for ${proj.slug}: ${err.message}`);
+      for (const ref of [proj.branch, proj.demoBranch].filter(Boolean)) {
+        try {
+          const raw = await ghRawBuffer(proj.repo, ref, proj.manifestPath);
+          if (raw) {
+            manifest = JSON.parse(raw.toString("utf8"));
+            break;
+          }
+        } catch (err) {
+          console.warn(`[sync] Manifest parse skipped for ${proj.slug} (${ref}): ${err.message}`);
+        }
       }
     }
     if (!manifest) {
@@ -204,16 +212,28 @@ async function run() {
     }
 
     // 2. Sync playable demo / live slice ONLY when distribution permits it
+    //    Check dedicated demoBranch root first (e.g. orphan 'web-demo' branch built by CI),
+    //    then fall back to prebuilt directories on the primary branch.
     if (
       (proj.distribution === "playable-demo" || proj.distribution === "video-preview-and-live-slice") &&
       proj.demoDestDir &&
       (!manifest || manifest.syncLiveSlice !== false)
     ) {
-      for (const candidateDir of proj.demoSourceDirs || []) {
-        const count = await syncDirectoryTree(proj.repo, proj.branch, candidateDir, proj.demoDestDir);
+      let syncedDemo = false;
+      if (proj.demoBranch) {
+        const count = await syncDirectoryTree(proj.repo, proj.demoBranch, "", proj.demoDestDir);
         if (count > 0) {
-          console.log(`[sync] Synced ${count} web slice files for ${proj.slug} from ${candidateDir}/`);
-          break;
+          console.log(`[sync] Synced ${count} web slice files for ${proj.slug} from ${proj.demoBranch} branch`);
+          syncedDemo = true;
+        }
+      }
+      if (!syncedDemo) {
+        for (const candidateDir of proj.demoSourceDirs || []) {
+          const count = await syncDirectoryTree(proj.repo, proj.branch, candidateDir, proj.demoDestDir);
+          if (count > 0) {
+            console.log(`[sync] Synced ${count} web slice files for ${proj.slug} from ${candidateDir}/`);
+            break;
+          }
         }
       }
     }
