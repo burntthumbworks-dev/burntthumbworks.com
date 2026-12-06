@@ -4,52 +4,42 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Fowl Play — Grimm Folklore Kart Racer &amp; Battle Arena</title>
-  <meta name="description" content="Fowl Play — a free public-domain Grimm fairy-tale kart game by Burnt Thumb Works. Race 12 cursed spline tracks or do battle across 6 arenas. Last tale standing wins." />
+  <meta name="description" content="Fowl Play — a free public-domain Grimm fairy-tale kart game by Burnt Thumb Works. Race 32 cursed circular tracks or do battle across 10 arenas. Last tale standing wins." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://burntthumbworks.com/games/fowl-play/play/" />
   <meta name="theme-color" content="#0b0a0f" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Fowl Play — Grimm Folklore Kart Racer & Battle Arena" />
   <meta property="og:description" content="Free browser kart game by Burnt Thumb Works — Race Mode + Battle Arena Mode, built on public-domain Grimm fairy tales." />
   <meta property="og:url" content="https://burntthumbworks.com/games/fowl-play/play/" />
   <meta property="og:site_name" content="Burnt Thumb Works" />
   <style>
-    #btw-site-menu{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);
-      left:calc(env(safe-area-inset-left,0px) + 12px);z-index:50;
-      font-family:'Segoe UI',system-ui,-apple-system,sans-serif;display:flex;align-items:center;}
-    body.in-match #btw-site-menu,body.portal-build #btw-site-menu{display:none!important;}
-    .btw-corner-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;
-      padding:0;border-radius:10px;border:1px solid rgba(216,180,106,.32);
-      background:rgba(13,9,21,.72);color:#d8c8a8;cursor:pointer;
-      -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-      box-shadow:0 4px 12px rgba(0,0,0,.35);transition:border-color .16s,color .16s,background .16s;}
-    .btw-corner-btn:hover{border-color:#f59e2e;color:#ffd27a;background:rgba(24,18,38,.9);}
-    .btw-corner-btn:active{transform:translateY(1px);}
-    .btw-corner-btn:focus-visible,#btw-site-panel a:focus-visible,#btw-site-panel button:focus-visible{
-      outline:3px solid #f59e2e;outline-offset:2px;}
-    #btw-site-panel{position:absolute;top:44px;left:0;width:min(220px,calc(100vw - 24px));background:rgba(17,14,28,.96);
-      border:1px solid rgba(216,180,106,.38);border-radius:12px;padding:6px;
-      box-shadow:0 14px 36px rgba(0,0,0,.68);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);}
+    #btw-site-menu{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);
+      left:calc(env(safe-area-inset-left,0px) + 10px);z-index:50;
+      font-family:'Segoe UI',system-ui,-apple-system,sans-serif;display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+    .btw-pill{display:inline-flex;align-items:center;gap:6px;height:38px;min-width:38px;
+      padding:0 12px;border-radius:999px;border:1px solid rgba(216,180,106,.5);
+      background:rgba(11,10,15,.76);color:#e9dcc0;font-size:12.5px;font-weight:600;text-decoration:none;
+      cursor:pointer;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+      box-shadow:0 4px 14px rgba(0,0,0,.45);}
+    .btw-pill:hover{border-color:#f59e2e;color:#ffb84d;text-decoration:none;}
+    .btw-pill:active{transform:translateY(1px);}
+    #btw-site-panel{position:absolute;top:46px;left:0;width:220px;background:rgba(17,14,28,.98);
+      border:1px solid rgba(216,180,106,.45);border-radius:14px;padding:8px;
+      box-shadow:0 14px 38px rgba(0,0,0,.65);}
     #btw-site-panel[hidden]{display:none;}
     #btw-site-panel a,#btw-site-panel button{display:block;width:100%;box-sizing:border-box;
-      text-align:left;text-decoration:none;font:inherit;font-size:13.5px;color:#efe9f5;
-      background:transparent;border:0;border-radius:8px;padding:10px 12px;min-height:40px;cursor:pointer;}
-    #btw-site-panel a:hover,#btw-site-panel button:hover{background:rgba(216,180,106,.14);color:#ffd27a;}
-    #btw-site-panel .sub{font-size:11px;color:#b6abca;line-height:1.35;}
-    @media (max-width:420px),(max-height:520px){
-      #btw-site-menu{top:calc(env(safe-area-inset-top,0px) + 8px);left:calc(env(safe-area-inset-left,0px) + 8px);}
-      .btw-corner-btn{width:34px;height:34px;border-radius:9px;}
-    }
-    @media (min-width:1920px) and (min-height:1000px){
-      #btw-site-menu{top:calc(env(safe-area-inset-top,0px) + 26px);left:calc(env(safe-area-inset-left,0px) + 28px);}
-      .btw-corner-btn{width:44px;height:44px;border-radius:12px;}
-      #btw-site-panel{top:52px;width:250px;}
-      #btw-site-panel a,#btw-site-panel button{font-size:15px;padding:12px 14px;min-height:46px;}
-    }
+      text-align:left;text-decoration:none;font:inherit;font-size:14.5px;color:#efe9f5;
+      background:transparent;border:0;border-radius:9px;padding:11px 12px;min-height:44px;cursor:pointer;}
+    #btw-site-panel a:hover,#btw-site-panel button:hover{background:rgba(216,180,106,.16);color:#ffb84d;}
+    #btw-site-panel .sub{font-size:11.5px;color:#b6abca;line-height:1.35;}
   </style>
-  <script type="module" crossorigin src="./assets/index-B_sGF-AK.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-B--zukNf.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BWI612Og.css">
+  <script type="module" crossorigin src="./assets/index-Dj5fK5Et.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-FLB2RlDe.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-C6aj9cL4.css">
 </head>
 <body>
   <div id="app">
@@ -57,17 +47,16 @@
     <div id="ui-root"></div>
   </div>
 
-  <nav id="btw-site-menu" aria-label="Burnt Thumb Works navigation">
-    <button class="btw-corner-btn" id="btw-site-toggle" type="button" title="Burnt Thumb Works menu" aria-label="Site navigation" aria-haspopup="true" aria-expanded="false" aria-controls="btw-site-panel">
-      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="4" y1="17" x2="20" y2="17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-    </button>
+  <nav id="btw-site-menu" aria-label="Site navigation">
+    <a class="btw-pill" href="/games/fowl-play/" aria-label="Exit game to Fowl Play page">← Exit</a>
+    <button class="btw-pill" id="btw-site-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="btw-site-panel">☰ Site</button>
     <div id="btw-site-panel" hidden>
-      <button type="button" data-site="resume">Resume Game</button>
-      <a href="/games/fowl-play/" data-outbound-link="true">Fowl Play Hub</a>
-      <a href="/games/" data-outbound-link="true">All Games</a>
-      <a href="/apps.html" data-outbound-link="true">All Apps</a>
-      <a href="/" data-outbound-link="true">Burnt Thumb Works</a>
-      <span class="sub" style="display:block;padding:6px 12px 4px;">Press Esc or tap Pause during a match.</span>
+      <button type="button" data-site="resume">▶ Resume game</button>
+      <a href="/games/fowl-play/">← Fowl Play Overview</a>
+      <a href="/games/">🎮 All Games</a>
+      <a href="/apps.html">📱 All Apps</a>
+      <a href="/">⌂ Burnt Thumb Works Home</a>
+      <span class="sub" style="display:block;padding:6px 12px 4px;">In-game pause is at the top center (⏸) during a race or battle.</span>
     </div>
   </nav>
   <script>
@@ -89,6 +78,13 @@
         if (e.key === "Escape" && !p.hidden) close();
       });
     })();
-  </script>
+  </script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(function () {});
+      });
+    }
+  </script>
 </body>
 </html>

@@ -33,7 +33,7 @@ const TOKEN = process.env.GH_SYNC_TOKEN || process.env.GITHUB_TOKEN || "";
 const config = JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8"));
 const blockedExts = new Set((config.blockedExtensions || []).map((e) => e.toLowerCase()));
 const allowedWebExts = new Set([
-  ".html", ".htm", ".css", ".js", ".mjs", ".json", ".svg", ".png", ".jpg",
+  ".html", ".htm", ".css", ".js", ".mjs", ".json", ".webmanifest", ".svg", ".png", ".jpg",
   ".jpeg", ".webp", ".gif", ".ico", ".woff", ".woff2", ".ttf", ".otf",
   ".mp3", ".ogg", ".wav", ".mp4", ".webm", ".glb", ".gltf", ".bin", ".wasm", ".txt"
 ]);
