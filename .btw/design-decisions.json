@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T05:31:44.841Z",
+  "source": "btw-review-room",
+  "repo": "burntthumbworks.com",
+  "projectIds": [
+    "btw-site"
+  ],
+  "routedAssets": [
+    {
+      "fileName": "ChatGPT Image May 18, 2026, 07_07_00 PM_d258a5b2.png",
+      "targetSlot": "artwork-plate",
+      "status": "ROUTED",
+      "repoPath": "assets/promoted/artwork-plate__ChatGPT Image May 18, 2026, 07_07_00 PM_d258a5b2.png",
+      "promotedAt": "2026-12-06T04:04:39.769Z"
+    }
+  ],
+  "taggedAssets": [],
+  "projectDecisions": [
+    {
+      "key": "proj:btw-site:0:manuscript/split/heraldry/heraldic_beast_16.png",
+      "fileName": "heraldic_beast_16.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:00:31.815Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/split/heraldry/heraldic_beast_17.png",
+      "fileName": "heraldic_beast_17.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:00:34.377Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/split/heraldry/heraldic_beast_18.png",
+      "fileName": "heraldic_beast_18.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:00:36.621Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/split/heraldry/heraldic_beast_19.png",
+      "fileName": "heraldic_beast_19.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:00:38.393Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/split/heraldry/heraldic_beast_20.png",
+      "fileName": "heraldic_beast_20.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:00:40.685Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/split/heraldry/heraldic_beast_21.png",
+      "fileName": "heraldic_beast_21.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:00:43.396Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/split/heraldry/heraldic_beast_22.png",
+      "fileName": "heraldic_beast_22.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:00:46.088Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/split/heraldry/heraldic_beast_23.png",
+      "fileName": "heraldic_beast_23.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:00:50.272Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/pngs/JapaneseTattoo_-03.png",
+      "fileName": "JapaneseTattoo_-03.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:00.301Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/pngs/JapaneseTattoo_-02.png",
+      "fileName": "JapaneseTattoo_-02.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:02.707Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/pngs/JapaneseTattoo_-01.png",
+      "fileName": "JapaneseTattoo_-01.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:04.466Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/pngs/JapaneseTattoo_-09.png",
+      "fileName": "JapaneseTattoo_-09.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:15.234Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/pngs/JapaneseTattoo_-13.png",
+      "fileName": "JapaneseTattoo_-13.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:30.906Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/ornaments/heraldic-lion-rampant.png",
+      "fileName": "heraldic-lion-rampant.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:34.229Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/ornaments/contact-figure.png",
+      "fileName": "contact-figure.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:36.324Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/ornaments/heraldic-stag.png",
+      "fileName": "heraldic-stag.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:39.284Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/ornaments/manuscript-border-ribbon.png",
+      "fileName": "manuscript-border-ribbon.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:41.503Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/games/fowl-play-steed.png",
+      "fileName": "fowl-play-steed.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:49.528Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/games/hook-and-skein-weaver.png",
+      "fileName": "hook-and-skein-weaver.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:50.599Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/games/scarward-vrakoni-beast.png",
+      "fileName": "scarward-vrakoni-beast.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:52.609Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/apps/garden-sage-botanical.png",
+      "fileName": "garden-sage-botanical.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:54.107Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/apps/pantry-panda-guardian.png",
+      "fileName": "pantry-panda-guardian.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:01:56.829Z"
+    },
+    {
+      "key": "proj:btw-site:0:manuscript/apps/pantry-panda-harvest.png",
+      "fileName": "pantry-panda-harvest.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:02:01.080Z"
+    },
+    {
+      "key": "proj:btw-site:0:has/hook-and-skein-mark.svg",
+      "fileName": "hook-and-skein-mark.svg",
+      "status": "approved",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:02:04.266Z"
+    },
+    {
+      "key": "proj:btw-site:0:apps/retromaster-3000-cover.png",
+      "fileName": "retromaster-3000-cover.png",
+      "status": "quarantine",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:02:10.079Z"
+    },
+    {
+      "key": "proj:btw-site:0:apps/stationping-icon.png",
+      "fileName": "stationping-icon.png",
+      "status": "disliked",
+      "note": "",
+      "bucket": "BurntThumbWorks.com",
+      "updatedAt": "2026-12-02T18:02:12.705Z"
+    },
+    {
+      "key": "d258a5b2ea792f33307db1aeed8ba82491fe4bb8aee505448bdf2e35e69948d3",
+      "fileName": "ChatGPT Image May 18, 2026, 07_07_00 PM_d258a5b2.png",
+      "status": "approved",
+      "note": "",
+      "bucket": "99_Unsorted_Inbox",
+      "updatedAt": "2026-12-06T04:04:38.489Z"
+    }
+  ],
+  "studioBrandAndFontDecisions": []
+}
