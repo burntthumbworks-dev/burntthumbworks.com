@@ -48,7 +48,7 @@
       "stageDetail": "Alpha · Playable Opening Chapter",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-05",
       "liveSliceUrl": "/games/the-hook-and-skein/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/the-hook-and-skein/",
@@ -58,8 +58,12 @@
         "poster": "/assets/manuscript/games/hook-and-skein-weaver.png",
         "caption": "The Hook and the Skein — Alpha Preview"
       },
-      "latestNote": "Playable Low Vale opening chapter (Saros 363) in active Alpha, paired with the Scarward borderland watch.",
+      "latestNote": "Playable Low Vale opening chapter (Saros 363) in active Alpha with Survival/Skein/Rust tracking and Offline-AI Narrator support.",
       "recentUpdates": [
+        {
+          "date": "2026-12-05",
+          "summary": "Added Character Opening, Survival/Skein/Rust tallies, and Offline-AI Narrator adapter to the Alpha build."
+        },
         {
           "date": "2026-12-02",
           "summary": "Flagship Alpha slice wired to automated repository updates on the Digital Grimoire."
@@ -75,10 +79,10 @@
       "title": "Scarward",
       "category": "game",
       "stage": "Alpha",
-      "stageDetail": "Alpha · Playable Borderland Watch",
+      "stageDetail": "Alpha · Playable Tactical JRPG",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-05",
       "liveSliceUrl": "/games/scarward/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/scarward/",
@@ -86,13 +90,17 @@
         "available": false,
         "src": "/assets/previews/scarward-preview.mp4",
         "poster": "/assets/manuscript/games/scarward-vrakoni-beast.png",
-        "caption": "Scarward — Holding-Circle Watch Preview"
+        "caption": "Scarward — Tactical Isometric JRPG Preview"
       },
-      "latestNote": "5-wave Standard Watch and 10-wave Deep Watch playable in browser with the Rust Dial and twin order disciplines.",
+      "latestNote": "Turn-based tactical isometric JRPG under The Hook and the Skein IP (Saros 363), featuring three parallel campaigns and the Rust Dial.",
       "recentUpdates": [
         {
+          "date": "2026-12-05",
+          "summary": "Pivoted to a retro GBA/DS turn-based tactical isometric JRPG with PixiJS WebGL2 pixel scaling, custom tiles, and three eclipse-gated campaigns."
+        },
+        {
           "date": "2026-12-02",
-          "summary": "Companion Alpha watch wired into the automated Grimoire build feed."
+          "summary": "Companion Alpha slice wired into the automated Grimoire build feed."
         }
       ]
     },
@@ -109,8 +117,8 @@
       "liveSliceLabel": null,
       "pageUrl": "/apps/retromaster-3000/",
       "videoPreview": {
-        "available": false,
-        "src": "/assets/previews/retromaster-3000-preview.mp4",
+        "available": true,
+        "src": "/assets/previews/retromaster-3000-preview.webm",
         "poster": "/assets/apps/retromaster-3000-cover.png",
         "caption": "RetroMaster 3000 — 3D Console Hub & LAN Home Portal Reel"
       },
@@ -143,8 +151,8 @@
       "liveSliceLabel": "Open Live Slice",
       "pageUrl": "/garden-sage.html",
       "videoPreview": {
-        "available": false,
-        "src": "/assets/previews/garden-sage-preview.mp4",
+        "available": true,
+        "src": "/assets/previews/garden-sage-preview.webm",
         "poster": "/assets/manuscript/apps/garden-sage-flora.png",
         "caption": "Garden Sage — Raised Beds, Seed Trays & Frost Window Preview"
       },
@@ -177,8 +185,8 @@
       "liveSliceLabel": "Open Live Slice",
       "pageUrl": "/pantry-panda.html",
       "videoPreview": {
-        "available": false,
-        "src": "/assets/previews/pantry-panda-preview.mp4",
+        "available": true,
+        "src": "/assets/previews/pantry-panda-preview.webm",
         "poster": "/assets/manuscript/apps/pantry-panda-guardian.png",
         "caption": "Pantry Panda — Kitchen Larder & Meal Matching Preview"
       },

@@ -65,13 +65,20 @@
 
   --rubric: #9E2F1E;
   --rubric-lit: #C94632;
+  --rubric-dark: #5A180E;
+  --rubric-ink: #E06450;
   --rubric-wash: rgba(158, 47, 30, 0.16);
   --rubric-line: rgba(158, 47, 30, 0.52);
+
+  /* Legacy alias reconciliation (Two-Volume Grimoire Contract) */
+  --bone: var(--parchment);
+  --bone-dim: var(--parchment-dim);
 
   /* Typography */
   --font-display: 'Spectral', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
   --font-blackletter: 'Grenze Gotisch', 'Spectral', Georgia, serif;
   --font-prose: 'Spectral', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+  --font-serif: var(--font-prose);
   --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 
   /* Geometry & Rhythm */
@@ -761,7 +768,7 @@ img, svg {
   min-height: 18px;
   background: transparent;
   border: 0;
-  color: var(--rubric-lit);
+  color: var(--rubric-ink);
   font-family: var(--font-prose);
   font-size: 0.85rem;
   font-weight: 700;
@@ -2016,6 +2023,75 @@ img, svg {
     width: 100%;
     justify-content: space-between;
   }
+}
+
+/* ==========================================================================
+   ASSET-LOCKED MANUSCRIPT FRAMING & ORNAMENTS (Two-Volume Grimoire Contract)
+   ========================================================================== */
+
+.folio-plate {
+  background: var(--vellum-inset);
+  border: 1px solid var(--brass-hairline);
+  padding: 0.5rem;
+}
+
+.folio-plate img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.folio-plate--double {
+  background: var(--vellum-dark);
+  border: 1px solid var(--brass-line);
+  padding: 5px;
+}
+
+.folio-plate--double__inner {
+  background: var(--vellum-inset);
+  border: 1px solid var(--brass-hairline);
+  padding: 0.65rem;
+}
+
+.folio-plate--double img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-block: clamp(1.75rem, 3.5vw, 2.75rem);
+  padding-block: 0.45rem;
+  border-top: 1px solid var(--brass-hairline);
+  border-bottom: 1px solid var(--brass-hairline);
+}
+
+.ornament-divider img {
+  max-height: 44px;
+  width: auto;
+  height: auto;
+  opacity: 0.72;
+  object-fit: contain;
+}
+
+.marginalia-crest {
+  background: var(--vellum-inset);
+  border: 1px solid var(--brass-hairline);
+  padding: 0.45rem;
+  max-width: 168px;
+  margin: 0;
+}
+
+.marginalia-crest img {
+  width: 100%;
+  height: auto;
+  display: block;
+  opacity: 0.88;
 }
 
 @media (prefers-reduced-motion: reduce) {
