@@ -5,7 +5,7 @@
  * Verifies:
  * 1. Zero external network calls (CDNs, external fonts, external scripts)
  * 2. < 150 KB cold-load payload in Lite mode
- * 3. Clean site flow (public .ribbon-nav strictly Home/Games/Apps; zero outbound links to unlisted pages; noindex,nofollow on unlisted pages; clean sitemap.xml)
+ * 3. Clean site flow (public nav.grimoire-nav strictly Grimoire/Games/Utilities per AGENTS.md; redirect stubs exempt; zero outbound links to unlisted pages; noindex,nofollow on unlisted pages; clean sitemap.xml)
  * 4. Explicit width and height attributes on all images matching PNG dimensions (zero CLS)
  * 5. Zero broken internal links across public and unlisted HTML pages
  * 6. translate="no" coverage on brand, game, and app proper names
@@ -56,8 +56,13 @@ const publicPages = [
   'pantry-panda.html',
   'apps/pantry-panda/index.html',
   'apps/the-hook-and-skein/index.html',
+  'apps/retromaster-3000/index.html',
   '404.html'
 ];
+
+// Legacy-path redirect stubs (meta refresh) carry no chrome; exempt them from nav/name/colophon checks.
+const isRedirectStub = (html) => /http-equiv=["']refresh["']/i.test(html);
+const EXPECTED_NAV = ['Grimoire', 'Games', 'Utilities'];
 
 const unlistedPages = [
   'contact.html',
@@ -156,20 +161,22 @@ for (const pageRel of publicPages) {
     publicUnlistedLinks.push(`${pageRel}: ${badHrefs.join(', ')}`);
   }
 
-  const ribbonMatch = content.match(/<div\s+class=["']ribbon-nav["'][^>]*>([\s\S]*?)<\/div>/i);
+  if (isRedirectStub(content)) continue;
+
+  const ribbonMatch = content.match(/<nav\s+class=["']grimoire-nav["'][^>]*>([\s\S]*?)<\/nav>/i);
   if (!ribbonMatch) {
-    navDeviations.push(`${pageRel}: missing .ribbon-nav`);
+    navDeviations.push(`${pageRel}: missing nav.grimoire-nav`);
   } else {
     const tabs = [...ribbonMatch[1].matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)]
       .map(m => m[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim());
-    if (JSON.stringify(tabs) !== JSON.stringify(['Home', 'Games', 'Apps'])) {
+    if (JSON.stringify(tabs) !== JSON.stringify(EXPECTED_NAV)) {
       navDeviations.push(`${pageRel}: ${JSON.stringify(tabs)}`);
     }
   }
 }
 
 assert(publicUnlistedLinks.length === 0, 'Zero outbound links to unlisted/non-game/app pages from public pages', publicUnlistedLinks.length ? publicUnlistedLinks.join(' | ') : 'Public site strictly scoped to Home, Games, and Apps');
-assert(navDeviations.length === 0, 'Public .ribbon-nav strictly contains Home, Games, Apps on all public pages', navDeviations.length ? navDeviations.join(' | ') : `${publicPages.length}/${publicPages.length} public pages match`);
+assert(navDeviations.length === 0, 'Public nav.grimoire-nav strictly contains Grimoire, Games, Utilities on all public pages', navDeviations.length ? navDeviations.join(' | ') : `${publicPages.length}/${publicPages.length} public pages match (redirect stubs exempt)`);
 
 const missingNoindex = [];
 for (const pageRel of unlistedPages) {
@@ -320,6 +327,7 @@ for (const pageRel of publicPages) {
   const pagePath = join(REPO_ROOT, pageRel);
   if (!existsSync(pagePath)) continue;
   const content = readFileSync(pagePath, 'utf8');
+  if (isRedirectStub(content)) continue;
 
   let nameCheckCount = 0;
   for (const name of properNames) {
@@ -435,7 +443,9 @@ const missingColophon = publicPages
   .filter((rel) => rel !== '404.html' && !rel.startsWith('apps/'))
   .filter((rel) => {
     const p = join(REPO_ROOT, rel);
-    return existsSync(p) && !readFileSync(p, 'utf8').includes(peerageColophon);
+    if (!existsSync(p)) return false;
+    const html = readFileSync(p, 'utf8');
+    return !isRedirectStub(html) && !html.includes(peerageColophon);
   });
 assert(missingColophon.length === 0, 'Public studio pages carry canonical peerage colophon', missingColophon.length ? `Missing in: ${missingColophon.join(', ')}` : 'Canonical colophon present');
 

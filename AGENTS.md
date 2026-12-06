@@ -38,7 +38,7 @@ Burnt Thumb Works does **not** give away commercial or standalone software for f
   - Keep the actual company crest (`/assets/crest-mark.png`) in the header bar and folio turn bar; keep Latin footers (`Liber I–V`, `MS. BTW-YYYY`, `Liber II · Uncus et Filum`).
   - Keep buttons aligned cleanly in equal-width columns (`.folio-tabs`, `.register-row__links`).
 - **Identity & Navigation**:
-  - Stewarded strictly by: **"His Grace, The Duke of Errol, The Dude of Greenthumb Abbey"**. Never include any real personal name.
+  - Stewarded strictly by: **"His Grace the Duke of Errol a Dude of Greenthumb Abbey"**. Never include any real personal name.
   - Include direct links to **Greenthumb Abbey** (`https://greenthumbabbey.com/`).
   - Navigation is strictly: **Grimoire** (Home), **Games**, **Utilities**.
   - Never add an About page, AI-product positioning, or subscription/pricing hype.
