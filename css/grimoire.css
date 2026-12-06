@@ -1010,6 +1010,19 @@ img, svg {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
 }
 
+.sigil-plate__video {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid rgba(198, 156, 70, 0.35);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  background: #060b08;
+}
+
 .sigil-plate__svg--seal {
   width: min(290px, 100%);
 }
