@@ -45,7 +45,7 @@
       "stage": "Alpha",
       "distribution": "playable-demo",
       "manifestPath": "grimoire-manifest.json",
-      "demoSourceDirs": ["dist", "build", "web-demo", "play", "web"],
+      "demoSourceDirs": ["dist", "build", "web-demo", "play"],
       "demoDestDir": "games/the-hook-and-skein/play",
       "videoSourcePaths": ["preview/the-hook-and-skein-preview.mp4", "preview/preview.mp4", "preview/preview.webm"],
       "videoDestPath": "assets/previews/the-hook-and-skein-preview.mp4",
