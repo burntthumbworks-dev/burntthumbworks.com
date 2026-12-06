@@ -76,7 +76,7 @@
     },
     "scarward": {
       "slug": "scarward",
-      "title": "Scarward",
+      "title": "Scarward: The Last Watch",
       "category": "game",
       "stage": "Alpha",
       "stageDetail": "Alpha · Playable Tactical JRPG",
@@ -90,17 +90,17 @@
         "available": true,
         "src": "/assets/previews/scarward-preview.webm",
         "poster": "/assets/manuscript/games/scarward-vrakoni-beast.png",
-        "caption": "Scarward — Tactical Isometric JRPG Preview"
+        "caption": "Scarward: The Last Watch — Tactical Isometric JRPG Preview"
       },
-      "latestNote": "Turn-based tactical isometric JRPG under The Hook and the Skein IP (Saros 363), featuring three parallel campaigns and the Rust Dial.",
+      "latestNote": "Standalone turn-based tactical isometric JRPG set before The Hook and the Skein MUD—detailing the release of the Great Betrayer from his imprisonment in the In-Between.",
       "recentUpdates": [
         {
-          "date": "2026-12-05",
-          "summary": "Pivoted to a retro GBA/DS turn-based tactical isometric JRPG with PixiJS WebGL2 pixel scaling, custom tiles, and three eclipse-gated campaigns."
+          "date": "2026-12-06",
+          "summary": "Promoted Scarward: The Last Watch to its own standalone Grimoire folio and upgraded to the Phaser 4.2.1 tactical JRPG build with 3 parallel campaigns."
         },
         {
-          "date": "2026-12-02",
-          "summary": "Companion Alpha slice wired into the automated Grimoire build feed."
+          "date": "2026-12-05",
+          "summary": "Pivoted to a retro GBA/DS turn-based tactical isometric JRPG with custom isometric tiles, animated 8x4 idle sheets, and three eclipse-gated campaigns."
         }
       ]
     },
