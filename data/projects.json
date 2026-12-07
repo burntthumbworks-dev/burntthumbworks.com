@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-07T16:10:00.000Z",
+  "syncedAt": "2026-12-07T19:43:33.175Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -109,10 +109,10 @@
       "title": "RetroMaster 3000",
       "category": "utility",
       "stage": "Video Preview",
-      "stageDetail": "Video Preview · Live Gameplay & LAN Showcase",
+      "stageDetail": "Video Preview · Installable PWA & LAN Multiplayer Hub",
       "distribution": "video-preview",
-      "version": "Preview",
-      "updatedAt": "2026-12-02",
+      "version": "PWA",
+      "updatedAt": "2026-12-07",
       "liveSliceUrl": null,
       "liveSliceLabel": null,
       "pageUrl": "/apps/retromaster-3000/",
@@ -120,10 +120,14 @@
         "available": true,
         "src": "/assets/previews/retromaster-3000-preview.webm",
         "poster": "/assets/apps/retromaster-3000-cover.png",
-        "caption": "RetroMaster 3000 — Personal 3D Arcade, Live Gameplay & Family Portal"
+        "caption": "RetroMaster 3000 — 3D Arcade, Installable PWA & LAN Multiplayer Hub"
       },
-      "latestNote": "Showcased via video preview only. Self-hosted 3D arcade hub for PC, Fire TV, and Google TV over home LAN.",
+      "latestNote": "Installable PWA with offline shell/library caching, Home LAN Multiplayer Hub with live device presence and Wi-Fi invites, CRT/Glow/LCD visual modes, and local AI Player 2 sparring.",
       "recentUpdates": [
+        {
+          "date": "2026-12-07",
+          "summary": "Installable PWA with offline caching, Home LAN Multiplayer Hub with live device presence & Wi-Fi invites, CRT/Glow/LCD visual modes, and local AI Player 2 mode."
+        },
         {
           "date": "2026-12-02",
           "summary": "Refined gamepad, Home Portal, and virtual-pad controls for a smoother couch-side experience."
