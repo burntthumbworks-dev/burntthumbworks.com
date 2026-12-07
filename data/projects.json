@@ -225,6 +225,46 @@
           "summary": "Published playable 3D WebGL Alpha demo to the Digital Grimoire."
         }
       ]
+    },
+    "riffbox": {
+      "slug": "riffbox",
+      "title": "RiffBox",
+      "category": "utility",
+      "stage": "Preview",
+      "stageDetail": "Commercial Showcase · Self-Hosted Theater PWA",
+      "distribution": "video-preview",
+      "version": "Preview",
+      "updatedAt": "2026-12-07",
+      "liveSliceUrl": null,
+      "liveSliceLabel": null,
+      "pageUrl": "/apps.html#riffbox-heading",
+      "latestNote": "Self-hosted movie theater PWA with local disc ripping, private SQLite media vault, and BYOK AI riff companions.",
+      "recentUpdates": [
+        {
+          "date": "2026-12-07",
+          "summary": "Added RiffBox to the Burnt Thumb Works Digital Grimoire."
+        }
+      ]
+    },
+    "cardseer": {
+      "slug": "cardseer",
+      "title": "CardSeer",
+      "category": "utility",
+      "stage": "Preview",
+      "stageDetail": "In Development · Trading Card Vault & AI Appraisal",
+      "distribution": "video-preview",
+      "version": "Preview",
+      "updatedAt": "2026-12-07",
+      "liveSliceUrl": null,
+      "liveSliceLabel": null,
+      "pageUrl": "/apps.html#cardseer-heading",
+      "latestNote": "Mystical trading card vault and binder ledger with upcoming bring-your-own-key AI card valuation.",
+      "recentUpdates": [
+        {
+          "date": "2026-12-07",
+          "summary": "Added CardSeer to the Burnt Thumb Works Digital Grimoire."
+        }
+      ]
     }
   }
 }
