@@ -205,6 +205,26 @@
           "summary": "Dual European (fresh) and Prepper (staples) rhythms with deterministic on-hand meal matching."
         }
       ]
+    },
+    "iron-reliquary": {
+      "slug": "iron-reliquary",
+      "title": "Iron Reliquary",
+      "category": "game",
+      "stage": "Alpha",
+      "stageDetail": "Alpha · Playable 3D WebGL Demo",
+      "distribution": "playable-demo",
+      "version": "Alpha",
+      "updatedAt": "2026-12-07",
+      "liveSliceUrl": "/games/iron-reliquary/play/",
+      "liveSliceLabel": "Play Alpha",
+      "pageUrl": "/games/#iron-reliquary-heading",
+      "latestNote": "Standalone 3D WebGL tactical action game in The Hook and the Skein (Saros 363) universe with manual pre-repeater reload and cel-shaded anime combat.",
+      "recentUpdates": [
+        {
+          "date": "2026-12-07",
+          "summary": "Published playable 3D WebGL Alpha demo to the Digital Grimoire."
+        }
+      ]
     }
   }
 }
