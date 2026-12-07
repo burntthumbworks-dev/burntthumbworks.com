@@ -1,5 +1,731 @@
 "use strict";
 (() => {
+  // src/chronicle-data.ts
+  var WORLD_CHRONICLE_ENTRIES = [
+    {
+      "id": "00_chronicle_notes_chronicle_gaps",
+      "slug": "00_chronicle_notes_chronicle_gaps",
+      "section": "00_Chronicle_Notes",
+      "sectionLabel": "Chronicle Notes",
+      "title": "Chronicle Gaps & Disputed Records",
+      "summary": "This ledger records what is unrecorded, disputed, or still provisional in the historical and geographical record at Saros 363. No chronicler may invent facts to fill these gaps.",
+      "body": `This ledger records what is **unrecorded, disputed, or still provisional** in the historical and geographical record at **Saros 363**. No chronicler may invent facts to fill these gaps.
+
+---
+
+## 1. Unrecorded & Disputed History
+- **The Origin of the First Shearing:** Beyond the certainty that the original Working was performed at the Origin Scar and ruptured the Foundation Chain, the names of the pre-Shearing architects (save for the Great Betrayer) and their exact motives are lost or suppressed.
+- **The Flaw in the First Seal:** Chroniclers agree the First Seal was designed to last 365 Saroi rather than forever, but whether that limit was forced by haste during the First War or by a deliberate sabotage remains disputed.
+- **The Three Falls & Lost Cities:** Named cities destroyed during the First War ("Wound Cities") and cities hollowed during Falls I\u2013III are preserved only in fragmentary ballads. Which specific Fall deepened the Drowned Cradle scar is unrecorded.
+- **The Great Betrayer's Escape:** It is known that the Great Betrayer broke free of the In-Between and walks the Scar at Saros 363, likely crossing where the veil is thinnest, but the exact date and mechanism of his escape are unknown.
+- **Loss of the Origin Scar:** The Joined Hands once held oversight of the Origin Scar before the widening Scar engulfed it; the exact Saros in which the last sister-garrison withdrew to the Anatolian High Seats is unrecorded.
+
+---
+
+## 2. Unwritten Geography & Provisional Names
+- **Provisional Geographic & Polity Names:** Aside from **The Blackspine** and **Lowvale**, working chronicler designations for distant lands and polities (such as *Antakya Hold*, *Han Reach*, and the *Long Watch Compact*) remain subject to revision as +70m regional surveys deepen.
+- **The Mid-Atlantic Morphed Atlas:** Surrounding **Lowvale** and **The Blackspine**, thirty regional highland towns, passes, ruins, and drowned coastal reefs have been charted via the +70m elevation model (see The Mid-Atlantic Marches and Drowned Coasts). Their local histories, clan oaths, and Watch-House lineages remain to be chronicled in detail.
+- **Unnamed Realms:** Polities along the **Iron Coast**, the northern seas beyond the **Sundered Isles**, and the deep **Long Steppe** remain largely unmapped in central archives.
+- **The Ten Stillbound Prisons:** All ten Stillbound are sealed within the Scar, but their exact coordinates and individual titles are deliberately omitted from public records. One candidate site lies beneath the volcanic **Salt Lake Scar** in the High Heart.
+- **The Northern Fortress-City:** A major Joined Hands seal-maintenance fortress and deep-bunker observatory exists in the western continent (known in working notes as *NORATH*), though its public name and civilian population remain unrecorded.
+
+---
+
+## 3. Superseded & Disputed Terminology
+- **The Loom:** Proved not to exist. References to "the Loom" survive only as a deceptive recruitment doctrine spread by The Thirty-Three and the Null Weaver.
+- **Hereditary "Hard Knots" & "Snaith":** Older ballads spoke of rare bloodline-bound figures immune or destined to bear the Skein alone; modern Joined Hands archivists reject these tales as romantic distortions. Skein potential is universal, though perilous.
+- **Older "300-Year Cycle" Reckoning:** Provincial almanacs occasionally cite a 300-year catastrophe cycle; official observatories at the Sky Throne and Anatolian High Seats confirm the true Measure is 365 Saroi (~6,581 years) from the First Sealing.`,
+      "links": [
+        "The Origin Scar and the Global Scar",
+        "The Skein, the Tension, and the Spool",
+        "The Great Betrayer and the Ten Stillbound",
+        "The Drowned World",
+        "The Joined Hands",
+        "The Mid-Atlantic Marches and Drowned Coasts",
+        "The Thirty-Three",
+        "The Null Weaver and the Hollow Ecology"
+      ]
+    },
+    {
+      "id": "01_ages_and_eclipses_the_first_sealing_and_the_measure",
+      "slug": "01_ages_and_eclipses_the_first_sealing_and_the_measure",
+      "section": "01_Ages_and_Eclipses",
+      "sectionLabel": "Ages & Eclipses",
+      "title": "The First Sealing and the Measure",
+      "summary": "World Chronicle \xB7 Saros 0 to Saros 362",
+      "body": "World Chronicle \xB7 *Saros 0 to Saros 362*\n\n---\n\n## Overview\nThe First War ended not in total victory, but in a desperate containment Working known as **the First Sealing**. That act established **Saros 0**\u2014the zero-point of **the Measure**, the 365-Saros lifespan of the Seal (roughly 6,581 years). Common folk across the uplands and river valleys call this long era of endurance **the Long Hold**.\n\n---\n\n## The Flawed Seal (Saros 0)\nThe Seal forged at the end of the First War was never permanent. It achieved three things at terrible cost:\n1. It bound the Great Betrayer into **the In-Between**, the lightless threshold between worlds.\n2. It froze **the Ten Stillbound** inside ten real-world prison sites, which now lie buried deep within the Scar.\n3. It slowed the bleeding of the Rift enough for humanity to rebuild above the +70m tide-line.\n\nHowever, the remaining twenty-two leaders of The Thirty-Three shattered into bitter post-Sealing wars among themselves, scarring western volcanic basins and driving their surviving remnants underground into hidden two-by-two cells.\n\n---\n\n## The Three Falls and the Fourth Rise\nBetween Saros 0 and **Saros 363**, human civilization rose and broke three times before entering its current fourth age:\n\n- **Rise I & Fall I:** As the memory of the First War faded, the Seal suffered its first major two-Saros breach window. The Great Betrayer walked briefly in a weakened shadow, and the first post-Sealing iteration of The Thirty-Three took root.\n- **Rise II & Fall II:** The First War passed into nursery rhyme and hearth-legend. Distorted rites and quiet missionary infiltration hollowed border towns before The Joined Hands could seal the breaches.\n- **Rise III & Fall III:** The most sophisticated civilization since the Old Age collapsed in the worst pre-Watch catastrophe. During Fall III, the Thirty-Three nearly unsealed one of the Ten Stillbound, widening the Scar permanently across entire valleys.\n- **The Fourth Rise:** Humanity rebuilt once more\u2014agrarian, clan-bound in the uplands, fortified along the Borderland Marches\u2014arriving at **Saros 363** with only two Saroi remaining on the Measure.\n\n---\n\n## See Also\n- The First Shearing and the First War\n- The Saros and the Last Watch\n- The Great Betrayer and the Ten Stillbound\n- CHRONICLE_GAPS",
+      "links": [
+        "INDEX",
+        "The Great Betrayer and the Ten Stillbound",
+        "The Origin Scar and the Global Scar",
+        "The Thirty-Three",
+        "The Joined Hands",
+        "The Lantern Roads and Borderland Marches",
+        "The First Shearing and the First War",
+        "The Saros and the Last Watch",
+        "CHRONICLE_GAPS"
+      ]
+    },
+    {
+      "id": "01_ages_and_eclipses_the_first_shearing_and_the_first_war",
+      "slug": "01_ages_and_eclipses_the_first_shearing_and_the_first_war",
+      "section": "01_Ages_and_Eclipses",
+      "sectionLabel": "Ages & Eclipses",
+      "title": "The First Shearing and the First War",
+      "summary": "World Chronicle \xB7 Age of Rupture (Pre-Measure)",
+      "body": "World Chronicle \xB7 *Age of Rupture (Pre-Measure)*\n\n---\n\n## Overview\nRoughly six and a half millennia before **Saros 363**, the world was broken by a single cataclysmic act known as **the First Shearing**. In that hour, a Working of terrible ambition\u2014performed at what is now called the Origin Scar\u2014tore the boundary between this reality and the Other World, cleft the moon in two, and unleashed a thirty-six-year struggle for human survival known as **the First War**.\n\n---\n\n## The Breaking of the World\nPrior to the Shearing, an Old-Age civilization spanned the globe with stone, iron, and high-craft infrastructure. Its scholars and artificers studied the deep architecture of causality\u2014the Foundation Chain\u2014and performed a Working at the Origin Scar that failed catastrophically:\n\n1. **The Split Moon & The Rift:** The moon was visibly cleft in two, and a permanent silver-edged wound\u2014**the Rift**\u2014opened across the sky. Both remain visible to every living person six thousand years later.\n2. **The Origin Scar:** The ground beneath the Working never healed. It became the deepest, most permanent wound on the planet, from which the Scar later spread.\n3. **The Drowned Seas:** In the decades and centuries following the rupture, the polar ice caps melted away completely. Sea levels rose roughly seventy meters above the Old-Age shoreline, drowning coastal cities, river deltas, and fertile lowlands beneath the new seas.\n4. **The Rust:** The botched Shearing poisoned the Skein itself, leaving behind the Rust\u2014a lingering spiritual and mental corruption that afflicts those who draw too deeply on the Tension, especially men.\n\n---\n\n## The First War (~2 Saroi / ~36 Years)\nWith the veil torn open, the Top Eleven\u2014led by **the Great Betrayer**\u2014moved openly alongside The Thirty-Three and poured Vrakoni and Hollow Court horrors into the world.\n\nHumanity survived only because scattered remnants rallied around two pillars:\n- **The Woman:** A mythic figure remembered in fragments across every surviving continent, around whom the earliest defenders organized.\n- **The Joined Hands:** The sisterhood that formed to coordinate refuge, lunar observation, and the containment of the Skein, laying the foundations of the order that endures today.\n\nThe First War raged for approximately two Saroi\u2014roughly thirty-six years\u2014burning and hollowing Old-Age cities across the continents before culminating in the First Sealing.\n\n---\n\n## Gaps in the Record\n- The exact names of the Old-Age cities destroyed during the First War are largely lost to the Chronicle Gaps.\n- No surviving archive records the full personal name of the Woman or the pre-Shearing titles of the Top Eleven.\n\n---\n\n## See Also\n- The First Sealing and the Measure\n- The Origin Scar and the Global Scar\n- The Great Betrayer and the Ten Stillbound\n- The Drowned World",
+      "links": [
+        "INDEX",
+        "The Origin Scar and the Global Scar",
+        "The Null Weaver and the Hollow Ecology",
+        "The Skein, the Tension, and the Spool",
+        "The Drowned World",
+        "The Rust and the Six Stages",
+        "The Great Betrayer and the Ten Stillbound",
+        "The Thirty-Three",
+        "The Joined Hands",
+        "The First Sealing and the Measure",
+        "CHRONICLE_GAPS"
+      ]
+    },
+    {
+      "id": "01_ages_and_eclipses_the_flaw_in_the_first_seal",
+      "slug": "01_ages_and_eclipses_the_flaw_in_the_first_seal",
+      "section": "01_Ages_and_Eclipses",
+      "sectionLabel": "Ages & Eclipses",
+      "title": "The Flaw in the First Seal",
+      "summary": "World Chronicle \xB7 Saros 363",
+      "body": "World Chronicle \xB7 *Saros 363*\n\n---\n\n## Overview\nIt was forced by, we don't really know, like, we could say it was, some say it was haste, some say it was sabotage, but, you know, who knows.\n\n---\n\n## See Also\n- INDEX\n- CHRONICLE_GAPS",
+      "links": [
+        "INDEX",
+        "CHRONICLE_GAPS"
+      ]
+    },
+    {
+      "id": "01_ages_and_eclipses_the_saros_and_the_last_watch",
+      "slug": "01_ages_and_eclipses_the_saros_and_the_last_watch",
+      "section": "01_Ages_and_Eclipses",
+      "sectionLabel": "Ages & Eclipses",
+      "title": "The Saros and the Last Watch",
+      "summary": "World Chronicle \xB7 Current Era: Saros 363",
+      "body": `World Chronicle \xB7 *Current Era: Saros 363*
+
+---
+
+## Overview
+Time and danger in the world are governed by **the Saros**\u2014the neutral, natural astronomical cycle of eclipses lasting **18 years, 11 days, and 8 hours** (223 synodic months). As the proverb of The Joined Hands observes: *"The Saros does not speak. It returns."* Neither the moon nor the Saros is evil; rather, eclipse geometry acts like an ocean tide upon the Scar and the Skein.
+
+At **Saros 363**, only two Saroi (~36 years) remain before the projected dissipation of the First Seal at **Saros 365**. This final two-Saros window is known as **the Last Watch**.
+
+---
+
+## The Five Lunar Pressure Layers
+Observatories at the Sky Throne and Anatolian High Seats track five nested cycles of pressure:
+
+1. **Monthly Phases:**
+   - *New Moon:* Dark nights favored by covert Thirty-Three work and creeping Rust.
+   - *Waxing Moon:* Restless dreams, humming Old-Age ruins, and fraying Workings.
+   - *Full Moon:* Peak Rift-light, heightened Vrakoni aggression, and strict curfews along scar-adjacent coasts.
+   - *Waning Moon:* Aftermath, salvage, and ward repair.
+2. **One Saros (~18.03 Years \u2014 "A Return"):** A generational echo of prior eclipse alignments.
+3. **Three Saroi (~54.09 Years \u2014 "The Exeligmos / Regional Echo"):** Eclipse tracks drift back over the same longitude, triggering formal **Watch Seasons** and road closures.
+4. **Eleven Saroi (~198.32 Years \u2014 "The Eleventh Return"):** Global thinning of the Seal; Watch-bells ring across continents (*"The Saros is coming"*).
+5. **Thirty-Three Saroi (~594.97 Years \u2014 "The Thirty-Third Return"):** Catastrophic resonance across the entire Thirty-Three hierarchy.
+
+---
+
+## Shearfall and the Line
+Even during an eclipse, the entire night side of the planet does not suffer **Shearfall**. The night-side sky is a broad field of dreams, Rust sensitivity, and agitated gates, but true **Shearfall**\u2014where Vrakoni fall from the sky and new **Cuts** are carved into the earth\u2014occurs only along a narrow, calculable band called **the Shearing Front** or **the Line**.
+
+Outside the permanent Scar, eclipses thin the veil, yet they do not summon monsters automatically; an active ritual Working is required to pull Vrakoni or open a rift along the Line.
+
+---
+
+## The Crisis of Saros 363
+Three conditions make **Saros 363** uniquely perilous:
+1. **The Great Betrayer is Free:** The Great Betrayer has escaped the In-Between and walks the Scar openly, working to unlock the Ten Stillbound.
+2. **The Quiet Decades:** Recent generations have enjoyed an unusually quiet stretch with few major Shearfall incursions beyond the borderlands. Far from the Scar, ordinary folk have drifted into disbelief, mistaking Watch-lore for grandmother's tales.
+3. **The Last Watch:** As Saros 363 deepens toward Saros 365, Watch Seasons will compress into near-continuous emergency posture across the major road networks.
+
+---
+
+## See Also
+- The First Sealing and the Measure
+- The Origin Scar and the Global Scar
+- The Lantern Roads and Borderland Marches
+- The Long Watch Compact and Polities`,
+      "links": [
+        "INDEX",
+        "The Joined Hands",
+        "The Origin Scar and the Global Scar",
+        "The Skein, the Tension, and the Spool",
+        "The Thirty-Three",
+        "The Rust and the Six Stages",
+        "The Null Weaver and the Hollow Ecology",
+        "The Great Betrayer and the Ten Stillbound",
+        "The First Sealing and the Measure",
+        "The Lantern Roads and Borderland Marches",
+        "The Long Watch Compact and Polities"
+      ]
+    },
+    {
+      "id": "02_lands_and_waters_kingdoms_and_municipalities_of_the_blackspine_marches",
+      "slug": "02_lands_and_waters_kingdoms_and_municipalities_of_the_blackspine_marches",
+      "section": "02_Lands_and_Waters",
+      "sectionLabel": "Lands & Waters",
+      "title": "Kingdoms and Municipalities of the Blackspine Marches",
+      "summary": "World Chronicle \xB7 Regional Polities (Saros 363)",
+      "body": "World Chronicle \xB7 *Regional Polities (Saros 363)*\n\n---\n\n## Overview\nBounded on the west by the great western river confluence and flooded inland sea, and on the east by the submerged reefs of the +70m tide-line, the lands surrounding **The Blackspine** and **Lowvale** are not ruled by any single sovereign crown. Instead, authority follows terrain, water, and kin\u2014organized into five distinct realms, oath-leagues, and maritime compacts, all operating beneath the calendar of The Joined Hands and the road-watch of The Clenched Fist.\n\n---\n\n## 1. The Three-Ford Oath-League\n- **Character:** Oath League & Clan Confederation\n- **Primary Seat:** **Lowvale** (with upland market seat at **Black Branch**)\n- **Municipalities & Landmarks:** Lowvale, The Blackspine, Black Branch, Black Hollow, Black Cross, Brant Watch\n- **Governance:** Speaker moots gathered around carved oath-stones; sworn bell-watch and flood-oaths binding the valley hollows.\n- **Institutions:** Joined Hands Watch-House in Lowvale; Chapter Post in Black Branch; Clenched Fist pass-camp watching the southern ridges.\n- **Economy:** Mill-grain, charcoal, slate-ferries, seam-salvage from flooded Old-Age shafts, and ridge-pasture.\n\n## 2. The High-Bench Wardenry\n- **Character:** Old-Name Household League\n- **Primary Seat:** **Cedar Cairn**\n- **Municipalities & Landmarks:** Cedar Cairn, Ash Trough, Coal Edge, Rain Notch\n- **Governance:** Hereditary warden-households descended from Old-Age granary and road-record keepers, ruling from stone-walled hill seats.\n- **Institutions:** Joined Hands Lantern Road waystations; regular Inquisitor circuit riding east toward the tide-line.\n- **Economy:** Timber, orchard-cider, wool, and toll-escorts between The Blackspine gaps and the eastern tide-bluffs.\n\n## 3. The Salt-Bell Salvage Compact\n- **Character:** Maritime Reef Confederation\n- **Primary Seat:** **Salt Bluff**\n- **Municipalities & Landmarks:** Salt Bluff, Kettle Shoals, Drowned Reefs, Grey Bar, Salt Breakwater, Coal Bend, Wreck Stones, Drowned Shoals, Kettle Shoal\n- **Governance:** Loose charter of tide-harbor captains and bluff-town councils governing salvage rights over the submerged eastern reefs.\n- **Institutions:** Coastal Watch-beacons; strict full-moon curfews enforced by harbor wardens; thin Clenched Fist presence.\n- **Economy:** Diving bells, salvaged Old-Age copper and worked stone, salt-pans, and coastal packet-sail.\n\n## 4. The Gorge & Three-Forks Realm\n- **Character:** River-Fortress Confederation\n- **Primary Seat:** **Thorn Piers**\n- **Municipalities & Landmarks:** Iron Forks, Coal Piers, Black Crest, Cold Gorge, Thorn Piers, Ash Gap\n- **Governance:** Fortified river-confluence clans holding the steep northern canyons and collapsed iron-bridge crossings along the great western river.\n- **Institutions:** Heavy Clenched Fist river-escorts; Joined Hands astronomical cairn at Black Crest.\n- **Economy:** River-barge tolls, iron-scrap forging, coal-seam pitch, and canyon timber rafts.\n\n## 5. The Reed-Stilt & Sinkhole Marches\n- **Character:** River-Barony & Marsh League\n- **Primary Seat:** **Brown Falls**\n- **Municipalities & Landmarks:** Black Table, Brown Falls, Slow Stilts, Flint Sink, Backwater Point\n- **Governance:** Twin-layered realm of upland limestone horse-clans on the sinkhole tables and stilt-town boat-captains along the flooded western inland sea.\n- **Institutions:** Sparse Joined Hands signal stations; light Clenched Fist road patrols; high local disbelief in distant Scar warnings.\n- **Economy:** River-falls portage, lime-kilns, reed-thatch, smoked fish, and inland-sea grain barges.\n\n---\n\n## See Also\n- The Blackspine and Lowvale\n- The Mid-Atlantic Marches and Drowned Coasts\n- The Long Watch Compact and Polities\n- The Joined Hands",
+      "links": [
+        "INDEX",
+        "The Joined Hands",
+        "The Clenched Fist",
+        "The Blackspine and Lowvale",
+        "The Mid-Atlantic Marches and Drowned Coasts",
+        "The Long Watch Compact and Polities"
+      ]
+    },
+    {
+      "id": "02_lands_and_waters_the_blackspine_and_lowvale",
+      "slug": "02_lands_and_waters_the_blackspine_and_lowvale",
+      "section": "02_Lands_and_Waters",
+      "sectionLabel": "Lands & Waters",
+      "title": "The Blackspine and Lowvale",
+      "summary": "World Chronicle \xB7 Regional Gazetteer: The Western Uplands",
+      "body": `World Chronicle \xB7 *Regional Gazetteer: The Western Uplands*
+
+---
+
+## Overview
+**The Blackspine** is the ancient, mist-hung upland range rising west of the Drowned East. Though its peaks are worn smooth by ages, its steep ridges, cold limestone creeks, and deep wooded hollows have sheltered human communities for six and a half millennia above the +70m seas.
+
+Tucked into a sheltered river-bend valley on the western flanks of the Blackspine lies **Lowvale**\u2014a small, stubborn seam town that serves as the heart of the surrounding highland hollows.
+
+---
+
+## Character of the Blackspine
+Unlike the fortified borderland marches near the Scar, the Blackspine is a "cozy-dangerous" homeland where survival depends on kin, memory, and practical caution:
+- **Governance:** Authority rests in **clan confederations**, **oath leagues** (sworn mutual-defense and flood/bell pacts), and **speaker moots** gathered around carved oath-stones. A handful of old-name households trace their standing to post-collapse granary wardens, road-captains, and bell-keepers.
+- **Speech & Temper:** Plain-spoken, dryly humorous, and watchful. Strangers are met with polite hospitality\u2014until they break an oath or wander into a taboo hollow after moonrise.
+- **Belief in the Scar:** Distant from the Origin Scar, most Valefolk treat Vrakoni and the Last Watch as half-remembered folklore, though Joined Hands Watch-Houses and Clenched Fist patrols keep the ridge-roads under quiet scrutiny.
+
+---
+
+## Lowvale & Its Immediate Surroundings
+**Lowvale** sits at the bend of a cold, slate-bottomed valley river, home to a few dozen households\u2014millers, charcoal burners, river-ferrymen, and seam-salvagers. Surrounding it within a day or two's walk lie:
+- **Upland Market Seat (Southeast):** A larger ridge-crossroads town of roughly two hundred souls, boasting a great iron Watch-bell, a speaker-moot rock, a timber wayhouse, and a Joined Hands Chapter Post.
+- **High Ridge Pass & Cairns:** Wind-scoured overlooks etched with lunar sightline tables, guarded by Clenched Fist road-wardens at the narrow passes.
+- **Old-Age Delve Ruins:** Massive, half-buried concrete-and-iron turbine ruins that still hum faintly on Waxing and Full Moons; flooded black-seam mine shafts; limestone spire preserves; and sink-cave waterfalls where locals leave salt and braided twine at the trailhead.
+
+At **Saros 363**, Lowvale has **zero active Cuts** (local Shearfall scars), though strange whistles in the creek fog, mimic-voices in the trees, and covert two-by-two "helpers" along the charcoal roads hint that the quiet decades are ending.
+
+---
+
+## See Also
+- The Mid-Atlantic Marches and Drowned Coasts
+- Valefolk Customs, Watch-Bells, and Rhymes
+- The Joined Hands
+- The Clenched Fist`,
+      "links": [
+        "INDEX",
+        "The Mid-Atlantic Marches and Drowned Coasts",
+        "The Joined Hands",
+        "The Clenched Fist",
+        "Valefolk Customs, Watch-Bells, and Rhymes"
+      ]
+    },
+    {
+      "id": "02_lands_and_waters_the_drowned_world",
+      "slug": "02_lands_and_waters_the_drowned_world",
+      "section": "02_Lands_and_Waters",
+      "sectionLabel": "Lands & Waters",
+      "title": "The Drowned World (+70m Physical Geography)",
+      "summary": "World Chronicle \xB7 Global Geography (Saros 363)",
+      "body": `World Chronicle \xB7 *Global Geography (Saros 363)*
+
+---
+
+## Overview
+At **Saros 363**, the world sits in a settled, warmer, and wetter equilibrium roughly six and a half millennia after the First Shearing. The polar ice caps are entirely gone, and the oceans stand roughly **seventy meters (+70 m)** higher than in the Old Age. Almost all Old-Age coastal plains, river deltas, and lowland cities lie beneath the sea, leaving human civilization clustered on uplands, plateaus, mountain spines, and the rims of vast new inland seas.
+
+*(Per Director direction, arbitrary provisional "macro-region" labels have been retired; global geography follows the physical +70m topography directly, with only The Blackspine and **Lowvale** locked by name while a full +70m world elevation map is compiled.)*
+
+---
+
+## Physical Laws & Sky
+- **Climate:** Warmer and wetter than the Old Age, with expanded tropics, no permafrost, fierce storms along the new coasts, and drier continental interiors.
+- **Coastlines (+70m):** Low-lying coastal shelves, river deltas, and central river basins lie submerged as shallow reefs, tidal sounds, and inland seas. Surviving high country rises as islands, peninsulas, and continental spines.
+- **Ruins:** Old-Age infrastructure of wood and common iron has rotted into forest soil. Only massive stone, granite, marble, deep mine shafts, concrete dams, and high-altitude works endure as overgrown ruins or submerged harbor reefs.
+- **Lost Flight & In-World Cartography:** Though Old-Age legends speak of vessels that rode the air, the principles of aerodynamic lift are lost; no living person can fly. Consequently, **no true aerial maps exist in the world**. Every chart kept by The Joined Hands, merchant caravans, or coastal captains is drawn like a medieval or early-Renaissance portolan or itinerary strip-map\u2014measured by **foot-days, river-bends, compass bearings, and coastal soundings**. Maps are sharp near a traveler's home valley and warp, stretch, or trail off into rumor at the edges of the known roads.
+- **The Sky:** Above every land hang two constants: **the Split Moon**, visibly cleft in two, and **the Rift**, a permanent silver-edged wound across the heavens that pulses and brightens during Watch Seasons.
+
+---
+
+## See Also
+- The Origin Scar and the Global Scar
+- The Blackspine and Lowvale
+- The Mid-Atlantic Marches and Drowned Coasts
+- CHRONICLE_GAPS`,
+      "links": [
+        "INDEX",
+        "The First Shearing and the First War",
+        "The Blackspine and Lowvale",
+        "The Joined Hands",
+        "The Origin Scar and the Global Scar",
+        "The Mid-Atlantic Marches and Drowned Coasts",
+        "CHRONICLE_GAPS"
+      ]
+    },
+    {
+      "id": "02_lands_and_waters_the_lantern_roads_and_borderland_marches",
+      "slug": "02_lands_and_waters_the_lantern_roads_and_borderland_marches",
+      "section": "02_Lands_and_Waters",
+      "sectionLabel": "Lands & Waters",
+      "title": "The Lantern Roads and Borderland Marches",
+      "summary": "World Chronicle \xB7 Travel, Containment & Warning Networks",
+      "body": "World Chronicle \xB7 *Travel, Containment & Warning Networks*\n\n---\n\n## Overview\nNo rails, engines, or long-distance wires survive from the Old Age. Travel across the world moves by foot, pack-animal, river-ferry, mountain pass, coastal sail, and\u2014where The Joined Hands maintain them\u2014the **Lantern Roads**. Alongside these roads, the **Borderland Marches** hold the physical perimeter around the Scar.\n\n---\n\n## The Lantern Roads\nThe **Lantern Roads** are fortified courier and refugee arteries linking Joined Hands High Seats to frontier waystations:\n- **Lantern Bands:** Physical posts bearing sealed lamps and small worked wards against Severance creep, Vrakoni intrusion, and foul weather. They are crafted objects, requiring maintenance by Clenched Fist wardens and lay sisters.\n- **Refuge Stations:** Sited roughly one day's travel apart, staffed by knot-wardens and stocked for Watch Season evacuations.\n- **Density:** Densest across the Old Roads, Bone Plateau, Granite Crown, and Sky Throne approaches; moderate in the Red Reach and Blackspine corridors; thin or absent across the Long Steppe, Drowned East, and Mother Sea.\n\n---\n\n## Calendar-Sensitive Travel\n- **Monthly Curfews:** New and full moons carry the highest hazard. Scar-adjacent coasts (such as the Sundered Coast) evacuate on full-moon nights by ancient law.\n- **Watch Seasons:** When observatories forecast an Eleventh Return, Exeligmos, or local Shearing Front, Watch-bells ring and civilian travel along Lantern Roads is restricted or escorted.\n\n---\n\n## The Borderland Containment Posture\nContainment of the Scar is **not** waged by the Joined Hands alone; it is the daily duty of the **Borderland Nations** whose territory abuts the Scar's perimeter:\n- **The Wall:** Watchtower lines, beacon chains faster than any courier, mounted patrols, garrison towns at river crossings and passes, and retrenchment lines further back.\n- **Augmentation:** When a borderland line threatens to break during a Vrakoni surge or forecasted Line, the **Joined Hands** provide Saros intelligence, advanced wards, and Watch Season jurisdiction, while the **Clenched Fist** deploy as the mobile tactical reserve.\n- **When a Line Fails:** Civilians flee inland, towns hollow, the Scar widens permanently into the lost ground, and the retrenchment line becomes the new frontier.\n\n---\n\n## See Also\n- The Origin Scar and the Global Scar\n- The Long Watch Compact and Polities\n- The Joined Hands\n- The Clenched Fist",
+      "links": [
+        "INDEX",
+        "The Joined Hands",
+        "The Origin Scar and the Global Scar",
+        "The Null Weaver and the Hollow Ecology",
+        "The Clenched Fist",
+        "The Long Watch Compact and Polities"
+      ]
+    },
+    {
+      "id": "02_lands_and_waters_the_mid_atlantic_marches_and_drowned_coasts",
+      "slug": "02_lands_and_waters_the_mid_atlantic_marches_and_drowned_coasts",
+      "section": "02_Lands_and_Waters",
+      "sectionLabel": "Lands & Waters",
+      "title": "The Mid-Atlantic Marches and Drowned Coasts",
+      "summary": "World Chronicle \xB7 Regional Gazetteer: The Eastern & Western Approaches",
+      "body": "World Chronicle \xB7 *Regional Gazetteer: The Eastern & Western Approaches*\n\n---\n\n## Overview\nStretching outward from **Lowvale** and **The Blackspine** across hundreds of miles of ridges, limestone basins, and sunken coastlines lies a broad belt of morphed terrain shaped by two forces: the **+70m sea-level rise** and **6,500 years of forest reclamation**. No pre-collapse city name or political border survives here; travelers navigate by ridges, river bends, Old-Age stone ruins, and the submerged reefs of the Drowned World.\n\n*(Distances and bearings below are measured from **Lowvale** in leagues and foot-travel days, derived from the +70m elevation model.)*\n\n---\n\n## The Eastern Approach & The Drowned East\nEast of **The Blackspine**, the piedmont benches drop toward the flooded eastern seaboard where Old-Age metropolises lie beneath shallow, salt-rotting waters:\n- **The Foothill & Valley Corridor (7\u201312 days E/NE):** Long limestone troughs (**Ash Trough**), gap-basin ruins (**Cedar Cairn**), and piedmont watches (**Coal Edge**) mark the last dry high country before the tide-line.\n- **The Tide-Line Bluffs (14\u201320 days E/NE):** Former fall-line rapids and river-mouths now meet the sea directly (**Salt Bluff**, **Coal Bend**), turning Old-Age stone bridge piers into tidal landmarks.\n- **The Submerged Reefs (17\u201324 days NE/E):** Across the drowned eastern shallows, great Old-Age ports and capitals survive only as dangerous navigational hazards\u2014**Drowned Reefs**, **Kettle Shoals**, **Grey Bar**, **Salt Breakwater**, **Wreck Stones**, and **Drowned Shoals**. Salvage crews row out at low tide to harvest copper, worked stone, and glass, retreating before full-moon swells.\n\n---\n\n## The Northern & Western Uplands\nNorth and west of **Lowvale**, the ridges break into steep gorges, coal-seam hollows, and broad limestone plateaus sloping toward the flooded western inland sea:\n- **The Gorge & Seam Country (2\u201312 days N/NW/NE):** Deep canyon crossings (**Cold Gorge**), three-river iron-bridge ruins (**Coal Piers**, **Iron Forks**, **Thorn Piers**), windswept crests (**Black Crest**), and old rail-grade passes (**Ash Gap**, **Rain Notch**).\n- **The Limestone Basins (6\u201315 days W/SW):** Sinkhole meadows (**Black Table**), southern mist-peaks (**Brant Watch**), and sunken stone basins (**Flint Sink**, **Black Cross**) where travelers cross from upland clan territory toward the western river falls (**Brown Falls**).\n- **The Western Inland Sea Edge (20\u201326 days W):** Far to the west, the land drops into warm, reed-choked confluence wetlands (**Slow Stilts**) and river bluffs (**Backwater Point**) overlooking the vast western inland sea.\n\n---\n\n## See Also\n- The Blackspine and Lowvale\n- The Drowned World\n- The Lantern Roads and Borderland Marches\n- CHRONICLE_GAPS",
+      "links": [
+        "INDEX",
+        "The Drowned World",
+        "The Blackspine and Lowvale",
+        "The Lantern Roads and Borderland Marches",
+        "CHRONICLE_GAPS"
+      ]
+    },
+    {
+      "id": "02_lands_and_waters_the_origin_scar_and_the_global_scar",
+      "slug": "02_lands_and_waters_the_origin_scar_and_the_global_scar",
+      "section": "02_Lands_and_Waters",
+      "sectionLabel": "Lands & Waters",
+      "title": "The Origin Scar and the Global Scar",
+      "summary": "World Chronicle \xB7 Wounded Geography",
+      "body": "World Chronicle \xB7 *Wounded Geography*\n\n---\n\n## Overview\nWhile **the Rift** hangs visibly overhead the entire planet, its physical wound upon the earth is concentrated in **the Scar**\u2014a permanent, continuously infected band roughly **one hundred miles wide** encircling the globe through **the Origin Scar**. Rather than branching arbitrarily, the **Permanent Scar Line** follows a clean planetary band across the +70m world, lying well south of The Blackspine and Lowvale.\n\nThis physical +70m world geography and its Permanent Scar Line are the **supreme geographical canon**: every valley, realm, and settlement\u2014including Lowvale\u2014takes its place and distance from this world map, never the reverse.\n\nNo civilian lives inside the Scar. No nation claims it.\n\n---\n\n## The Origin Scar\nThe deepest, oldest, and most active wound in the world lies in the eastern highlands of **the Old Roads**, upon high ground that survived the +70m sea-level rise. Here, Old-Age scholars performed the Working that caused the First Shearing.\n\n- **Sky and Ground:** The Rift overhead is denser and brighter here than anywhere else on Earth, and the local Severance pressure is the highest baseline on the planet.\n- **Open Enemy Seat:** Though The Joined Hands once held historical oversight of the site, the widening Scar engulfed it across the Measure. At **Saros 363**, the Origin Scar is openly held by The Thirty-Three as their global headquarters\u2014unreachable by ordinary armies until the final Watch.\n\n---\n\n## The Rust Ecosystem\nInside the Scar, the natural world has been overwritten by a self-sustaining **Rust ecosystem** of three strata:\n1. **Corrupted Flora:** Plants of wrong color and season\u2014some weeping toxic sap or spores, others motile and ambush-feeding along the rust-streaked soil.\n2. **Corrupted Fauna:** Descendants of ordinary beasts warped over generations; erratic, inedible, and often immune to unworked iron.\n3. **Unnatural Predators:** Vrakoni and other Other-World creatures emerging continuously through the permanently thin veil.\n\nOutside the Scar's perimeter, **Rust leakage** presses slowly outward like salt spray off a toxic sea\u2014spoiling borderland wells, rotting fences, and spiking sharply during full moons, new moons, and eclipses.\n\n---\n\n## Five Major Named Scars\nBeyond the Origin Scar, five regional scars anchor global dread:\n- **The Drowned Cradle:** A flooded basin where the water itself is bad and Reality thins violently during Eleventh and Thirty-Third Returns.\n- **The Northern Reach:** A cold, wrong-aurora corridor where Vrakoni cross in numbers when the Saros thins.\n- **The Sundered Coast:** A tide-pulsed scar in the Drowned Garden evacuated by ancient custom every full moon.\n- **The Hollow Plain:** A smaller, managed scar in the Red Reach where flora and beasts behave unreliably.\n- **The Salt Lake Scar:** A volcanic, ash-choked ruin in the High Heart tied to post-Sealing wars and shattered Old-Age gates.\n\n---\n\n## Thinness of the Veil & The Top Eleven\nThe Scar is the only place on Earth where the veil between this world and the Other World is thin enough to cross without a ritual Working. Lunar phases govern passage: new and full moons open the thinness widest, quarter moons narrow it, and total lunar eclipses dissolve it along the Line.\n\nOnly eleven beings\u2014**the Great Betrayer** and **the Ten Stillbound**\u2014can walk the Scar freely without becoming prey to its ecosystem. All ten Stillbound prison sites lie buried inside the Scar.\n\n---\n\n## See Also\n- The Lantern Roads and Borderland Marches\n- The Thirty-Three\n- The Great Betrayer and the Ten Stillbound\n- The Null Weaver and the Hollow Ecology",
+      "links": [
+        "INDEX",
+        "The Blackspine and Lowvale",
+        "The First Shearing and the First War",
+        "The Joined Hands",
+        "The Thirty-Three",
+        "The Null Weaver and the Hollow Ecology",
+        "The Lantern Roads and Borderland Marches",
+        "The Great Betrayer and the Ten Stillbound"
+      ]
+    },
+    {
+      "id": "03_orders_and_powers_the_clenched_fist",
+      "slug": "03_orders_and_powers_the_clenched_fist",
+      "section": "03_Orders_and_Powers",
+      "sectionLabel": "Orders & Powers",
+      "title": "The Clenched Fist",
+      "summary": "World Chronicle \xB7 Orders & Institutions",
+      "body": "World Chronicle \xB7 *Orders & Institutions*\n\n---\n\n## Overview\n**The Clenched Fist** is the men-only **penal order** subordinate to The Joined Hands and policed by its Inquisitors. Because men suffer far more swiftly and violently from the Rust when drawing upon the Skein, the Joined Hands forbid unregistered male Skein-work outside this order.\n\nAs the proverb of the roads puts it: *The Joined Hands are the navy; the Clenched Fist are the marines.*\n\n---\n\n## Induction and Service\nA man who manifests or practices the Skein faces three stark choices when discovered by an Inquisitor:\n1. **Voluntary Surrender:** He takes the dull iron cuff, submits to discipline, and receives structured training and modest road privileges.\n2. **Resistance:** He is hunted, bound, and dragged into service under heavy watch.\n3. **Refusal:** Execution.\n\nThe Clenched Fist hold no capital city, no landed estates, and no High Seat of their own. They are mobile road-wardens, caravan escorts, ruin-clearers, monster-fighters, and field ritualists\u2014always assigned the most thankless and lethal duties.\n\n---\n\n## Role in Saros 363\nAt **Saros 363**, Clenched Fist wardens walk three kinds of ground:\n- **Scar Perimeters:** Reinforcing Borderland Marches against Rust leakage and Vrakoni surges.\n- **Forecasted Front Roads:** Escorting refugees along routes expected to fall beneath a Shearing Front.\n- **Lantern-Road Gaps & Upland Passes:** Watching narrow chokes (such as the high passes of the Blackspine) where ordinary folk travel without warded lamps.\n\nThough viewed in quiet uplands as dangerous men under perpetual watch, chroniclers note that as the Last Watch deepens, the Clenched Fist will become indispensable\u2014and may emerge from the final reckoning no longer as a penal arm, but as the Joined Hands' equal.\n\n---\n\n## See Also\n- The Joined Hands\n- The Rust and the Six Stages\n- The Lantern Roads and Borderland Marches\n- The Blackspine and Lowvale",
+      "links": [
+        "INDEX",
+        "The Joined Hands",
+        "The Rust and the Six Stages",
+        "The Skein, the Tension, and the Spool",
+        "The Lantern Roads and Borderland Marches",
+        "The Blackspine and Lowvale"
+      ]
+    },
+    {
+      "id": "03_orders_and_powers_the_joined_hands",
+      "slug": "03_orders_and_powers_the_joined_hands",
+      "section": "03_Orders_and_Powers",
+      "sectionLabel": "Orders & Powers",
+      "title": "The Joined Hands",
+      "summary": "World Chronicle \xB7 Orders & Institutions",
+      "body": "World Chronicle \xB7 *Orders & Institutions*\n\n---\n\n## Overview\n**The Joined Hands** is the woman-only unified institution that has endured continuously since the First War. It is not a sovereign kingdom; rather, as rulers across the continents concede, it is *an institution that governments cannot do without*. Through its lunar observatories, Watch-Houses, Chapter Posts, and Lantern Roads, the Joined Hands sets the calendar of Watch Seasons, trains female Skein-workers, and polices the use of the Skein.\n\n---\n\n## Structure of the Order\n1. **The Lay Wing:** The broad, non-magical backbone of the order\u2014sisters who staff village Watch-Houses, tend the sick, keep granaries, ring the iron Watch-bells, and maintain refuge stations along the Lantern Roads.\n2. **The Five Monastic Skein Orders:** Cloistered and field-deployed sisters trained in the Skein:\n   - *The Healer Sisterhood* \u2014 Restoration and Rust-mitigation.\n   - *The Astronomers & Archivists* \u2014 Calculating Saros tables, eclipse geometry, and Shearing Front projections.\n   - *The Combat & Ward Sisters* \u2014 Holding stronghold walls, forging lantern bands, and confronting Vrakoni surges.\n   - *The Innovators & Experimenters* \u2014 Careful study of Old-Age ruins and surviving gates.\n   - *The Ancient Historians* \u2014 Preserving the memory of the First War and the Three Falls.\n3. **The Inquisitors:** Traveling law-enforcers empowered to hunt unregistered male Skein-workers, root out The Thirty-Three cells, and oversee The Clenched Fist.\n\n---\n\n## The High Seats & Internal Rivalry\nThe Joined Hands governs from six great stronghold networks\u2014**Bone Plateau**, **Granite Crown**, **Anatolian Highlands** (Old Roads), **Sky Throne**, **Red Reach**, and the **High Heart / Andean Spine**\u2014plus a fortified deep-bunker observatory in the western continent.\n\nTwo rivalries simmer beneath their unity at **Saros 363**:\n- **Anatolian Highlands vs. Sky Throne:** The Anatolian High Seats claim spiritual primacy through continuous occupation since before the First Shearing and their ancient proximity to the Origin Scar; the Sky Throne contests this with the world's highest, oldest, and most accurate lunar observatories.\n- **Public Authority:** In borderland realms, the Joined Hands are revered as lifelines; in distant uplands like the Blackspine, they are seen as necessary but meddlesome outsiders collecting hearth-dues.\n\n---\n\n## See Also\n- The Clenched Fist\n- The Lantern Roads and Borderland Marches\n- The Skein, the Tension, and the Spool\n- The Thirty-Three",
+      "links": [
+        "INDEX",
+        "The First Shearing and the First War",
+        "The Lantern Roads and Borderland Marches",
+        "The Skein, the Tension, and the Spool",
+        "The Thirty-Three",
+        "The Clenched Fist",
+        "The Blackspine and Lowvale"
+      ]
+    },
+    {
+      "id": "03_orders_and_powers_the_long_watch_compact_and_polities",
+      "slug": "03_orders_and_powers_the_long_watch_compact_and_polities",
+      "section": "03_Orders_and_Powers",
+      "sectionLabel": "Orders & Powers",
+      "title": "The Long Watch Compact and Polities",
+      "summary": "World Chronicle \xB7 Political Geography (Saros 363)",
+      "body": "World Chronicle \xB7 *Political Geography (Saros 363)*\n\n---\n\n## Overview\nNo single empire rules the world at **Saros 363**. Instead, human governance is shaped by **proximity to the Scar** and mediated by **the Long Watch Compact**\u2014a loose multilateral containment framework brokered by The Joined Hands and enforced in the field by The Clenched Fist.\n\n*(Note: Specific polity names below remain provisional chronicler designations per CHRONICLE_GAPS.)*\n\n---\n\n## The Three Rings of Belief & Power\nA fundamental law of human nature governs politics in Saros 363: **belief in the Scar weakens with distance.** Decades of unusually quiet eclipses have deepened this forgetfulness, leaving the world divided as the Last Watch begins.\n\n1. **The Borderland Nations (Total Practical Belief):**\n   Realms whose borders abut the Scar\u2014including *Antakya Hold*, *Pari Reach*, *Kosari Federation*, *Iber Reach*, *Steppe Marches*, *Aksum-Tana League*, *Indrayata*, and *Wasatch Reach*. Their taxes, watchtowers, beacon chains, ward-smiths, and ranger corps exist to hold the containment wall. Watch Seasons are not theory to them; every windowsill ward is cleaned monthly.\n2. **The Interior Nations (Partial Belief):**\n   Realms buffered from the Scar's daily perimeter\u2014including the *Aegean States*, *Andean Holds*, *Inner Gulf Confederacy*, *Sundered Polities*, and *Sky Throne Polities*. They send grain, coin, and refugees along Treaty roads, yet younger generations treat Vrakoni surges as distant frontier trouble.\n3. **The Far Nations (Folkloric Disbelief):**\n   Distant powers such as *Han Reach* (the most populous realm on Earth), the *Stone Crown Peoples*, and the *Mother Sea Fringes*. To them, the Scar is a traveler's yarn\u2014no more real than dragon tales\u2014making unified preparation for Saros 365 nearly impossible.\n\n---\n\n## The Alignment Circle\nHidden across factions and borders operates **the Alignment Circle**\u2014a small, secret initiatory circle that holds the true-thread definitions of the damaged Foundation Chain. Neither the Thirty-Three nor most ordinary rulers know it exists at Saros 363.\n\n---\n\n## See Also\n- The Lantern Roads and Borderland Marches\n- The Joined Hands\n- The Saros and the Last Watch\n- CHRONICLE_GAPS",
+      "links": [
+        "INDEX",
+        "The Joined Hands",
+        "The Clenched Fist",
+        "CHRONICLE_GAPS",
+        "The Saros and the Last Watch",
+        "The Origin Scar and the Global Scar",
+        "The Skein, the Tension, and the Spool",
+        "The Lantern Roads and Borderland Marches"
+      ]
+    },
+    {
+      "id": "03_orders_and_powers_the_thirty_three",
+      "slug": "03_orders_and_powers_the_thirty_three",
+      "section": "03_Orders_and_Powers",
+      "sectionLabel": "Orders & Powers",
+      "title": "The Thirty-Three",
+      "summary": "World Chronicle \xB7 Enemy Infrastructure & Covert Network",
+      "body": 'World Chronicle \xB7 *Enemy Infrastructure & Covert Network*\n\n---\n\n## Overview\n**The Thirty-Three** is the ancient, thirty-three-rank pyramid founded by the Great Betrayer and serving the Null Weaver. Outlawed in every settled realm beyond the Scar, the Thirty-Three hold the Scar itself openly\u2014commanding it from **the Origin Scar** as an invasion infrastructure rather than a nation, with no civilians, no taxation, and no recognized flag.\n\n---\n\n## The Two-Tier Architecture\nThe order operates on strict need-to-know compartmentalization:\n- **The Lower Twenty-Two Ranks & Outer Converts:** Most initiates believe they belong to a compassionate fellowship or a secret cabal climbing toward world rule. Far from the Scar\u2014in quiet hollows and refugee roads\u2014they travel in warm, polite, same-sex **two-by-two missionary pairs** (*"Have you heard the message?"*). They mend roofs, tend grief, map town defenses, smuggle fugitive male Skein-workers, and prepare eclipse rituals.\n- **The Top Eleven:** At the apex sit the **Great Betrayer** and the **Ten Stillbound**. Only the Top Eleven know the true purpose of the order: that every initiate, convert, and mid-rank schemer beneath them is merely **fuel for the unmaking of existence**.\n\n---\n\n## Operations at Saros 363\n- **Inside the Scar:** Unconstrained. The Origin Scar houses their command seat, enemy Codex studies, Hooked One placement, and continuous Hollow Court contact across the thin veil.\n- **Along the Borderlands:** Covert pairs slip through garrison towns disguised as scribes, merchants, and healers, retreating into the Scar when pursued by The Clenched Fist.\n- **In Distant Uplands:** In regions like the Blackspine, where belief in the Scar has faded during the quiet decades, Thirty-Three pairs recruit easily among the grieving, the indebted, and the desperate\u2014unaware of the Alignment Circle quietly tracking them from the shadows.\n\n---\n\n## See Also\n- The Origin Scar and the Global Scar\n- The Great Betrayer and the Ten Stillbound\n- The Null Weaver and the Hollow Ecology\n- Valefolk Customs, Watch-Bells, and Rhymes',
+      "links": [
+        "INDEX",
+        "The Great Betrayer and the Ten Stillbound",
+        "The Null Weaver and the Hollow Ecology",
+        "The Origin Scar and the Global Scar",
+        "The Clenched Fist",
+        "The Blackspine and Lowvale",
+        "The Long Watch Compact and Polities",
+        "Valefolk Customs, Watch-Bells, and Rhymes"
+      ]
+    },
+    {
+      "id": "04_forces_and_traditions_the_null_weaver_and_the_hollow_ecology",
+      "slug": "04_forces_and_traditions_the_null_weaver_and_the_hollow_ecology",
+      "section": "04_Forces_and_Traditions",
+      "sectionLabel": "Forces & Traditions",
+      "title": "The Null Weaver and the Hollow Ecology",
+      "summary": "World Chronicle \xB7 Adversarial Forces",
+      "body": "World Chronicle \xB7 *Adversarial Forces*\n\n---\n\n## Overview\nBeyond the torn veil lies a dead, adjacent reality\u2014**the Other World**\u2014and the unmaking force known as **the Null Weaver** (whose taboo curse-name, spoken only in dread or slipped oaths, is *Arazhul*). The Null Weaver did not create the Saros and does not command the moon; rather, it exploits every eclipse thinning and every human wound to pull this world toward unmaking.\n\n---\n\n## The Loom Lie\nTo recruit the desperate, the grieving, and the ambitious, the Null Weaver and The Thirty-Three whisper a single seductive promise: that reality is a **Loom** that can be re-woven to erase death, grief, or tyranny.\n\nChroniclers and Ancient Historians state plainly: **the Loom does not exist.** It is a lure\u2014designed to persuade mortals to break the Seal and feed themselves to the unmaking.\n\n---\n\n## The Enemy Hierarchy\n1. **The Hollow Court:** Corrupted, ancient beings of the Other World\u2014echoes of what old folk-memory called the fair folk\u2014twisted by the Null Weaver through an unrecorded mechanism. The physical air, iron, and sunlight of this real world **hurt** them; hence they rarely cross in person, preferring dream-pressure, threshold seduction, and harvest events during Shearfall. They serve leashed under the Great Betrayer and the Top Eleven.\n2. **The Vrakoni:** Captive-bred war-lines descended from corrupted Old-Age companion beasts. They carry **no old companion memories** and are not invincible\u2014they bleed and die to steel and worked wards. Controlled via Rusted command-links, they emerge continuously inside the Scar, but outside it they fall only along forecasted Shearing Fronts when summoned by active ritual Workings.\n3. **Hooked Ones:** Fully taken human thralls (Stage VI of the Rust) who mark guide-points for Shearfall and tend Vrakoni holding grounds between Returns.\n\n---\n\n## See Also\n- The Thirty-Three\n- The Rust and the Six Stages\n- The Great Betrayer and the Ten Stillbound\n- Valefolk Customs, Watch-Bells, and Rhymes",
+      "links": [
+        "INDEX",
+        "The Saros and the Last Watch",
+        "The Thirty-Three",
+        "The Joined Hands",
+        "The Great Betrayer and the Ten Stillbound",
+        "The Origin Scar and the Global Scar",
+        "The Rust and the Six Stages",
+        "Valefolk Customs, Watch-Bells, and Rhymes"
+      ]
+    },
+    {
+      "id": "04_forces_and_traditions_the_rust_and_the_six_stages",
+      "slug": "04_forces_and_traditions_the_rust_and_the_six_stages",
+      "section": "04_Forces_and_Traditions",
+      "sectionLabel": "Forces & Traditions",
+      "title": "The Rust and the Six Stages",
+      "summary": "World Chronicle \xB7 Natural & Arcane Laws",
+      "body": "World Chronicle \xB7 *Natural & Arcane Laws*\n\n---\n\n## Overview\n**The Rust** is not a natural property of creation\u2014it is the lingering, poisonous fallout of the botched Working that caused the First Shearing. Whenever a mortal strains the Skein, lingers near the Scar, or stands exposed beneath a thinning eclipse, the Rust creeps inward through the mind and body.\n\nFor reasons not fully understood by Healer Sisterhood scholars, **men suffer the Rust far more swiftly and severely than women**\u2014the historical root of the strict laws governing The Clenched Fist.\n\n---\n\n## The Six Stages of Descent\nHealers and Inquisitors track the Rust through six progressive stages of mental and spiritual erosion:\n\n1. **Stage I \u2014 Shock:** A sudden coldness behind the eyes, ringing ears, metallic taste on the tongue, and fleeting paranoia after heavy Tension.\n2. **Stage II \u2014 Fracture:** Visible tremor, erratic temper, fractured sleep, and whispered certainty that the Rift is watching. At this stage, the affliction becomes noticeable to sharp-eyed neighbors.\n3. **Stage III \u2014 Hooked:** The threshold of danger. The afflicted person hears the mimic-voices, feels the pull of the Null Weaver, and begins rationalizing forbidden shortcuts. **The Hooked** remain human and can still be pulled back by healers and kin.\n4. **Stage IV \u2014 Revelation-Break:** Reality fractures. The sufferer mistakes the Loom Lie for hidden truth and begins actively seeking The Thirty-Three or Scar thresholds.\n5. **Stage V \u2014 Taken:** Will is hollowed out. The person ceases to act for their own kin or survival, serving as a quiet instrument of the enemy.\n6. **Stage VI \u2014 Hooked One (End State):** Complete absorption. **Hooked Ones** are no longer free agents; they walk among ordinary towns as handlers, scouts, guide-point markers for Shearfall, and threshold servants.\n\n---\n\n## See Also\n- The Skein, the Tension, and the Spool\n- The Clenched Fist\n- The Null Weaver and the Hollow Ecology\n- The Origin Scar and the Global Scar",
+      "links": [
+        "INDEX",
+        "The First Shearing and the First War",
+        "The Skein, the Tension, and the Spool",
+        "The Origin Scar and the Global Scar",
+        "The Joined Hands",
+        "The Clenched Fist",
+        "The Null Weaver and the Hollow Ecology",
+        "The Thirty-Three"
+      ]
+    },
+    {
+      "id": "04_forces_and_traditions_the_skein_the_tension_and_the_spool",
+      "slug": "04_forces_and_traditions_the_skein_the_tension_and_the_spool",
+      "section": "04_Forces_and_Traditions",
+      "sectionLabel": "Forces & Traditions",
+      "title": "The Skein, the Tension, and the Spool",
+      "summary": "World Chronicle \xB7 Natural & Arcane Laws",
+      "body": `World Chronicle \xB7 *Natural & Arcane Laws*
+
+---
+
+## Overview
+Deep beneath all physical matter lies **the Foundation Chain**\u2014the underlying architecture of causality and time\u2014and **the Great Working**, its ongoing coherence. Neither can be seized or owned by mortal hands. Yet humanity can touch the raw power running through reality, known universally as **the Skein**.
+
+The Skein is not a "loom." That metaphor belongs to the Loom Lie\u2014a deliberate falsehood spread by the enemy.
+
+---
+
+## Universal Potential & Same-Sex Resonance
+Every human being carries latent capacity for the Skein; it is not restricted to rare bloodlines or chosen families. However, its use is perilous and strictly policed:
+- **Embodied Craft:** Working the Skein is somatic and disciplined\u2014built through breath, posture, measured gesture, and intent rather than shouted incantations.
+- **Same-Sex Sensing:** Practitioners sense residue, auras, and active Workings only from members of their own sex. Women of The Joined Hands cannot directly perceive a man's Skein-aura, nor can men directly sense a woman's\u2014making The Clenched Fist and careful field investigation essential.
+- **Active Upkeep:** Formal Workings\u2014such as lantern-band wards or seal-anchors\u2014fray naturally under lunar pressure and require regular maintenance.
+
+---
+
+## The Three Facets: Tension, Spool, and Fray
+1. **The Tension:** Raw force, strike, and exertion. Drawing heavily on the Tension yields immediate power\u2014at the cost of rapid strain and vulnerability to the Rust.
+2. **The Spool:** Flow, precision, binding, and delicate shaping. Slower and more disciplined, favored by healers and ward-smiths.
+3. **The Fray:** The ragged, corrupting edge where the Skein meets the Scar or an active Shearing Front. Touching the Fray invites madness and Hollow attraction.
+
+---
+
+## See Also
+- The Rust and the Six Stages
+- The Joined Hands
+- The Clenched Fist
+- The Null Weaver and the Hollow Ecology`,
+      "links": [
+        "INDEX",
+        "The Null Weaver and the Hollow Ecology",
+        "The Joined Hands",
+        "The Clenched Fist",
+        "The Rust and the Six Stages",
+        "The Origin Scar and the Global Scar"
+      ]
+    },
+    {
+      "id": "04_forces_and_traditions_valefolk_customs_watch_bells_and_rhymes",
+      "slug": "04_forces_and_traditions_valefolk_customs_watch_bells_and_rhymes",
+      "section": "04_Forces_and_Traditions",
+      "sectionLabel": "Forces & Traditions",
+      "title": "Valefolk Customs, Watch-Bells, and Rhymes",
+      "summary": "World Chronicle \xB7 Folklore & Daily Life",
+      "body": `World Chronicle \xB7 *Folklore & Daily Life*
+
+---
+
+## Overview
+Far from the fortified Borderland Marches, ordinary people in uplands like the Blackspine and Lowvale survive not by grand strategy, but by **household habit**: watching the moon's face, sweeping the threshold, answering the iron Watch-bell, and teaching children survival warnings wrapped in jump-rope rhymes.
+
+---
+
+## Everyday Wards & Hill Whispers
+- **Threshold Practice:** Salt and braided twine are left at sink-caves and hung above barn lintels during Waxing and Full Moons. Nobody whistles back at a voice in the trees past sundown.
+- **Moonfall Ore:** Roughly every few days in high ridge country, fragments from the Split Moon hiss down as cold **Moonfall ore**\u2014prized by smiths and ward-keepers alike.
+- **Four Whispers of the Hollows:** Valefolk warn travelers of *the Mimic-Voice in the Trees* near charcoal kilns, *the Pale Whistler* in creek fog, *River-Bend Lights* drifting toward humming Old-Age turbine ruins, and *the Notched Stag* of the limestone spires\u2014an animal hunters refuse to shoot, for trackers who follow it return muttering to empty air.
+
+---
+
+## The Seven Survival Verses
+Across continents, children chant seven battered verses whose origins stretch back to the First War:
+
+1. **The Saros Verse:** *"Count eighteen years and eleven days, / Eight hours more till the shadow stays. / The moon remembers what men forget; / The debt is old, and it isn't paid yet."*
+2. **The Hard-Knot Rhyme:** *"Tie it tight, tie it slow, / Never let the stranger know. / Keep your name behind your teeth; / Iron above, and salt beneath."*
+3. **The Thirty-Three Rhyme:** *"Thirty-three steps to the cellar door, / Two by two across the floor. / Smile so warm and speak so mild\u2014 / Never tell your name, my child."*
+4. **The Null Weaver Rhyme:** *"Spin the wheel and sweep the room, / Never speak of thread or broom. / What is cut can not be sewn; / Leave the broken dark alone."*
+5. **The Vrakoni Verse:** *"Six legs running in the rain, / Teeth like rusted iron chain. / Lock the shutter, bar the gate\u2014 / It doesn't sleep and it doesn't wait."*
+6. **The Rift Rhyme:** *"Silver thread across the sky, / Don't look up when the moon goes by. / What looks down is looking in; / Shut the door and stay within."*
+7. **The Joined Hands Rhyme:** *"Two hands joined will hold the wall, / One hand clenched will catch the fall. / Watch the bells and mind the light\u2014 / Keep the lantern burning bright."*
+
+---
+
+## See Also
+- The Blackspine and Lowvale
+- The Null Weaver and the Hollow Ecology
+- The Thirty-Three
+- The Saros and the Last Watch`,
+      "links": [
+        "INDEX",
+        "The Blackspine and Lowvale",
+        "The First Shearing and the First War",
+        "The Null Weaver and the Hollow Ecology",
+        "The Thirty-Three",
+        "The Saros and the Last Watch"
+      ]
+    },
+    {
+      "id": "05_figures_and_legends_the_escape_from_the_in_between",
+      "slug": "05_figures_and_legends_the_escape_from_the_in_between",
+      "section": "05_Figures_and_Legends",
+      "sectionLabel": "Figures & Legends",
+      "title": "The Escape from the In-Between",
+      "summary": "World Chronicle \xB7 Saros 363",
+      "body": "World Chronicle \xB7 *Saros 363*\n\n---\n\n## Overview\nSo right, so as we speak, I'm actually developing a game that is a JRPG that will be discussing that very thing. So some of his, right before the start of the hook and the scheme, the generative RPG game, there was a ritual that was done that freed him. And it corresponded with, you know, the Saros cycle and stuff, and there is like, there's like two different prophecies talking about the end of the world, and like, you know, his followers were fond of one. And it's like, I just really, you really should be refreshing, like, you really need to make yourself aware of stuff, or like I need to be putting it in here that's not here or something.\n\n---\n\n## See Also\n- INDEX\n- CHRONICLE_GAPS",
+      "links": [
+        "INDEX",
+        "CHRONICLE_GAPS"
+      ]
+    },
+    {
+      "id": "05_figures_and_legends_the_great_betrayer_and_the_ten_stillbound",
+      "slug": "05_figures_and_legends_the_great_betrayer_and_the_ten_stillbound",
+      "section": "05_Figures_and_Legends",
+      "sectionLabel": "Figures & Legends",
+      "title": "The Great Betrayer and the Ten Stillbound",
+      "summary": "World Chronicle \xB7 Figures & Legends",
+      "body": "World Chronicle \xB7 *Figures & Legends*\n\n---\n\n## Overview\nAt the apex of The Thirty-Three stand eleven figures known collectively as **the Top Eleven**: **the Great Betrayer** and **the Ten Stillbound**. They are the only beings capable of walking freely inside the Scar without being devoured by its Rust ecosystem.\n\n---\n\n## The Great Betrayer\nFounder-prophet of the Thirty-Three and architect of the First War, the Great Betrayer was bound into **the In-Between** at the First Sealing (Saros 0). During the Three Falls, his shadow brushed the waking world in weakened form, but he remained trapped in the threshold.\n\nSometime prior to **Saros 363**, the Great Betrayer **escaped the In-Between**\u2014crossing where the Scar's veil runs thinnest\u2014and now walks the Scar openly, including **the Origin Scar** itself. His direct presence has accelerated Thirty-Three operations as the Last Watch begins.\n\n---\n\n## The Ten Stillbound\nThe Great Betrayer's ten chief lieutenants were frozen in ten real-world prison sites during the First Sealing. All ten prisons lie buried within **the Scar**, beyond the reach of The Joined Hands or any Borderland army. Their names and exact coordinates are withheld or lost to the Chronicle Gaps. As the Seal weakens toward Saros 365, the Great Betrayer's central aim is to unseal them one by one so they may walk outward through the Borderland Marches.\n\n---\n\n## The Woman (Mythic Memory)\nAgainst the Top Eleven stands only one remembered figure from the First War: **the Woman**, who rallied the broken remnants of humanity and helped forge the First Sealing. No certain portrait, lineage, or birthplace survives\u2014only songs of a steady hand in the ash, and the enduring institution of The Joined Hands she left behind.\n\n---\n\n## See Also\n- The First Shearing and the First War\n- The First Sealing and the Measure\n- The Origin Scar and the Global Scar\n- The Thirty-Three",
+      "links": [
+        "INDEX",
+        "The Thirty-Three",
+        "The Origin Scar and the Global Scar",
+        "The First Shearing and the First War",
+        "The First Sealing and the Measure",
+        "The Joined Hands",
+        "CHRONICLE_GAPS"
+      ]
+    }
+  ];
+
+  // src/drive-chronicle-sync.ts
+  var import_meta = {};
+  var DRIVE_CACHE_KEY = "has_drive_chronicle_cache_v1";
+  var DRIVE_FEED_URL_KEY = "has_chronicle_feed_url_v1";
+  var lastSyncError = null;
+  function readEnvFeedUrl() {
+    try {
+      const metaEnv = import_meta?.env;
+      if (metaEnv?.VITE_CHRONICLE_FEED_URL) return metaEnv.VITE_CHRONICLE_FEED_URL.trim();
+    } catch {
+    }
+    try {
+      const g = globalThis;
+      if (g.__HAS_CHRONICLE_FEED_URL__) return g.__HAS_CHRONICLE_FEED_URL__.trim();
+      if (g.process?.env?.VITE_CHRONICLE_FEED_URL) return g.process.env.VITE_CHRONICLE_FEED_URL.trim();
+    } catch {
+    }
+    return "";
+  }
+  function getChronicleFeedUrl() {
+    try {
+      const stored = localStorage.getItem(DRIVE_FEED_URL_KEY);
+      if (stored && stored.trim()) return stored.trim();
+    } catch {
+    }
+    return readEnvFeedUrl();
+  }
+  function setChronicleFeedUrl(url) {
+    try {
+      const trimmed = url.trim();
+      if (trimmed) {
+        localStorage.setItem(DRIVE_FEED_URL_KEY, trimmed);
+      } else {
+        localStorage.removeItem(DRIVE_FEED_URL_KEY);
+      }
+    } catch {
+    }
+  }
+  function loadCachedDriveState() {
+    try {
+      const raw = localStorage.getItem(DRIVE_CACHE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (parsed && Array.isArray(parsed.entries)) return parsed;
+    } catch {
+    }
+    return null;
+  }
+  function normalizeDriveEntry(raw, idx) {
+    const section = raw.section || "02_Lands_and_Waters";
+    const sectionLabel = raw.category || section.replace(/^\d+_/, "").replace(/_/g, " ") || "World Chronicle";
+    const slug = (raw.slug || `${section}__${raw.title || `entry_${idx}`}`).toLowerCase().replace(/[^a-z0-9]+/g, "_");
+    return {
+      id: slug,
+      slug,
+      section,
+      sectionLabel,
+      title: raw.title || `Chronicle Entry ${idx + 1}`,
+      summary: raw.summary || "Live World Chronicle record (Saros 363).",
+      body: String(raw.body || "").trim(),
+      links: Array.isArray(raw.links) ? raw.links : [],
+      source: "drive"
+    };
+  }
+  function getChronicleEntries() {
+    const map = /* @__PURE__ */ new Map();
+    for (const e of WORLD_CHRONICLE_ENTRIES) {
+      const key = (e.slug || e.id).toLowerCase();
+      map.set(key, { ...e, slug: e.slug || e.id, source: "bundled" });
+    }
+    const cached = loadCachedDriveState();
+    if (cached) {
+      for (const d of cached.entries) {
+        const key = (d.slug || d.id).toLowerCase();
+        map.set(key, { ...d, source: "drive" });
+      }
+    }
+    return Array.from(map.values());
+  }
+  function getChronicleContextSnippet(focusQuery = "", maxEntries = 8) {
+    const all = getChronicleEntries();
+    if (all.length === 0) return "";
+    const q = focusQuery.trim().toLowerCase();
+    const scored = all.map((entry) => {
+      let score = entry.source === "drive" ? 3 : 0;
+      if (q) {
+        const hay = `${entry.title} ${entry.summary} ${entry.body.slice(0, 400)}`.toLowerCase();
+        for (const word of q.split(/\s+/)) {
+          if (word.length >= 4 && hay.includes(word)) score += 2;
+        }
+      }
+      return { entry, score };
+    });
+    scored.sort((a, b) => b.score - a.score);
+    const picked = scored.slice(0, maxEntries).map((s) => s.entry);
+    return [
+      "LIVE WORLD CHRONICLE CONTEXT (Saros 363 \u2014 Authoritative In-World Lore):",
+      ...picked.map((e) => `- ${e.title} [${e.sectionLabel}]: ${e.summary}`)
+    ].join("\n");
+  }
+  function getChronicleSyncStatus() {
+    const cached = loadCachedDriveState();
+    const merged = getChronicleEntries();
+    return {
+      feedUrl: getChronicleFeedUrl(),
+      lastSyncedAt: cached?.syncedAt || null,
+      driveEntryCount: cached?.entries.length || 0,
+      totalEntryCount: merged.length,
+      source: cached && cached.entries.length > 0 ? "drive+bundled" : "bundled",
+      lastError: lastSyncError
+    };
+  }
+  async function syncChronicleFromDrive(force = false) {
+    const baseUrl = getChronicleFeedUrl();
+    if (!baseUrl) {
+      return {
+        ok: false,
+        updated: false,
+        count: 0,
+        message: "No VITE_CHRONICLE_FEED_URL configured; using offline Chronicle snapshot."
+      };
+    }
+    try {
+      const sep = baseUrl.includes("?") ? "&" : "?";
+      const url = force ? `${baseUrl}${sep}refresh=1` : baseUrl;
+      const res = await fetch(url, { method: "GET", cache: "no-store" });
+      if (!res.ok) {
+        throw new Error(`Drive feed HTTP ${res.status}`);
+      }
+      const data = await res.json();
+      const rawList = Array.isArray(data?.entries) ? data.entries : [];
+      const normalized = rawList.filter((item) => item && item.title && item.body).map((item, idx) => normalizeDriveEntry(item, idx));
+      const cacheState = {
+        updatedAt: data?.updatedAt || (/* @__PURE__ */ new Date()).toISOString(),
+        syncedAt: (/* @__PURE__ */ new Date()).toISOString(),
+        entries: normalized
+      };
+      localStorage.setItem(DRIVE_CACHE_KEY, JSON.stringify(cacheState));
+      lastSyncError = null;
+      return {
+        ok: true,
+        updated: true,
+        count: normalized.length,
+        message: `Synced ${normalized.length} World Chronicle entries from Google Drive.`
+      };
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err);
+      lastSyncError = msg;
+      return {
+        ok: false,
+        updated: false,
+        count: 0,
+        message: `Drive sync failed (${msg}); using offline Chronicle snapshot.`
+      };
+    }
+  }
+
   // src/lore.ts
   var SAROS_LENGTH_DAYS = 6585.32;
   var SYNODIC_MONTH_DAYS = 29.53;
@@ -554,7 +1280,7 @@
       openai_compatible: ""
     },
     models: {
-      gemini: "gemini-2.5-flash",
+      gemini: "gemini-4-hydrogen",
       openai: "gpt-4o-mini",
       anthropic: "claude-3-5-sonnet-latest",
       openai_compatible: "llama3.1"
@@ -731,14 +1457,14 @@
     try {
       const parsed = JSON.parse(raw);
       const legacyGeminiKey = typeof parsed.geminiApiKey === "string" ? parsed.geminiApiKey : "";
-      const legacyGeminiModel = parsed.geminiModel === "gemini-2.5-pro" ? "gemini-2.5-pro" : "gemini-2.5-flash";
+      const legacyGeminiModel = parsed.geminiModel === "gemini-4-carbon" ? "gemini-4-carbon" : parsed.geminiModel === "gemini-3.5-flash-lite" ? "gemini-3.5-flash-lite" : "gemini-4-hydrogen";
       const rawKeys = parsed.apiKeys && typeof parsed.apiKeys === "object" ? parsed.apiKeys : {};
       const rawModels = parsed.models && typeof parsed.models === "object" ? parsed.models : {};
       const geminiKey = typeof rawKeys.gemini === "string" ? rawKeys.gemini : legacyGeminiKey;
       const openaiKey = typeof rawKeys.openai === "string" ? rawKeys.openai : "";
       const anthropicKey = typeof rawKeys.anthropic === "string" ? rawKeys.anthropic : "";
       const compatKey = typeof rawKeys.openai_compatible === "string" ? rawKeys.openai_compatible : "";
-      const validProviders = ["offline", "gemini", "openai", "anthropic", "openai_compatible"];
+      const validProviders = ["offline", "auto", "gemini", "openai", "anthropic", "openai_compatible"];
       let provider = typeof parsed.provider === "string" && validProviders.includes(parsed.provider) ? parsed.provider : legacyGeminiKey.trim().length >= 10 ? "gemini" : "offline";
       const theme = parsed.theme === "sepia" || parsed.theme === "night" ? parsed.theme : "parchment";
       const validFontSizes = ["small", "medium", "large", "xl"];
@@ -764,7 +1490,11 @@
           voiceURI: typeof obj.voiceURI === "string" ? obj.voiceURI : "",
           pitch: Math.max(0.5, Math.min(2, Number(pitchNum.toFixed(2)))),
           rate: Math.max(0.5, Math.min(2, Number(rateNum.toFixed(2)))),
-          sampleLine: typeof obj.sampleLine === "string" && obj.sampleLine.trim() ? obj.sampleLine.trim().slice(0, 220) : void 0
+          sampleLine: typeof obj.sampleLine === "string" && obj.sampleLine.trim() ? obj.sampleLine.trim().slice(0, 220) : void 0,
+          voiceId: typeof obj.voiceId === "string" && obj.voiceId.trim().startsWith("voice_") ? obj.voiceId.trim() : void 0,
+          prebuiltVoiceName: typeof obj.prebuiltVoiceName === "string" && obj.prebuiltVoiceName.trim() ? obj.prebuiltVoiceName.trim() : void 0,
+          voiceDescription: typeof obj.voiceDescription === "string" && obj.voiceDescription.trim() ? obj.voiceDescription.trim().slice(0, 240) : void 0,
+          styleDirection: typeof obj.styleDirection === "string" && obj.styleDirection.trim() ? obj.styleDirection.trim().slice(0, 160) : void 0
         });
       }
       const activeNarratorId = typeof parsed.activeNarratorId === "string" && parsed.activeNarratorId.trim() ? parsed.activeNarratorId.trim() : DEFAULT_PREFS.activeNarratorId;
@@ -777,7 +1507,7 @@
           openai_compatible: compatKey
         },
         models: {
-          gemini: rawModels.gemini === "gemini-2.5-pro" ? "gemini-2.5-pro" : legacyGeminiModel,
+          gemini: rawModels.gemini === "gemini-4-carbon" ? "gemini-4-carbon" : rawModels.gemini === "gemini-3.5-flash-lite" ? "gemini-3.5-flash-lite" : legacyGeminiModel,
           openai: rawModels.openai === "gpt-4o" ? "gpt-4o" : "gpt-4o-mini",
           anthropic: rawModels.anthropic === "claude-3-5-haiku-latest" ? "claude-3-5-haiku-latest" : "claude-3-5-sonnet-latest",
           openai_compatible: typeof rawModels.openai_compatible === "string" && rawModels.openai_compatible.trim() ? rawModels.openai_compatible.trim() : "llama3.1"
@@ -799,8 +1529,19 @@
   function saveClientPrefs(prefs) {
     safeLocalStorageSet(SETTINGS_KEY, JSON.stringify(prefs));
   }
+  function getConfiguredAutoProviders(prefs) {
+    const configured = [];
+    if (prefs.apiKeys.gemini.trim().length >= 8) configured.push("gemini");
+    if (prefs.customBaseUrl.trim() && prefs.models.openai_compatible.trim()) configured.push("openai_compatible");
+    if (prefs.apiKeys.openai.trim().length >= 8) configured.push("openai");
+    if (prefs.apiKeys.anthropic.trim().length >= 8) configured.push("anthropic");
+    return configured;
+  }
   function isLiveAIConnected(prefs) {
     if (prefs.provider === "offline") return false;
+    if (prefs.provider === "auto") {
+      return getConfiguredAutoProviders(prefs).length > 0;
+    }
     if (prefs.provider === "openai_compatible") {
       return Boolean(prefs.customBaseUrl.trim() && prefs.models.openai_compatible.trim());
     }
@@ -809,6 +1550,8 @@
   }
   function getProviderLabel(provider) {
     switch (provider) {
+      case "auto":
+        return "Auto (Smart Router)";
       case "gemini":
         return "Google Gemini";
       case "openai":
@@ -824,6 +1567,10 @@
   }
   function getActiveModelLabel(prefs) {
     if (prefs.provider === "offline") return "Offline ($0 Default)";
+    if (prefs.provider === "auto") {
+      const active = getConfiguredAutoProviders(prefs);
+      return active.length > 0 ? active.map((p) => getProviderLabel(p)).join(" + ") : "No keys configured";
+    }
     return prefs.models[prefs.provider];
   }
   function validateCanonicalState(raw) {
@@ -3835,33 +4582,46 @@
     return `
     <svg class="atlas-svg" viewBox="0 0 960 740" aria-label="World Portolan Atlas">
       <defs>
-        <radialGradient id="oceanGrad" cx="48%" cy="50%" r="65%">
-          <stop offset="0%" stop-color="#2a434a"/>
-          <stop offset="100%" stop-color="#172429"/>
+        <radialGradient id="parchmentOcean" cx="50%" cy="50%" r="65%">
+          <stop offset="0%" stop-color="#dfd0b0"/>
+          <stop offset="100%" stop-color="#c9b48d"/>
         </radialGradient>
         <radialGradient id="scarGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#d44b2c" stop-opacity="0.88"/>
-          <stop offset="55%" stop-color="#7c2116" stop-opacity="0.55"/>
-          <stop offset="100%" stop-color="#7c2116" stop-opacity="0"/>
+          <stop offset="0%" stop-color="#9e2f1e" stop-opacity="0.72"/>
+          <stop offset="60%" stop-color="#6b1a10" stop-opacity="0.38"/>
+          <stop offset="100%" stop-color="#6b1a10" stop-opacity="0"/>
         </radialGradient>
       </defs>
-      <rect width="960" height="740" fill="url(#oceanGrad)"/>
-      <path d="M 145 85 C 240 60, 480 65, 670 175 C 795 240, 815 350, 725 485 C 630 570, 470 595, 315 545 C 210 510, 175 430, 195 340 C 165 250, 120 150, 145 85 Z" fill="#3a3327" stroke="#62533e" stroke-width="2" opacity="0.85"/>
-      <path d="M 335 625 C 375 610, 435 635, 425 680 C 390 705, 330 685, 335 625 Z" fill="#3a3327" stroke="#62533e" stroke-width="1.5" opacity="0.82"/>
-      <path d="M 800 490 C 865 480, 915 535, 895 605 C 845 630, 795 570, 800 490 Z" fill="#3a3327" stroke="#62533e" stroke-width="1.5" opacity="0.82"/>
-      <line x1="0" y1="370" x2="960" y2="370" stroke="#7ea2a8" stroke-width="0.7" stroke-dasharray="4 8" opacity="0.25"/>
-      <line x1="480" y1="0" x2="480" y2="740" stroke="#7ea2a8" stroke-width="0.7" stroke-dasharray="4 8" opacity="0.25"/>
+      <rect width="960" height="740" fill="url(#parchmentOcean)"/>
+      <rect x="8" y="8" width="944" height="724" fill="none" stroke="#3c2a1a" stroke-width="3"/>
+      <rect x="14" y="14" width="932" height="712" fill="none" stroke="#8c6d46" stroke-width="1"/>
+      <!-- Pre-modern continental landmasses in warm vellum & sepia ink -->
+      <path d="M 145 85 C 240 60, 480 65, 670 175 C 795 240, 815 350, 725 485 C 630 570, 470 595, 315 545 C 210 510, 175 430, 195 340 C 165 250, 120 150, 145 85 Z" fill="#efe4cc" stroke="#4a3522" stroke-width="2" opacity="0.92"/>
+      <path d="M 335 625 C 375 610, 435 635, 425 680 C 390 705, 330 685, 335 625 Z" fill="#efe4cc" stroke="#4a3522" stroke-width="1.6" opacity="0.9"/>
+      <path d="M 800 490 C 865 480, 915 535, 895 605 C 845 630, 795 570, 800 490 Z" fill="#efe4cc" stroke="#4a3522" stroke-width="1.6" opacity="0.9"/>
+      <!-- 16-wind Portolan rhumb lines radiating across the chart -->
+      <line x1="0" y1="370" x2="960" y2="370" stroke="#7c5d3b" stroke-width="0.8" opacity="0.35"/>
+      <line x1="480" y1="0" x2="480" y2="740" stroke="#7c5d3b" stroke-width="0.8" opacity="0.35"/>
+      <line x1="80" y1="0" x2="880" y2="740" stroke="#8f2d22" stroke-width="0.7" opacity="0.25"/>
+      <line x1="880" y1="0" x2="80" y2="740" stroke="#8f2d22" stroke-width="0.7" opacity="0.25"/>
+      <line x1="0" y1="185" x2="960" y2="555" stroke="#4d685c" stroke-width="0.7" opacity="0.25"/>
+      <line x1="0" y1="555" x2="960" y2="185" stroke="#4d685c" stroke-width="0.7" opacity="0.25"/>
       ${links.join("")}
+      <!-- 100-mile-wide Permanent Scar Band -->
+      <line x1="0" y1="385" x2="960" y2="385" stroke="#7c2116" stroke-width="22" opacity="0.32"/>
+      <line x1="0" y1="385" x2="960" y2="385" stroke="#9e2f1e" stroke-width="4" stroke-dasharray="10 5" opacity="0.88"/>
+      <text x="22" y="370" font-size="11" font-weight="700" fill="#7c1d13" stroke="#efe4cc" stroke-width="3" paint-order="stroke">THE PERMANENT SCAR (100 MI WIDE \xB7 VEIL ALWAYS THIN)</text>
       <circle cx="475" cy="385" r="78" fill="url(#scarGlow)"/>
-      <path d="M 442 365 L 470 382 L 508 402 M 462 355 L 478 395" stroke="#ff9575" stroke-width="3.5" stroke-linecap="round"/>
-      <circle cx="475" cy="385" r="46" fill="none" stroke="#c96548" stroke-width="1.5" stroke-dasharray="4 4"/>
-      <text x="470" y="438" text-anchor="middle" font-size="12" font-weight="700" fill="#ffd2c4" stroke="#18120d" stroke-width="3" paint-order="stroke">THE SCAR (JCI)</text>
+      <path d="M 442 365 L 470 382 L 508 402 M 462 355 L 478 395" stroke="#7c1d13" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="475" cy="385" r="46" fill="none" stroke="#9e2f1e" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <text x="470" y="438" text-anchor="middle" font-size="12" font-weight="700" fill="#7c1d13" stroke="#efe4cc" stroke-width="3" paint-order="stroke">THE ORIGIN SCAR</text>
+      ${renderCompassRoseSvg(890, 82, 32)}
       ${nodes}
-      <rect x="14" y="14" width="256" height="58" rx="5" fill="#18120d" fill-opacity="0.78" stroke="#8f724d"/>
-      <circle cx="30" cy="32" r="5" fill="#9e4332"/><text x="42" y="36" font-size="11" fill="#f2e8d4">Borderlands (Wall)</text>
-      <circle cx="155" cy="32" r="5" fill="#c99848"/><text x="167" y="36" font-size="11" fill="#f2e8d4">Interior</text>
-      <circle cx="30" cy="54" r="5" fill="#5e7e7a"/><text x="42" y="58" font-size="11" fill="#f2e8d4">Far / Denial</text>
-      <circle cx="155" cy="54" r="5" fill="#ffd479"/><text x="167" y="58" font-size="11" fill="#f2e8d4">Your Position</text>
+      <rect x="22" y="22" width="268" height="62" rx="4" fill="#f3ead6" fill-opacity="0.92" stroke="#5a4026" stroke-width="1.5"/>
+      <circle cx="38" cy="40" r="5" fill="#9e4332"/><text x="50" y="44" font-size="11" fill="#2a1e14">Borderlands (Wall)</text>
+      <circle cx="165" cy="40" r="5" fill="#c99848"/><text x="177" y="44" font-size="11" fill="#2a1e14">Interior</text>
+      <circle cx="38" cy="62" r="5" fill="#5e7e7a"/><text x="50" y="66" font-size="11" fill="#2a1e14">Far / Denial</text>
+      <circle cx="165" cy="62" r="5" fill="#ffd479" stroke="#2a1e14"/><text x="177" y="66" font-size="11" fill="#2a1e14">Your Position</text>
     </svg>
   `;
   }
@@ -4991,352 +5751,6 @@
   };
   var audio = new GrimoireAudio();
 
-  // src/chronicle-data.ts
-  var WORLD_CHRONICLE_ENTRIES = [
-    {
-      "id": "00_chronicle_notes_chronicle_gaps",
-      "section": "00_Chronicle_Notes",
-      "sectionLabel": "Chronicle Notes",
-      "title": "Chronicle Gaps & Disputed Records",
-      "summary": "This ledger records what is unrecorded, disputed, or still provisional in the historical and geographical record at Saros 363. No chronicler may invent facts to fill these gaps.",
-      "body": `This ledger records what is **unrecorded, disputed, or still provisional** in the historical and geographical record at **Saros 363**. No chronicler may invent facts to fill these gaps.
-
----
-
-## 1. Unrecorded & Disputed History
-- **The Origin of the First Shearing:** Beyond the certainty that the original Working was performed at the Origin Scar and ruptured the Foundation Chain, the names of the pre-Shearing architects (save for the Great Betrayer) and their exact motives are lost or suppressed.
-- **The Flaw in the First Seal:** Chroniclers agree the First Seal was designed to last 365 Saroi rather than forever, but whether that limit was forced by haste during the First War or by a deliberate sabotage remains disputed.
-- **The Three Falls & Lost Cities:** Named cities destroyed during the First War ("Wound Cities") and cities hollowed during Falls I\u2013III are preserved only in fragmentary ballads. Which specific Fall deepened the Drowned Cradle scar is unrecorded.
-- **The Great Betrayer's Escape:** It is known that the Great Betrayer broke free of the In-Between and walks the Scar at Saros 363, likely crossing where the veil is thinnest, but the exact date and mechanism of his escape are unknown.
-- **Loss of the Origin Scar:** The Joined Hands once held oversight of the Origin Scar before the widening Scar engulfed it; the exact Saros in which the last sister-garrison withdrew to the Anatolian High Seats is unrecorded.
-
----
-
-## 2. Unwritten Geography & Provisional Names
-- **Provisional Geographic & Polity Names:** Aside from **The Blackspine** and **Lowvale**, working chronicler designations for distant lands and polities (such as *Antakya Hold*, *Han Reach*, and the *Long Watch Compact*) remain subject to revision as +70m regional surveys deepen.
-- **The Mid-Atlantic Morphed Atlas:** Surrounding **Lowvale** and **The Blackspine**, thirty regional highland towns, passes, ruins, and drowned coastal reefs have been charted via the +70m elevation model (see The Mid-Atlantic Marches and Drowned Coasts). Their local histories, clan oaths, and Watch-House lineages remain to be chronicled in detail.
-- **Unnamed Realms:** Polities along the **Iron Coast**, the northern seas beyond the **Sundered Isles**, and the deep **Long Steppe** remain largely unmapped in central archives.
-- **The Ten Stillbound Prisons:** All ten Stillbound are sealed within the Scar, but their exact coordinates and individual titles are deliberately omitted from public records. One candidate site lies beneath the volcanic **Salt Lake Scar** in the High Heart.
-- **The Northern Fortress-City:** A major Joined Hands seal-maintenance fortress and deep-bunker observatory exists in the western continent (known in working notes as *NORATH*), though its public name and civilian population remain unrecorded.
-
----
-
-## 3. Superseded & Disputed Terminology
-- **The Loom:** Proved not to exist. References to "the Loom" survive only as a deceptive recruitment doctrine spread by The Thirty-Three and the Null Weaver.
-- **Hereditary "Hard Knots" & "Snaith":** Older ballads spoke of rare bloodline-bound figures immune or destined to bear the Skein alone; modern Joined Hands archivists reject these tales as romantic distortions. Skein potential is universal, though perilous.
-- **Older "300-Year Cycle" Reckoning:** Provincial almanacs occasionally cite a 300-year catastrophe cycle; official observatories at the Sky Throne and Anatolian High Seats confirm the true Measure is 365 Saroi (~6,581 years) from the First Sealing.`
-    },
-    {
-      "id": "01_ages_and_eclipses_the_first_sealing_and_the_measure",
-      "section": "01_Ages_and_Eclipses",
-      "sectionLabel": "Ages & Eclipses",
-      "title": "The First Sealing and the Measure",
-      "summary": "World Chronicle \xB7 Saros 0 to Saros 362",
-      "body": "World Chronicle \xB7 *Saros 0 to Saros 362*\n\n---\n\n## Overview\nThe First War ended not in total victory, but in a desperate containment Working known as **the First Sealing**. That act established **Saros 0**\u2014the zero-point of **the Measure**, the 365-Saros lifespan of the Seal (roughly 6,581 years). Common folk across the uplands and river valleys call this long era of endurance **the Long Hold**.\n\n---\n\n## The Flawed Seal (Saros 0)\nThe Seal forged at the end of the First War was never permanent. It achieved three things at terrible cost:\n1. It bound the Great Betrayer into **the In-Between**, the lightless threshold between worlds.\n2. It froze **the Ten Stillbound** inside ten real-world prison sites, which now lie buried deep within the Scar.\n3. It slowed the bleeding of the Rift enough for humanity to rebuild above the +70m tide-line.\n\nHowever, the remaining twenty-two leaders of The Thirty-Three shattered into bitter post-Sealing wars among themselves, scarring western volcanic basins and driving their surviving remnants underground into hidden two-by-two cells.\n\n---\n\n## The Three Falls and the Fourth Rise\nBetween Saros 0 and **Saros 363**, human civilization rose and broke three times before entering its current fourth age:\n\n- **Rise I & Fall I:** As the memory of the First War faded, the Seal suffered its first major two-Saros breach window. The Great Betrayer walked briefly in a weakened shadow, and the first post-Sealing iteration of The Thirty-Three took root.\n- **Rise II & Fall II:** The First War passed into nursery rhyme and hearth-legend. Distorted rites and quiet missionary infiltration hollowed border towns before The Joined Hands could seal the breaches.\n- **Rise III & Fall III:** The most sophisticated civilization since the Old Age collapsed in the worst pre-Watch catastrophe. During Fall III, the Thirty-Three nearly unsealed one of the Ten Stillbound, widening the Scar permanently across entire valleys.\n- **The Fourth Rise:** Humanity rebuilt once more\u2014agrarian, clan-bound in the uplands, fortified along the Borderland Marches\u2014arriving at **Saros 363** with only two Saroi remaining on the Measure.\n\n---\n\n## See Also\n- The First Shearing and the First War\n- The Saros and the Last Watch\n- The Great Betrayer and the Ten Stillbound\n- CHRONICLE_GAPS"
-    },
-    {
-      "id": "01_ages_and_eclipses_the_first_shearing_and_the_first_war",
-      "section": "01_Ages_and_Eclipses",
-      "sectionLabel": "Ages & Eclipses",
-      "title": "The First Shearing and the First War",
-      "summary": "World Chronicle \xB7 Age of Rupture (Pre-Measure)",
-      "body": "World Chronicle \xB7 *Age of Rupture (Pre-Measure)*\n\n---\n\n## Overview\nRoughly six and a half millennia before **Saros 363**, the world was broken by a single cataclysmic act known as **the First Shearing**. In that hour, a Working of terrible ambition\u2014performed at what is now called the Origin Scar\u2014tore the boundary between this reality and the Other World, cleft the moon in two, and unleashed a thirty-six-year struggle for human survival known as **the First War**.\n\n---\n\n## The Breaking of the World\nPrior to the Shearing, an Old-Age civilization spanned the globe with stone, iron, and high-craft infrastructure. Its scholars and artificers studied the deep architecture of causality\u2014the Foundation Chain\u2014and performed a Working at the Origin Scar that failed catastrophically:\n\n1. **The Split Moon & The Rift:** The moon was visibly cleft in two, and a permanent silver-edged wound\u2014**the Rift**\u2014opened across the sky. Both remain visible to every living person six thousand years later.\n2. **The Origin Scar:** The ground beneath the Working never healed. It became the deepest, most permanent wound on the planet, from which the Scar later spread.\n3. **The Drowned Seas:** In the decades and centuries following the rupture, the polar ice caps melted away completely. Sea levels rose roughly seventy meters above the Old-Age shoreline, drowning coastal cities, river deltas, and fertile lowlands beneath the new seas.\n4. **The Rust:** The botched Shearing poisoned the Skein itself, leaving behind the Rust\u2014a lingering spiritual and mental corruption that afflicts those who draw too deeply on the Tension, especially men.\n\n---\n\n## The First War (~2 Saroi / ~36 Years)\nWith the veil torn open, the Top Eleven\u2014led by **the Great Betrayer**\u2014moved openly alongside The Thirty-Three and poured Vrakoni and Hollow Court horrors into the world.\n\nHumanity survived only because scattered remnants rallied around two pillars:\n- **The Woman:** A mythic figure remembered in fragments across every surviving continent, around whom the earliest defenders organized.\n- **The Joined Hands:** The sisterhood that formed to coordinate refuge, lunar observation, and the containment of the Skein, laying the foundations of the order that endures today.\n\nThe First War raged for approximately two Saroi\u2014roughly thirty-six years\u2014burning and hollowing Old-Age cities across the continents before culminating in the First Sealing.\n\n---\n\n## Gaps in the Record\n- The exact names of the Old-Age cities destroyed during the First War are largely lost to the Chronicle Gaps.\n- No surviving archive records the full personal name of the Woman or the pre-Shearing titles of the Top Eleven.\n\n---\n\n## See Also\n- The First Sealing and the Measure\n- The Origin Scar and the Global Scar\n- The Great Betrayer and the Ten Stillbound\n- The Drowned World"
-    },
-    {
-      "id": "01_ages_and_eclipses_the_saros_and_the_last_watch",
-      "section": "01_Ages_and_Eclipses",
-      "sectionLabel": "Ages & Eclipses",
-      "title": "The Saros and the Last Watch",
-      "summary": "World Chronicle \xB7 Current Era: Saros 363",
-      "body": `World Chronicle \xB7 *Current Era: Saros 363*
-
----
-
-## Overview
-Time and danger in the world are governed by **the Saros**\u2014the neutral, natural astronomical cycle of eclipses lasting **18 years, 11 days, and 8 hours** (223 synodic months). As the proverb of The Joined Hands observes: *"The Saros does not speak. It returns."* Neither the moon nor the Saros is evil; rather, eclipse geometry acts like an ocean tide upon the Scar and the Skein.
-
-At **Saros 363**, only two Saroi (~36 years) remain before the projected dissipation of the First Seal at **Saros 365**. This final two-Saros window is known as **the Last Watch**.
-
----
-
-## The Five Lunar Pressure Layers
-Observatories at the Sky Throne and Anatolian High Seats track five nested cycles of pressure:
-
-1. **Monthly Phases:**
-   - *New Moon:* Dark nights favored by covert Thirty-Three work and creeping Rust.
-   - *Waxing Moon:* Restless dreams, humming Old-Age ruins, and fraying Workings.
-   - *Full Moon:* Peak Rift-light, heightened Vrakoni aggression, and strict curfews along scar-adjacent coasts.
-   - *Waning Moon:* Aftermath, salvage, and ward repair.
-2. **One Saros (~18.03 Years \u2014 "A Return"):** A generational echo of prior eclipse alignments.
-3. **Three Saroi (~54.09 Years \u2014 "The Exeligmos / Regional Echo"):** Eclipse tracks drift back over the same longitude, triggering formal **Watch Seasons** and road closures.
-4. **Eleven Saroi (~198.32 Years \u2014 "The Eleventh Return"):** Global thinning of the Seal; Watch-bells ring across continents (*"The Saros is coming"*).
-5. **Thirty-Three Saroi (~594.97 Years \u2014 "The Thirty-Third Return"):** Catastrophic resonance across the entire Thirty-Three hierarchy.
-
----
-
-## Shearfall and the Line
-Even during an eclipse, the entire night side of the planet does not suffer **Shearfall**. The night-side sky is a broad field of dreams, Rust sensitivity, and agitated gates, but true **Shearfall**\u2014where Vrakoni fall from the sky and new **Cuts** are carved into the earth\u2014occurs only along a narrow, calculable band called **the Shearing Front** or **the Line**.
-
-Outside the permanent Scar, eclipses thin the veil, yet they do not summon monsters automatically; an active ritual Working is required to pull Vrakoni or open a rift along the Line.
-
----
-
-## The Crisis of Saros 363
-Three conditions make **Saros 363** uniquely perilous:
-1. **The Great Betrayer is Free:** The Great Betrayer has escaped the In-Between and walks the Scar openly, working to unlock the Ten Stillbound.
-2. **The Quiet Decades:** Recent generations have enjoyed an unusually quiet stretch with few major Shearfall incursions beyond the borderlands. Far from the Scar, ordinary folk have drifted into disbelief, mistaking Watch-lore for grandmother's tales.
-3. **The Last Watch:** As Saros 363 deepens toward Saros 365, Watch Seasons will compress into near-continuous emergency posture across the major road networks.
-
----
-
-## See Also
-- The First Sealing and the Measure
-- The Origin Scar and the Global Scar
-- The Lantern Roads and Borderland Marches
-- The Long Watch Compact and Polities`
-    },
-    {
-      "id": "02_lands_and_waters_kingdoms_and_municipalities_of_the_blackspine_marches",
-      "section": "02_Lands_and_Waters",
-      "sectionLabel": "Lands & Waters",
-      "title": "Kingdoms and Municipalities of the Blackspine Marches",
-      "summary": "World Chronicle \xB7 Regional Polities (Saros 363)",
-      "body": "World Chronicle \xB7 *Regional Polities (Saros 363)*\n\n---\n\n## Overview\nBounded on the west by the great western river confluence and flooded inland sea, and on the east by the submerged reefs of the +70m tide-line, the lands surrounding **The Blackspine** and **Lowvale** are not ruled by any single sovereign crown. Instead, authority follows terrain, water, and kin\u2014organized into five distinct realms, oath-leagues, and maritime compacts, all operating beneath the calendar of The Joined Hands and the road-watch of The Clenched Fist.\n\n---\n\n## 1. The Three-Ford Oath-League\n- **Character:** Oath League & Clan Confederation\n- **Primary Seat:** **Lowvale** (with upland market seat at **Black Branch**)\n- **Municipalities & Landmarks:** Lowvale, The Blackspine, Black Branch, Black Hollow, Black Cross, Brant Watch\n- **Governance:** Speaker moots gathered around carved oath-stones; sworn bell-watch and flood-oaths binding the valley hollows.\n- **Institutions:** Joined Hands Watch-House in Lowvale; Chapter Post in Black Branch; Clenched Fist pass-camp watching the southern ridges.\n- **Economy:** Mill-grain, charcoal, slate-ferries, seam-salvage from flooded Old-Age shafts, and ridge-pasture.\n\n## 2. The High-Bench Wardenry\n- **Character:** Old-Name Household League\n- **Primary Seat:** **Cedar Cairn**\n- **Municipalities & Landmarks:** Cedar Cairn, Ash Trough, Coal Edge, Rain Notch\n- **Governance:** Hereditary warden-households descended from Old-Age granary and road-record keepers, ruling from stone-walled hill seats.\n- **Institutions:** Joined Hands Lantern Road waystations; regular Inquisitor circuit riding east toward the tide-line.\n- **Economy:** Timber, orchard-cider, wool, and toll-escorts between The Blackspine gaps and the eastern tide-bluffs.\n\n## 3. The Salt-Bell Salvage Compact\n- **Character:** Maritime Reef Confederation\n- **Primary Seat:** **Salt Bluff**\n- **Municipalities & Landmarks:** Salt Bluff, Kettle Shoals, Drowned Reefs, Grey Bar, Salt Breakwater, Coal Bend, Wreck Stones, Drowned Shoals, Kettle Shoal\n- **Governance:** Loose charter of tide-harbor captains and bluff-town councils governing salvage rights over the submerged eastern reefs.\n- **Institutions:** Coastal Watch-beacons; strict full-moon curfews enforced by harbor wardens; thin Clenched Fist presence.\n- **Economy:** Diving bells, salvaged Old-Age copper and worked stone, salt-pans, and coastal packet-sail.\n\n## 4. The Gorge & Three-Forks Realm\n- **Character:** River-Fortress Confederation\n- **Primary Seat:** **Thorn Piers**\n- **Municipalities & Landmarks:** Iron Forks, Coal Piers, Black Crest, Cold Gorge, Thorn Piers, Ash Gap\n- **Governance:** Fortified river-confluence clans holding the steep northern canyons and collapsed iron-bridge crossings along the great western river.\n- **Institutions:** Heavy Clenched Fist river-escorts; Joined Hands astronomical cairn at Black Crest.\n- **Economy:** River-barge tolls, iron-scrap forging, coal-seam pitch, and canyon timber rafts.\n\n## 5. The Reed-Stilt & Sinkhole Marches\n- **Character:** River-Barony & Marsh League\n- **Primary Seat:** **Brown Falls**\n- **Municipalities & Landmarks:** Black Table, Brown Falls, Slow Stilts, Flint Sink, Backwater Point\n- **Governance:** Twin-layered realm of upland limestone horse-clans on the sinkhole tables and stilt-town boat-captains along the flooded western inland sea.\n- **Institutions:** Sparse Joined Hands signal stations; light Clenched Fist road patrols; high local disbelief in distant Scar warnings.\n- **Economy:** River-falls portage, lime-kilns, reed-thatch, smoked fish, and inland-sea grain barges.\n\n---\n\n## See Also\n- The Blackspine and Lowvale\n- The Mid-Atlantic Marches and Drowned Coasts\n- The Long Watch Compact and Polities\n- The Joined Hands"
-    },
-    {
-      "id": "02_lands_and_waters_the_blackspine_and_lowvale",
-      "section": "02_Lands_and_Waters",
-      "sectionLabel": "Lands & Waters",
-      "title": "The Blackspine and Lowvale",
-      "summary": "World Chronicle \xB7 Regional Gazetteer: The Western Uplands",
-      "body": `World Chronicle \xB7 *Regional Gazetteer: The Western Uplands*
-
----
-
-## Overview
-**The Blackspine** is the ancient, mist-hung upland range rising west of the Drowned East. Though its peaks are worn smooth by ages, its steep ridges, cold limestone creeks, and deep wooded hollows have sheltered human communities for six and a half millennia above the +70m seas.
-
-Tucked into a sheltered river-bend valley on the western flanks of the Blackspine lies **Lowvale**\u2014a small, stubborn seam town that serves as the heart of the surrounding highland hollows.
-
----
-
-## Character of the Blackspine
-Unlike the fortified borderland marches near the Scar, the Blackspine is a "cozy-dangerous" homeland where survival depends on kin, memory, and practical caution:
-- **Governance:** Authority rests in **clan confederations**, **oath leagues** (sworn mutual-defense and flood/bell pacts), and **speaker moots** gathered around carved oath-stones. A handful of old-name households trace their standing to post-collapse granary wardens, road-captains, and bell-keepers.
-- **Speech & Temper:** Plain-spoken, dryly humorous, and watchful. Strangers are met with polite hospitality\u2014until they break an oath or wander into a taboo hollow after moonrise.
-- **Belief in the Scar:** Distant from the Origin Scar, most Valefolk treat Vrakoni and the Last Watch as half-remembered folklore, though Joined Hands Watch-Houses and Clenched Fist patrols keep the ridge-roads under quiet scrutiny.
-
----
-
-## Lowvale & Its Immediate Surroundings
-**Lowvale** sits at the bend of a cold, slate-bottomed valley river, home to a few dozen households\u2014millers, charcoal burners, river-ferrymen, and seam-salvagers. Surrounding it within a day or two's walk lie:
-- **Upland Market Seat (Southeast):** A larger ridge-crossroads town of roughly two hundred souls, boasting a great iron Watch-bell, a speaker-moot rock, a timber wayhouse, and a Joined Hands Chapter Post.
-- **High Ridge Pass & Cairns:** Wind-scoured overlooks etched with lunar sightline tables, guarded by Clenched Fist road-wardens at the narrow passes.
-- **Old-Age Delve Ruins:** Massive, half-buried concrete-and-iron turbine ruins that still hum faintly on Waxing and Full Moons; flooded black-seam mine shafts; limestone spire preserves; and sink-cave waterfalls where locals leave salt and braided twine at the trailhead.
-
-At **Saros 363**, Lowvale has **zero active Cuts** (local Shearfall scars), though strange whistles in the creek fog, mimic-voices in the trees, and covert two-by-two "helpers" along the charcoal roads hint that the quiet decades are ending.
-
----
-
-## See Also
-- The Mid-Atlantic Marches and Drowned Coasts
-- Valefolk Customs, Watch-Bells, and Rhymes
-- The Joined Hands
-- The Clenched Fist`
-    },
-    {
-      "id": "02_lands_and_waters_the_drowned_world",
-      "section": "02_Lands_and_Waters",
-      "sectionLabel": "Lands & Waters",
-      "title": "The Drowned World (+70m Physical Geography)",
-      "summary": "World Chronicle \xB7 Global Geography (Saros 363)",
-      "body": `World Chronicle \xB7 *Global Geography (Saros 363)*
-
----
-
-## Overview
-At **Saros 363**, the world sits in a settled, warmer, and wetter equilibrium roughly six and a half millennia after the First Shearing. The polar ice caps are entirely gone, and the oceans stand roughly **seventy meters (+70 m)** higher than in the Old Age. Almost all Old-Age coastal plains, river deltas, and lowland cities lie beneath the sea, leaving human civilization clustered on uplands, plateaus, mountain spines, and the rims of vast new inland seas.
-
-*(Per Director direction, arbitrary provisional "macro-region" labels have been retired; global geography follows the physical +70m topography directly, with only The Blackspine and **Lowvale** locked by name while a full +70m world elevation map is compiled.)*
-
----
-
-## Physical Laws & Sky
-- **Climate:** Warmer and wetter than the Old Age, with expanded tropics, no permafrost, fierce storms along the new coasts, and drier continental interiors.
-- **Coastlines (+70m):** Low-lying coastal shelves, river deltas, and central river basins lie submerged as shallow reefs, tidal sounds, and inland seas. Surviving high country rises as islands, peninsulas, and continental spines.
-- **Ruins:** Old-Age infrastructure of wood and common iron has rotted into forest soil. Only massive stone, granite, marble, deep mine shafts, concrete dams, and high-altitude works endure as overgrown ruins or submerged harbor reefs.
-- **Lost Flight & In-World Cartography:** Though Old-Age legends speak of vessels that rode the air, the principles of aerodynamic lift are lost; no living person can fly. Consequently, **no true aerial maps exist in the world**. Every chart kept by The Joined Hands, merchant caravans, or coastal captains is drawn like a medieval or early-Renaissance portolan or itinerary strip-map\u2014measured by **foot-days, river-bends, compass bearings, and coastal soundings**. Maps are sharp near a traveler's home valley and warp, stretch, or trail off into rumor at the edges of the known roads.
-- **The Sky:** Above every land hang two constants: **the Split Moon**, visibly cleft in two, and **the Rift**, a permanent silver-edged wound across the heavens that pulses and brightens during Watch Seasons.
-
----
-
-## See Also
-- The Origin Scar and the Global Scar
-- The Blackspine and Lowvale
-- The Mid-Atlantic Marches and Drowned Coasts
-- CHRONICLE_GAPS`
-    },
-    {
-      "id": "02_lands_and_waters_the_lantern_roads_and_borderland_marches",
-      "section": "02_Lands_and_Waters",
-      "sectionLabel": "Lands & Waters",
-      "title": "The Lantern Roads and Borderland Marches",
-      "summary": "World Chronicle \xB7 Travel, Containment & Warning Networks",
-      "body": "World Chronicle \xB7 *Travel, Containment & Warning Networks*\n\n---\n\n## Overview\nNo rails, engines, or long-distance wires survive from the Old Age. Travel across the world moves by foot, pack-animal, river-ferry, mountain pass, coastal sail, and\u2014where The Joined Hands maintain them\u2014the **Lantern Roads**. Alongside these roads, the **Borderland Marches** hold the physical perimeter around the Scar.\n\n---\n\n## The Lantern Roads\nThe **Lantern Roads** are fortified courier and refugee arteries linking Joined Hands High Seats to frontier waystations:\n- **Lantern Bands:** Physical posts bearing sealed lamps and small worked wards against Severance creep, Vrakoni intrusion, and foul weather. They are crafted objects, requiring maintenance by Clenched Fist wardens and lay sisters.\n- **Refuge Stations:** Sited roughly one day's travel apart, staffed by knot-wardens and stocked for Watch Season evacuations.\n- **Density:** Densest across the Old Roads, Bone Plateau, Granite Crown, and Sky Throne approaches; moderate in the Red Reach and Blackspine corridors; thin or absent across the Long Steppe, Drowned East, and Mother Sea.\n\n---\n\n## Calendar-Sensitive Travel\n- **Monthly Curfews:** New and full moons carry the highest hazard. Scar-adjacent coasts (such as the Sundered Coast) evacuate on full-moon nights by ancient law.\n- **Watch Seasons:** When observatories forecast an Eleventh Return, Exeligmos, or local Shearing Front, Watch-bells ring and civilian travel along Lantern Roads is restricted or escorted.\n\n---\n\n## The Borderland Containment Posture\nContainment of the Scar is **not** waged by the Joined Hands alone; it is the daily duty of the **Borderland Nations** whose territory abuts the Scar's perimeter:\n- **The Wall:** Watchtower lines, beacon chains faster than any courier, mounted patrols, garrison towns at river crossings and passes, and retrenchment lines further back.\n- **Augmentation:** When a borderland line threatens to break during a Vrakoni surge or forecasted Line, the **Joined Hands** provide Saros intelligence, advanced wards, and Watch Season jurisdiction, while the **Clenched Fist** deploy as the mobile tactical reserve.\n- **When a Line Fails:** Civilians flee inland, towns hollow, the Scar widens permanently into the lost ground, and the retrenchment line becomes the new frontier.\n\n---\n\n## See Also\n- The Origin Scar and the Global Scar\n- The Long Watch Compact and Polities\n- The Joined Hands\n- The Clenched Fist"
-    },
-    {
-      "id": "02_lands_and_waters_the_mid_atlantic_marches_and_drowned_coasts",
-      "section": "02_Lands_and_Waters",
-      "sectionLabel": "Lands & Waters",
-      "title": "The Mid-Atlantic Marches and Drowned Coasts",
-      "summary": "World Chronicle \xB7 Regional Gazetteer: The Eastern & Western Approaches",
-      "body": "World Chronicle \xB7 *Regional Gazetteer: The Eastern & Western Approaches*\n\n---\n\n## Overview\nStretching outward from **Lowvale** and **The Blackspine** across hundreds of miles of ridges, limestone basins, and sunken coastlines lies a broad belt of morphed terrain shaped by two forces: the **+70m sea-level rise** and **6,500 years of forest reclamation**. No pre-collapse city name or political border survives here; travelers navigate by ridges, river bends, Old-Age stone ruins, and the submerged reefs of the Drowned World.\n\n*(Distances and bearings below are measured from **Lowvale** in leagues and foot-travel days, derived from the +70m elevation model.)*\n\n---\n\n## The Eastern Approach & The Drowned East\nEast of **The Blackspine**, the piedmont benches drop toward the flooded eastern seaboard where Old-Age metropolises lie beneath shallow, salt-rotting waters:\n- **The Foothill & Valley Corridor (7\u201312 days E/NE):** Long limestone troughs (**Ash Trough**), gap-basin ruins (**Cedar Cairn**), and piedmont watches (**Coal Edge**) mark the last dry high country before the tide-line.\n- **The Tide-Line Bluffs (14\u201320 days E/NE):** Former fall-line rapids and river-mouths now meet the sea directly (**Salt Bluff**, **Coal Bend**), turning Old-Age stone bridge piers into tidal landmarks.\n- **The Submerged Reefs (17\u201324 days NE/E):** Across the drowned eastern shallows, great Old-Age ports and capitals survive only as dangerous navigational hazards\u2014**Drowned Reefs**, **Kettle Shoals**, **Grey Bar**, **Salt Breakwater**, **Wreck Stones**, and **Drowned Shoals**. Salvage crews row out at low tide to harvest copper, worked stone, and glass, retreating before full-moon swells.\n\n---\n\n## The Northern & Western Uplands\nNorth and west of **Lowvale**, the ridges break into steep gorges, coal-seam hollows, and broad limestone plateaus sloping toward the flooded western inland sea:\n- **The Gorge & Seam Country (2\u201312 days N/NW/NE):** Deep canyon crossings (**Cold Gorge**), three-river iron-bridge ruins (**Coal Piers**, **Iron Forks**, **Thorn Piers**), windswept crests (**Black Crest**), and old rail-grade passes (**Ash Gap**, **Rain Notch**).\n- **The Limestone Basins (6\u201315 days W/SW):** Sinkhole meadows (**Black Table**), southern mist-peaks (**Brant Watch**), and sunken stone basins (**Flint Sink**, **Black Cross**) where travelers cross from upland clan territory toward the western river falls (**Brown Falls**).\n- **The Western Inland Sea Edge (20\u201326 days W):** Far to the west, the land drops into warm, reed-choked confluence wetlands (**Slow Stilts**) and river bluffs (**Backwater Point**) overlooking the vast western inland sea.\n\n---\n\n## See Also\n- The Blackspine and Lowvale\n- The Drowned World\n- The Lantern Roads and Borderland Marches\n- CHRONICLE_GAPS"
-    },
-    {
-      "id": "02_lands_and_waters_the_origin_scar_and_the_global_scar",
-      "section": "02_Lands_and_Waters",
-      "sectionLabel": "Lands & Waters",
-      "title": "The Origin Scar and the Global Scar",
-      "summary": "World Chronicle \xB7 Wounded Geography",
-      "body": "World Chronicle \xB7 *Wounded Geography*\n\n---\n\n## Overview\nWhile **the Rift** hangs visibly overhead the entire planet, its physical wound upon the earth is concentrated in **the Scar**\u2014a permanent, continuously infected continent of corrupted ground roughly **one hundred miles wide** (fifty miles to either side of a winding global centerline). Radiating outward from **the Origin Scar** in the Old Roads, the Scar threads through every region that has suffered repeated Shearfall across 363 Saroi.\n\nNo civilian lives inside the Scar. No nation claims it.\n\n---\n\n## The Origin Scar\nThe deepest, oldest, and most active wound in the world lies in the eastern highlands of **the Old Roads**, upon high ground that survived the +70m sea-level rise. Here, Old-Age scholars performed the Working that caused the First Shearing.\n\n- **Sky and Ground:** The Rift overhead is denser and brighter here than anywhere else on Earth, and the local Severance pressure is the highest baseline on the planet.\n- **Open Enemy Seat:** Though The Joined Hands once held historical oversight of the site, the widening Scar engulfed it across the Measure. At **Saros 363**, the Origin Scar is openly held by The Thirty-Three as their global headquarters\u2014unreachable by ordinary armies until the final Watch.\n\n---\n\n## The Rust Ecosystem\nInside the Scar, the natural world has been overwritten by a self-sustaining **Rust ecosystem** of three strata:\n1. **Corrupted Flora:** Plants of wrong color and season\u2014some weeping toxic sap or spores, others motile and ambush-feeding along the rust-streaked soil.\n2. **Corrupted Fauna:** Descendants of ordinary beasts warped over generations; erratic, inedible, and often immune to unworked iron.\n3. **Unnatural Predators:** Vrakoni and other Other-World creatures emerging continuously through the permanently thin veil.\n\nOutside the Scar's perimeter, **Rust leakage** presses slowly outward like salt spray off a toxic sea\u2014spoiling borderland wells, rotting fences, and spiking sharply during full moons, new moons, and eclipses.\n\n---\n\n## Five Major Named Scars\nBeyond the Origin Scar, five regional scars anchor global dread:\n- **The Drowned Cradle:** A flooded basin where the water itself is bad and Reality thins violently during Eleventh and Thirty-Third Returns.\n- **The Northern Reach:** A cold, wrong-aurora corridor where Vrakoni cross in numbers when the Saros thins.\n- **The Sundered Coast:** A tide-pulsed scar in the Drowned Garden evacuated by ancient custom every full moon.\n- **The Hollow Plain:** A smaller, managed scar in the Red Reach where flora and beasts behave unreliably.\n- **The Salt Lake Scar:** A volcanic, ash-choked ruin in the High Heart tied to post-Sealing wars and shattered Old-Age gates.\n\n---\n\n## Thinness of the Veil & The Top Eleven\nThe Scar is the only place on Earth where the veil between this world and the Other World is thin enough to cross without a ritual Working. Lunar phases govern passage: new and full moons open the thinness widest, quarter moons narrow it, and total lunar eclipses dissolve it along the Line.\n\nOnly eleven beings\u2014**the Great Betrayer** and **the Ten Stillbound**\u2014can walk the Scar freely without becoming prey to its ecosystem. All ten Stillbound prison sites lie buried inside the Scar.\n\n---\n\n## See Also\n- The Lantern Roads and Borderland Marches\n- The Thirty-Three\n- The Great Betrayer and the Ten Stillbound\n- The Null Weaver and the Hollow Ecology"
-    },
-    {
-      "id": "03_orders_and_powers_the_clenched_fist",
-      "section": "03_Orders_and_Powers",
-      "sectionLabel": "Orders & Powers",
-      "title": "The Clenched Fist",
-      "summary": "World Chronicle \xB7 Orders & Institutions",
-      "body": "World Chronicle \xB7 *Orders & Institutions*\n\n---\n\n## Overview\n**The Clenched Fist** is the men-only **penal order** subordinate to The Joined Hands and policed by its Inquisitors. Because men suffer far more swiftly and violently from the Rust when drawing upon the Skein, the Joined Hands forbid unregistered male Skein-work outside this order.\n\nAs the proverb of the roads puts it: *The Joined Hands are the navy; the Clenched Fist are the marines.*\n\n---\n\n## Induction and Service\nA man who manifests or practices the Skein faces three stark choices when discovered by an Inquisitor:\n1. **Voluntary Surrender:** He takes the dull iron cuff, submits to discipline, and receives structured training and modest road privileges.\n2. **Resistance:** He is hunted, bound, and dragged into service under heavy watch.\n3. **Refusal:** Execution.\n\nThe Clenched Fist hold no capital city, no landed estates, and no High Seat of their own. They are mobile road-wardens, caravan escorts, ruin-clearers, monster-fighters, and field ritualists\u2014always assigned the most thankless and lethal duties.\n\n---\n\n## Role in Saros 363\nAt **Saros 363**, Clenched Fist wardens walk three kinds of ground:\n- **Scar Perimeters:** Reinforcing Borderland Marches against Rust leakage and Vrakoni surges.\n- **Forecasted Front Roads:** Escorting refugees along routes expected to fall beneath a Shearing Front.\n- **Lantern-Road Gaps & Upland Passes:** Watching narrow chokes (such as the high passes of the Blackspine) where ordinary folk travel without warded lamps.\n\nThough viewed in quiet uplands as dangerous men under perpetual watch, chroniclers note that as the Last Watch deepens, the Clenched Fist will become indispensable\u2014and may emerge from the final reckoning no longer as a penal arm, but as the Joined Hands' equal.\n\n---\n\n## See Also\n- The Joined Hands\n- The Rust and the Six Stages\n- The Lantern Roads and Borderland Marches\n- The Blackspine and Lowvale"
-    },
-    {
-      "id": "03_orders_and_powers_the_joined_hands",
-      "section": "03_Orders_and_Powers",
-      "sectionLabel": "Orders & Powers",
-      "title": "The Joined Hands",
-      "summary": "World Chronicle \xB7 Orders & Institutions",
-      "body": "World Chronicle \xB7 *Orders & Institutions*\n\n---\n\n## Overview\n**The Joined Hands** is the woman-only unified institution that has endured continuously since the First War. It is not a sovereign kingdom; rather, as rulers across the continents concede, it is *an institution that governments cannot do without*. Through its lunar observatories, Watch-Houses, Chapter Posts, and Lantern Roads, the Joined Hands sets the calendar of Watch Seasons, trains female Skein-workers, and polices the use of the Skein.\n\n---\n\n## Structure of the Order\n1. **The Lay Wing:** The broad, non-magical backbone of the order\u2014sisters who staff village Watch-Houses, tend the sick, keep granaries, ring the iron Watch-bells, and maintain refuge stations along the Lantern Roads.\n2. **The Five Monastic Skein Orders:** Cloistered and field-deployed sisters trained in the Skein:\n   - *The Healer Sisterhood* \u2014 Restoration and Rust-mitigation.\n   - *The Astronomers & Archivists* \u2014 Calculating Saros tables, eclipse geometry, and Shearing Front projections.\n   - *The Combat & Ward Sisters* \u2014 Holding stronghold walls, forging lantern bands, and confronting Vrakoni surges.\n   - *The Innovators & Experimenters* \u2014 Careful study of Old-Age ruins and surviving gates.\n   - *The Ancient Historians* \u2014 Preserving the memory of the First War and the Three Falls.\n3. **The Inquisitors:** Traveling law-enforcers empowered to hunt unregistered male Skein-workers, root out The Thirty-Three cells, and oversee The Clenched Fist.\n\n---\n\n## The High Seats & Internal Rivalry\nThe Joined Hands governs from six great stronghold networks\u2014**Bone Plateau**, **Granite Crown**, **Anatolian Highlands** (Old Roads), **Sky Throne**, **Red Reach**, and the **High Heart / Andean Spine**\u2014plus a fortified deep-bunker observatory in the western continent.\n\nTwo rivalries simmer beneath their unity at **Saros 363**:\n- **Anatolian Highlands vs. Sky Throne:** The Anatolian High Seats claim spiritual primacy through continuous occupation since before the First Shearing and their ancient proximity to the Origin Scar; the Sky Throne contests this with the world's highest, oldest, and most accurate lunar observatories.\n- **Public Authority:** In borderland realms, the Joined Hands are revered as lifelines; in distant uplands like the Blackspine, they are seen as necessary but meddlesome outsiders collecting hearth-dues.\n\n---\n\n## See Also\n- The Clenched Fist\n- The Lantern Roads and Borderland Marches\n- The Skein, the Tension, and the Spool\n- The Thirty-Three"
-    },
-    {
-      "id": "03_orders_and_powers_the_long_watch_compact_and_polities",
-      "section": "03_Orders_and_Powers",
-      "sectionLabel": "Orders & Powers",
-      "title": "The Long Watch Compact and Polities",
-      "summary": "World Chronicle \xB7 Political Geography (Saros 363)",
-      "body": "World Chronicle \xB7 *Political Geography (Saros 363)*\n\n---\n\n## Overview\nNo single empire rules the world at **Saros 363**. Instead, human governance is shaped by **proximity to the Scar** and mediated by **the Long Watch Compact**\u2014a loose multilateral containment framework brokered by The Joined Hands and enforced in the field by The Clenched Fist.\n\n*(Note: Specific polity names below remain provisional chronicler designations per CHRONICLE_GAPS.)*\n\n---\n\n## The Three Rings of Belief & Power\nA fundamental law of human nature governs politics in Saros 363: **belief in the Scar weakens with distance.** Decades of unusually quiet eclipses have deepened this forgetfulness, leaving the world divided as the Last Watch begins.\n\n1. **The Borderland Nations (Total Practical Belief):**\n   Realms whose borders abut the Scar\u2014including *Antakya Hold*, *Pari Reach*, *Kosari Federation*, *Iber Reach*, *Steppe Marches*, *Aksum-Tana League*, *Indrayata*, and *Wasatch Reach*. Their taxes, watchtowers, beacon chains, ward-smiths, and ranger corps exist to hold the containment wall. Watch Seasons are not theory to them; every windowsill ward is cleaned monthly.\n2. **The Interior Nations (Partial Belief):**\n   Realms buffered from the Scar's daily perimeter\u2014including the *Aegean States*, *Andean Holds*, *Inner Gulf Confederacy*, *Sundered Polities*, and *Sky Throne Polities*. They send grain, coin, and refugees along Treaty roads, yet younger generations treat Vrakoni surges as distant frontier trouble.\n3. **The Far Nations (Folkloric Disbelief):**\n   Distant powers such as *Han Reach* (the most populous realm on Earth), the *Stone Crown Peoples*, and the *Mother Sea Fringes*. To them, the Scar is a traveler's yarn\u2014no more real than dragon tales\u2014making unified preparation for Saros 365 nearly impossible.\n\n---\n\n## The Alignment Circle\nHidden across factions and borders operates **the Alignment Circle**\u2014a small, secret initiatory circle that holds the true-thread definitions of the damaged Foundation Chain. Neither the Thirty-Three nor most ordinary rulers know it exists at Saros 363.\n\n---\n\n## See Also\n- The Lantern Roads and Borderland Marches\n- The Joined Hands\n- The Saros and the Last Watch\n- CHRONICLE_GAPS"
-    },
-    {
-      "id": "03_orders_and_powers_the_thirty_three",
-      "section": "03_Orders_and_Powers",
-      "sectionLabel": "Orders & Powers",
-      "title": "The Thirty-Three",
-      "summary": "World Chronicle \xB7 Enemy Infrastructure & Covert Network",
-      "body": 'World Chronicle \xB7 *Enemy Infrastructure & Covert Network*\n\n---\n\n## Overview\n**The Thirty-Three** is the ancient, thirty-three-rank pyramid founded by the Great Betrayer and serving the Null Weaver. Outlawed in every settled realm beyond the Scar, the Thirty-Three hold the Scar itself openly\u2014commanding it from **the Origin Scar** as an invasion infrastructure rather than a nation, with no civilians, no taxation, and no recognized flag.\n\n---\n\n## The Two-Tier Architecture\nThe order operates on strict need-to-know compartmentalization:\n- **The Lower Twenty-Two Ranks & Outer Converts:** Most initiates believe they belong to a compassionate fellowship or a secret cabal climbing toward world rule. Far from the Scar\u2014in quiet hollows and refugee roads\u2014they travel in warm, polite, same-sex **two-by-two missionary pairs** (*"Have you heard the message?"*). They mend roofs, tend grief, map town defenses, smuggle fugitive male Skein-workers, and prepare eclipse rituals.\n- **The Top Eleven:** At the apex sit the **Great Betrayer** and the **Ten Stillbound**. Only the Top Eleven know the true purpose of the order: that every initiate, convert, and mid-rank schemer beneath them is merely **fuel for the unmaking of existence**.\n\n---\n\n## Operations at Saros 363\n- **Inside the Scar:** Unconstrained. The Origin Scar houses their command seat, enemy Codex studies, Hooked One placement, and continuous Hollow Court contact across the thin veil.\n- **Along the Borderlands:** Covert pairs slip through garrison towns disguised as scribes, merchants, and healers, retreating into the Scar when pursued by The Clenched Fist.\n- **In Distant Uplands:** In regions like the Blackspine, where belief in the Scar has faded during the quiet decades, Thirty-Three pairs recruit easily among the grieving, the indebted, and the desperate\u2014unaware of the Alignment Circle quietly tracking them from the shadows.\n\n---\n\n## See Also\n- The Origin Scar and the Global Scar\n- The Great Betrayer and the Ten Stillbound\n- The Null Weaver and the Hollow Ecology\n- Valefolk Customs, Watch-Bells, and Rhymes'
-    },
-    {
-      "id": "04_forces_and_traditions_the_null_weaver_and_the_hollow_ecology",
-      "section": "04_Forces_and_Traditions",
-      "sectionLabel": "Forces & Traditions",
-      "title": "The Null Weaver and the Hollow Ecology",
-      "summary": "World Chronicle \xB7 Adversarial Forces",
-      "body": "World Chronicle \xB7 *Adversarial Forces*\n\n---\n\n## Overview\nBeyond the torn veil lies a dead, adjacent reality\u2014**the Other World**\u2014and the unmaking force known as **the Null Weaver** (whose taboo curse-name, spoken only in dread or slipped oaths, is *Arazhul*). The Null Weaver did not create the Saros and does not command the moon; rather, it exploits every eclipse thinning and every human wound to pull this world toward unmaking.\n\n---\n\n## The Loom Lie\nTo recruit the desperate, the grieving, and the ambitious, the Null Weaver and The Thirty-Three whisper a single seductive promise: that reality is a **Loom** that can be re-woven to erase death, grief, or tyranny.\n\nChroniclers and Ancient Historians state plainly: **the Loom does not exist.** It is a lure\u2014designed to persuade mortals to break the Seal and feed themselves to the unmaking.\n\n---\n\n## The Enemy Hierarchy\n1. **The Hollow Court:** Corrupted, ancient beings of the Other World\u2014echoes of what old folk-memory called the fair folk\u2014twisted by the Null Weaver through an unrecorded mechanism. The physical air, iron, and sunlight of this real world **hurt** them; hence they rarely cross in person, preferring dream-pressure, threshold seduction, and harvest events during Shearfall. They serve leashed under the Great Betrayer and the Top Eleven.\n2. **The Vrakoni:** Captive-bred war-lines descended from corrupted Old-Age companion beasts. They carry **no old companion memories** and are not invincible\u2014they bleed and die to steel and worked wards. Controlled via Rusted command-links, they emerge continuously inside the Scar, but outside it they fall only along forecasted Shearing Fronts when summoned by active ritual Workings.\n3. **Hooked Ones:** Fully taken human thralls (Stage VI of the Rust) who mark guide-points for Shearfall and tend Vrakoni holding grounds between Returns.\n\n---\n\n## See Also\n- The Thirty-Three\n- The Rust and the Six Stages\n- The Great Betrayer and the Ten Stillbound\n- Valefolk Customs, Watch-Bells, and Rhymes"
-    },
-    {
-      "id": "04_forces_and_traditions_the_rust_and_the_six_stages",
-      "section": "04_Forces_and_Traditions",
-      "sectionLabel": "Forces & Traditions",
-      "title": "The Rust and the Six Stages",
-      "summary": "World Chronicle \xB7 Natural & Arcane Laws",
-      "body": "World Chronicle \xB7 *Natural & Arcane Laws*\n\n---\n\n## Overview\n**The Rust** is not a natural property of creation\u2014it is the lingering, poisonous fallout of the botched Working that caused the First Shearing. Whenever a mortal strains the Skein, lingers near the Scar, or stands exposed beneath a thinning eclipse, the Rust creeps inward through the mind and body.\n\nFor reasons not fully understood by Healer Sisterhood scholars, **men suffer the Rust far more swiftly and severely than women**\u2014the historical root of the strict laws governing The Clenched Fist.\n\n---\n\n## The Six Stages of Descent\nHealers and Inquisitors track the Rust through six progressive stages of mental and spiritual erosion:\n\n1. **Stage I \u2014 Shock:** A sudden coldness behind the eyes, ringing ears, metallic taste on the tongue, and fleeting paranoia after heavy Tension.\n2. **Stage II \u2014 Fracture:** Visible tremor, erratic temper, fractured sleep, and whispered certainty that the Rift is watching. At this stage, the affliction becomes noticeable to sharp-eyed neighbors.\n3. **Stage III \u2014 Hooked:** The threshold of danger. The afflicted person hears the mimic-voices, feels the pull of the Null Weaver, and begins rationalizing forbidden shortcuts. **The Hooked** remain human and can still be pulled back by healers and kin.\n4. **Stage IV \u2014 Revelation-Break:** Reality fractures. The sufferer mistakes the Loom Lie for hidden truth and begins actively seeking The Thirty-Three or Scar thresholds.\n5. **Stage V \u2014 Taken:** Will is hollowed out. The person ceases to act for their own kin or survival, serving as a quiet instrument of the enemy.\n6. **Stage VI \u2014 Hooked One (End State):** Complete absorption. **Hooked Ones** are no longer free agents; they walk among ordinary towns as handlers, scouts, guide-point markers for Shearfall, and threshold servants.\n\n---\n\n## See Also\n- The Skein, the Tension, and the Spool\n- The Clenched Fist\n- The Null Weaver and the Hollow Ecology\n- The Origin Scar and the Global Scar"
-    },
-    {
-      "id": "04_forces_and_traditions_the_skein_the_tension_and_the_spool",
-      "section": "04_Forces_and_Traditions",
-      "sectionLabel": "Forces & Traditions",
-      "title": "The Skein, the Tension, and the Spool",
-      "summary": "World Chronicle \xB7 Natural & Arcane Laws",
-      "body": `World Chronicle \xB7 *Natural & Arcane Laws*
-
----
-
-## Overview
-Deep beneath all physical matter lies **the Foundation Chain**\u2014the underlying architecture of causality and time\u2014and **the Great Working**, its ongoing coherence. Neither can be seized or owned by mortal hands. Yet humanity can touch the raw power running through reality, known universally as **the Skein**.
-
-The Skein is not a "loom." That metaphor belongs to the Loom Lie\u2014a deliberate falsehood spread by the enemy.
-
----
-
-## Universal Potential & Same-Sex Resonance
-Every human being carries latent capacity for the Skein; it is not restricted to rare bloodlines or chosen families. However, its use is perilous and strictly policed:
-- **Embodied Craft:** Working the Skein is somatic and disciplined\u2014built through breath, posture, measured gesture, and intent rather than shouted incantations.
-- **Same-Sex Sensing:** Practitioners sense residue, auras, and active Workings only from members of their own sex. Women of The Joined Hands cannot directly perceive a man's Skein-aura, nor can men directly sense a woman's\u2014making The Clenched Fist and careful field investigation essential.
-- **Active Upkeep:** Formal Workings\u2014such as lantern-band wards or seal-anchors\u2014fray naturally under lunar pressure and require regular maintenance.
-
----
-
-## The Three Facets: Tension, Spool, and Fray
-1. **The Tension:** Raw force, strike, and exertion. Drawing heavily on the Tension yields immediate power\u2014at the cost of rapid strain and vulnerability to the Rust.
-2. **The Spool:** Flow, precision, binding, and delicate shaping. Slower and more disciplined, favored by healers and ward-smiths.
-3. **The Fray:** The ragged, corrupting edge where the Skein meets the Scar or an active Shearing Front. Touching the Fray invites madness and Hollow attraction.
-
----
-
-## See Also
-- The Rust and the Six Stages
-- The Joined Hands
-- The Clenched Fist
-- The Null Weaver and the Hollow Ecology`
-    },
-    {
-      "id": "04_forces_and_traditions_valefolk_customs_watch_bells_and_rhymes",
-      "section": "04_Forces_and_Traditions",
-      "sectionLabel": "Forces & Traditions",
-      "title": "Valefolk Customs, Watch-Bells, and Rhymes",
-      "summary": "World Chronicle \xB7 Folklore & Daily Life",
-      "body": `World Chronicle \xB7 *Folklore & Daily Life*
-
----
-
-## Overview
-Far from the fortified Borderland Marches, ordinary people in uplands like the Blackspine and Lowvale survive not by grand strategy, but by **household habit**: watching the moon's face, sweeping the threshold, answering the iron Watch-bell, and teaching children survival warnings wrapped in jump-rope rhymes.
-
----
-
-## Everyday Wards & Hill Whispers
-- **Threshold Practice:** Salt and braided twine are left at sink-caves and hung above barn lintels during Waxing and Full Moons. Nobody whistles back at a voice in the trees past sundown.
-- **Moonfall Ore:** Roughly every few days in high ridge country, fragments from the Split Moon hiss down as cold **Moonfall ore**\u2014prized by smiths and ward-keepers alike.
-- **Four Whispers of the Hollows:** Valefolk warn travelers of *the Mimic-Voice in the Trees* near charcoal kilns, *the Pale Whistler* in creek fog, *River-Bend Lights* drifting toward humming Old-Age turbine ruins, and *the Notched Stag* of the limestone spires\u2014an animal hunters refuse to shoot, for trackers who follow it return muttering to empty air.
-
----
-
-## The Seven Survival Verses
-Across continents, children chant seven battered verses whose origins stretch back to the First War:
-
-1. **The Saros Verse:** *"Count eighteen years and eleven days, / Eight hours more till the shadow stays. / The moon remembers what men forget; / The debt is old, and it isn't paid yet."*
-2. **The Hard-Knot Rhyme:** *"Tie it tight, tie it slow, / Never let the stranger know. / Keep your name behind your teeth; / Iron above, and salt beneath."*
-3. **The Thirty-Three Rhyme:** *"Thirty-three steps to the cellar door, / Two by two across the floor. / Smile so warm and speak so mild\u2014 / Never tell your name, my child."*
-4. **The Null Weaver Rhyme:** *"Spin the wheel and sweep the room, / Never speak of thread or broom. / What is cut can not be sewn; / Leave the broken dark alone."*
-5. **The Vrakoni Verse:** *"Six legs running in the rain, / Teeth like rusted iron chain. / Lock the shutter, bar the gate\u2014 / It doesn't sleep and it doesn't wait."*
-6. **The Rift Rhyme:** *"Silver thread across the sky, / Don't look up when the moon goes by. / What looks down is looking in; / Shut the door and stay within."*
-7. **The Joined Hands Rhyme:** *"Two hands joined will hold the wall, / One hand clenched will catch the fall. / Watch the bells and mind the light\u2014 / Keep the lantern burning bright."*
-
----
-
-## See Also
-- The Blackspine and Lowvale
-- The Null Weaver and the Hollow Ecology
-- The Thirty-Three
-- The Saros and the Last Watch`
-    },
-    {
-      "id": "05_figures_and_legends_the_great_betrayer_and_the_ten_stillbound",
-      "section": "05_Figures_and_Legends",
-      "sectionLabel": "Figures & Legends",
-      "title": "The Great Betrayer and the Ten Stillbound",
-      "summary": "World Chronicle \xB7 Figures & Legends",
-      "body": "World Chronicle \xB7 *Figures & Legends*\n\n---\n\n## Overview\nAt the apex of The Thirty-Three stand eleven figures known collectively as **the Top Eleven**: **the Great Betrayer** and **the Ten Stillbound**. They are the only beings capable of walking freely inside the Scar without being devoured by its Rust ecosystem.\n\n---\n\n## The Great Betrayer\nFounder-prophet of the Thirty-Three and architect of the First War, the Great Betrayer was bound into **the In-Between** at the First Sealing (Saros 0). During the Three Falls, his shadow brushed the waking world in weakened form, but he remained trapped in the threshold.\n\nSometime prior to **Saros 363**, the Great Betrayer **escaped the In-Between**\u2014crossing where the Scar's veil runs thinnest\u2014and now walks the Scar openly, including **the Origin Scar** itself. His direct presence has accelerated Thirty-Three operations as the Last Watch begins.\n\n---\n\n## The Ten Stillbound\nThe Great Betrayer's ten chief lieutenants were frozen in ten real-world prison sites during the First Sealing. All ten prisons lie buried within **the Scar**, beyond the reach of The Joined Hands or any Borderland army. Their names and exact coordinates are withheld or lost to the Chronicle Gaps. As the Seal weakens toward Saros 365, the Great Betrayer's central aim is to unseal them one by one so they may walk outward through the Borderland Marches.\n\n---\n\n## The Woman (Mythic Memory)\nAgainst the Top Eleven stands only one remembered figure from the First War: **the Woman**, who rallied the broken remnants of humanity and helped forge the First Sealing. No certain portrait, lineage, or birthplace survives\u2014only songs of a steady hand in the ash, and the enduring institution of The Joined Hands she left behind.\n\n---\n\n## See Also\n- The First Shearing and the First War\n- The First Sealing and the Measure\n- The Origin Scar and the Global Scar\n- The Thirty-Three"
-    }
-  ];
-
   // src/morphed-atlas-data.ts
   var MORPHED_ATLAS_NODES = [
     {
@@ -5346,6 +5760,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "ORIGIN",
       "distance_leagues_approx": 0,
       "travel_days_foot": 0,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": true
     },
     {
@@ -5355,6 +5770,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "SE",
       "distance_leagues_approx": 13,
       "travel_days_foot": 2.2,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": true
     },
     {
@@ -5364,6 +5780,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "SE",
       "distance_leagues_approx": 1.7,
       "travel_days_foot": 0.3,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": false
     },
     {
@@ -5373,6 +5790,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "E",
       "distance_leagues_approx": 41.3,
       "travel_days_foot": 6.9,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": false
     },
     {
@@ -5382,6 +5800,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 69.2,
       "travel_days_foot": 11.5,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5391,6 +5810,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "E",
       "distance_leagues_approx": 87.6,
       "travel_days_foot": 14.6,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": false
     },
     {
@@ -5400,6 +5820,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "E",
       "distance_leagues_approx": 108.1,
       "travel_days_foot": 18,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": false
     },
     {
@@ -5409,6 +5830,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "E",
       "distance_leagues_approx": 71.7,
       "travel_days_foot": 11.9,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5418,6 +5840,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "N",
       "distance_leagues_approx": 33.7,
       "travel_days_foot": 5.6,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5427,6 +5850,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 73.5,
       "travel_days_foot": 12.2,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5436,6 +5860,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 62.5,
       "travel_days_foot": 10.4,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5445,6 +5870,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 32.4,
       "travel_days_foot": 5.4,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5454,6 +5880,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NW",
       "distance_leagues_approx": 14,
       "travel_days_foot": 2.3,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": false
     },
     {
@@ -5463,6 +5890,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NW",
       "distance_leagues_approx": 49.8,
       "travel_days_foot": 8.3,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5472,6 +5900,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NW",
       "distance_leagues_approx": 72.4,
       "travel_days_foot": 12.1,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5481,6 +5910,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "W",
       "distance_leagues_approx": 118.6,
       "travel_days_foot": 19.8,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": false
     },
     {
@@ -5490,6 +5920,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "SW",
       "distance_leagues_approx": 39.8,
       "travel_days_foot": 6.6,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": false
     },
     {
@@ -5499,6 +5930,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "SW",
       "distance_leagues_approx": 40.5,
       "travel_days_foot": 6.7,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": false
     },
     {
@@ -5508,6 +5940,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "W",
       "distance_leagues_approx": 87.5,
       "travel_days_foot": 14.6,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": false
     },
     {
@@ -5517,6 +5950,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "W",
       "distance_leagues_approx": 152.7,
       "travel_days_foot": 25.5,
+      "scar_posture": "Interior (Partial Belief \xB7 Watch-Houses & Pass Patrols)",
       "canon_locked": false
     },
     {
@@ -5526,6 +5960,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 103.2,
       "travel_days_foot": 17.2,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5535,6 +5970,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 114,
       "travel_days_foot": 19,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5544,6 +5980,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 112.9,
       "travel_days_foot": 18.8,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5553,6 +5990,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 87.4,
       "travel_days_foot": 14.6,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5562,6 +6000,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 143.8,
       "travel_days_foot": 24,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5571,6 +6010,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 121.9,
       "travel_days_foot": 20.3,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5580,6 +6020,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 89.4,
       "travel_days_foot": 14.9,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5589,6 +6030,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 106.4,
       "travel_days_foot": 17.7,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5598,6 +6040,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 135.6,
       "travel_days_foot": 22.6,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     },
     {
@@ -5607,6 +6050,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       "bearing_from_lowvale": "NE",
       "distance_leagues_approx": 130.5,
       "travel_days_foot": 21.8,
+      "scar_posture": "Far (Folkloric Disbelief \xB7 Thin Watch)",
       "canon_locked": false
     }
   ];
@@ -5858,6 +6302,16 @@ Across continents, children chant seven battered verses whose origins stretch ba
   var stt = new GrimoireSTT();
 
   // src/tts.ts
+  var GEMINI_PREBUILT_VOICES = [
+    "Charon",
+    "Fenrir",
+    "Aoede",
+    "Kore",
+    "Puck",
+    "Orus",
+    "Leda",
+    "Zephyr"
+  ];
   var DEFAULT_NARRATOR_SAMPLE_LINE = "Sixty-five centuries since the First Shearing, the Split Moon hangs cleft above the watch-fires of the Low Vale.";
   var BUILTIN_NARRATOR_PRESETS = [
     {
@@ -5869,6 +6323,9 @@ Across continents, children chant seven battered verses whose origins stretch ba
       voiceGenderHint: "neutral",
       pitch: 0.96,
       rate: 1,
+      prebuiltVoiceName: "Charon",
+      voiceDescription: "A weathered, gravelly British narrator speaking by lantern-light with calm authority.",
+      styleDirection: "measured, atmospheric dark-fantasy narration",
       sampleLine: "Saros three hundred sixty-three turns in the lamplight. State your name, wanderer, and what road brought you here."
     },
     {
@@ -5880,6 +6337,9 @@ Across continents, children chant seven battered verses whose origins stretch ba
       voiceGenderHint: "male",
       pitch: 0.72,
       rate: 0.84,
+      prebuiltVoiceName: "Orus",
+      voiceDescription: "Deep, measured, commanding elder voice seasoned by decades on the Lantern Roads.",
+      styleDirection: "unhurried, resonant, solemn",
       sampleLine: "Sixty-five centuries since the First Shearing, this old ledger still remembers every debt paid in salt and silver."
     },
     {
@@ -5891,6 +6351,9 @@ Across continents, children chant seven battered verses whose origins stretch ba
       voiceGenderHint: "female",
       pitch: 1.14,
       rate: 0.98,
+      prebuiltVoiceName: "Aoede",
+      voiceDescription: "A composed, hauntingly clear female voice that speaks as if reading threads of fate.",
+      styleDirection: "clear, poised, quietly authoritative",
       sampleLine: "The Joined Hands survey every ford and beacon-stone. Keep your lamp trimmed, and the corridor will answer."
     },
     {
@@ -5902,9 +6365,44 @@ Across continents, children chant seven battered verses whose origins stretch ba
       voiceGenderHint: "male",
       pitch: 0.78,
       rate: 1.14,
+      prebuiltVoiceName: "Fenrir",
+      voiceDescription: "Gruff, seasoned veteran watch-captain with dry grit and brisk cadence.",
+      styleDirection: "grounded, brisk, watch-report",
       sampleLine: "Watch-bells rung at the western gate. Check your matchlock, count your rations, and move before nightfall."
     }
   ];
+  function parseVoiceMaestroRegistry(rawJson) {
+    if (!rawJson || typeof rawJson !== "string") return [];
+    try {
+      const parsed = JSON.parse(rawJson);
+      const registered = parsed?.registeredVoices && typeof parsed.registeredVoices === "object" ? parsed.registeredVoices : parsed;
+      if (!registered || typeof registered !== "object") return [];
+      const out = [];
+      for (const [presetId, entry] of Object.entries(registered)) {
+        if (!entry || typeof entry !== "object") continue;
+        const v = entry;
+        const voiceId = typeof v.voiceId === "string" ? v.voiceId.trim() : "";
+        if (!voiceId.startsWith("voice_")) continue;
+        const name = typeof v.name === "string" && v.name.trim() ? v.name.trim().slice(0, 48) : presetId.slice(0, 48);
+        out.push({
+          id: `vm_${presetId.replace(/[^a-zA-Z0-9_-]/g, "_")}`,
+          name,
+          description: typeof v.voiceDescription === "string" && v.voiceDescription.trim() ? v.voiceDescription.trim().slice(0, 120) : `Voice Maestro (${voiceId.slice(0, 18)})`,
+          isPreset: false,
+          voiceURI: "",
+          pitch: 1,
+          rate: 1,
+          voiceId,
+          prebuiltVoiceName: typeof v.fallbackVoiceName === "string" && v.fallbackVoiceName.trim() ? v.fallbackVoiceName.trim() : "Charon",
+          voiceDescription: typeof v.voiceDescription === "string" ? v.voiceDescription.trim().slice(0, 240) : void 0,
+          styleDirection: typeof v.styleDirection === "string" ? v.styleDirection.trim().slice(0, 160) : void 0
+        });
+      }
+      return out;
+    } catch {
+      return [];
+    }
+  }
   function resolveNarratorProfile(activeId, customNarrators) {
     const all = [...BUILTIN_NARRATOR_PRESETS, ...customNarrators ?? []];
     return all.find((p) => p.id === activeId) ?? BUILTIN_NARRATOR_PRESETS[0];
@@ -5912,6 +6410,38 @@ Across continents, children chant seven battered verses whose origins stretch ba
   function clampNum(val, min, max) {
     if (!Number.isFinite(val)) return (min + max) / 2;
     return Math.max(min, Math.min(max, val));
+  }
+  function pcmBase64ToWavUrl(base64Data, mimeType) {
+    const lower = mimeType.toLowerCase();
+    if (!lower.includes("l16") && !lower.includes("pcm")) {
+      return { url: `data:${mimeType};base64,${base64Data}`, revoke: false };
+    }
+    const rateMatch = /rate=(\d+)/i.exec(mimeType);
+    const sampleRate = rateMatch ? Number(rateMatch[1]) : 24e3;
+    const binary = atob(base64Data);
+    const pcmLen = binary.length;
+    const buffer = new ArrayBuffer(44 + pcmLen);
+    const view = new DataView(buffer);
+    const writeStr = (offset, s) => {
+      for (let i = 0; i < s.length; i++) view.setUint8(offset + i, s.charCodeAt(i));
+    };
+    writeStr(0, "RIFF");
+    view.setUint32(4, 36 + pcmLen, true);
+    writeStr(8, "WAVE");
+    writeStr(12, "fmt ");
+    view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true);
+    view.setUint16(22, 1, true);
+    view.setUint32(24, sampleRate, true);
+    view.setUint32(28, sampleRate * 2, true);
+    view.setUint16(32, 2, true);
+    view.setUint16(34, 16, true);
+    writeStr(36, "data");
+    view.setUint32(40, pcmLen, true);
+    const bytes = new Uint8Array(buffer, 44);
+    for (let i = 0; i < pcmLen; i++) bytes[i] = binary.charCodeAt(i);
+    const blob = new Blob([buffer], { type: "audio/wav" });
+    return { url: URL.createObjectURL(blob), revoke: true };
   }
   var GrimoireTTS = class {
     constructor() {
@@ -5922,10 +6452,16 @@ Across continents, children chant seven battered verses whose origins stretch ba
       this.listeners = /* @__PURE__ */ new Set();
       this.voiceListeners = /* @__PURE__ */ new Set();
       this.voicesBound = false;
+      this.geminiApiKey = "";
+      this.currentAudio = null;
+      this.currentAudioObjectUrl = null;
+      this.playbackToken = 0;
       this.initVoices();
     }
     isSupported() {
       try {
+        const dt = window.desktopTTS;
+        if (dt?.speak) return true;
         return typeof window !== "undefined" && "speechSynthesis" in window && typeof window.speechSynthesis !== "undefined" && typeof SpeechSynthesisUtterance !== "undefined";
       } catch {
         return false;
@@ -5942,6 +6478,12 @@ Across continents, children chant seven battered verses whose origins stretch ba
     }
     isSpeaking() {
       return this.speaking;
+    }
+    setGeminiApiKey(key) {
+      this.geminiApiKey = (key || "").trim();
+    }
+    hasLiveGeminiTTS() {
+      return this.geminiApiKey.length >= 8 && (typeof navigator === "undefined" || navigator.onLine !== false);
     }
     setProfile(profile) {
       this.activeProfile = profile;
@@ -6101,6 +6643,26 @@ Across continents, children chant seven battered verses whose origins stretch ba
       return raw.replace(/[*_`#>]/g, "").replace(/\s*—\s*/g, ", ").replace(/\s+/g, " ").trim();
     }
     stop() {
+      this.playbackToken += 1;
+      if (this.currentAudio) {
+        try {
+          this.currentAudio.pause();
+          this.currentAudio.src = "";
+        } catch {
+        }
+        this.currentAudio = null;
+      }
+      if (this.currentAudioObjectUrl) {
+        try {
+          URL.revokeObjectURL(this.currentAudioObjectUrl);
+        } catch {
+        }
+        this.currentAudioObjectUrl = null;
+      }
+      const dt = window.desktopTTS;
+      if (dt?.stop) {
+        dt.stop().catch(() => void 0);
+      }
       if (!this.isSupported()) {
         this.emitSpeaking(false);
         return;
@@ -6111,11 +6673,99 @@ Across continents, children chant seven battered verses whose origins stretch ba
       }
       this.emitSpeaking(false);
     }
+    async trySpeakGeminiTTS(cleaned, profile, token, options) {
+      if (!this.hasLiveGeminiTTS()) return false;
+      const cleanVoiceId = profile.voiceId && profile.voiceId.trim().startsWith("voice_") ? profile.voiceId.trim() : null;
+      const prebuilt = profile.prebuiltVoiceName && GEMINI_PREBUILT_VOICES.includes(profile.prebuiltVoiceName) ? profile.prebuiltVoiceName : "Charon";
+      const voiceConfig = cleanVoiceId ? { voice: { name: cleanVoiceId } } : { prebuiltVoiceConfig: { voiceName: prebuilt } };
+      const styleParts = [];
+      if (!cleanVoiceId && profile.voiceDescription) styleParts.push(profile.voiceDescription);
+      if (profile.styleDirection) styleParts.push(profile.styleDirection);
+      const part = { text: cleaned.slice(0, 4e3) };
+      if (styleParts.length > 0) {
+        part.speechMetadata = { style: styleParts.join(" \u2014 ") };
+      }
+      try {
+        const res = await fetch(
+          "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-tts:generateContent",
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "x-goog-api-key": this.geminiApiKey
+            },
+            body: JSON.stringify({
+              contents: [{ role: "user", parts: [part] }],
+              generationConfig: {
+                responseModalities: ["AUDIO"],
+                speechConfig: {
+                  languageCode: "en-GB",
+                  voiceConfig
+                }
+              }
+            })
+          }
+        );
+        if (token !== this.playbackToken || !res.ok) return false;
+        const data = await res.json();
+        const inlineData = data?.candidates?.[0]?.content?.parts?.[0]?.inlineData;
+        if (!inlineData?.data || token !== this.playbackToken) return false;
+        const { url, revoke } = pcmBase64ToWavUrl(inlineData.data, inlineData.mimeType || "audio/wav");
+        const audioEl = new Audio(url);
+        this.currentAudio = audioEl;
+        if (revoke) this.currentAudioObjectUrl = url;
+        const mult = typeof options?.rateMultiplier === "number" && Number.isFinite(options.rateMultiplier) ? options.rateMultiplier : 1;
+        const baseRate = typeof options?.rate === "number" && Number.isFinite(options.rate) ? options.rate : profile.rate;
+        audioEl.playbackRate = clampNum(baseRate * mult, 0.75, 1.5);
+        this.emitSpeaking(true);
+        audioEl.onended = () => {
+          if (this.currentAudio === audioEl) {
+            this.currentAudio = null;
+            if (this.currentAudioObjectUrl === url) {
+              URL.revokeObjectURL(url);
+              this.currentAudioObjectUrl = null;
+            }
+            this.emitSpeaking(false);
+          }
+        };
+        audioEl.onerror = () => {
+          if (this.currentAudio === audioEl) {
+            this.currentAudio = null;
+            this.emitSpeaking(false);
+          }
+        };
+        await audioEl.play();
+        return true;
+      } catch {
+        return false;
+      }
+    }
     speakInternal(text, profile, options) {
-      if (!this.isSupported()) return;
       const cleaned = this.cleanForSpeech(text);
       if (!cleaned) return;
       this.stop();
+      const token = this.playbackToken;
+      if (this.hasLiveGeminiTTS()) {
+        void this.trySpeakGeminiTTS(cleaned, profile, token, options).then((played) => {
+          if (!played && token === this.playbackToken) {
+            this.speakWebSpeechFallback(cleaned, profile, options);
+          }
+        });
+        return;
+      }
+      this.speakWebSpeechFallback(cleaned, profile, options);
+    }
+    speakWebSpeechFallback(cleaned, profile, options) {
+      const mult = typeof options?.rateMultiplier === "number" && Number.isFinite(options.rateMultiplier) ? options.rateMultiplier : 1;
+      const baseRate = typeof options?.rate === "number" && Number.isFinite(options.rate) ? options.rate : profile.rate;
+      const finalRate = clampNum(baseRate * mult, 0.55, 1.8);
+      const dt = window.desktopTTS;
+      if (dt?.speak && (!this.isSupported() || this.getVoices().length === 0)) {
+        this.emitSpeaking(true);
+        dt.speak(cleaned, finalRate).catch(() => void 0).finally(() => this.emitSpeaking(false));
+        return;
+      }
+      if (!this.isSupported()) return;
       try {
         const synth = window.speechSynthesis;
         const chosenVoice = this.selectVoiceForProfile(profile);
@@ -6126,9 +6776,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
         } else {
           utter.lang = "en-US";
         }
-        const mult = typeof options?.rateMultiplier === "number" && Number.isFinite(options.rateMultiplier) ? options.rateMultiplier : 1;
-        const baseRate = typeof options?.rate === "number" && Number.isFinite(options.rate) ? options.rate : profile.rate;
-        utter.rate = clampNum(baseRate * mult, 0.55, 1.8);
+        utter.rate = finalRate;
         utter.pitch = clampNum(profile.pitch, 0.5, 2);
         utter.volume = 0.92;
         if (options?.onBoundary) {
@@ -6154,15 +6802,70 @@ Across continents, children chant seven battered verses whose origins stretch ba
       }
     }
     speak(text, options) {
-      if (!this.enabled || !this.isSupported()) return;
+      const dt = window.desktopTTS;
+      if (!this.enabled || !this.isSupported() && !this.hasLiveGeminiTTS() && !dt?.speak) return;
       const profile = options?.profile ?? this.activeProfile;
       this.speakInternal(text, profile, options);
+    }
+    /**
+     * Auto-narrates a given text at most once per (scope, text) pair.
+     * Returns true if narration started, false if disabled or already narrated.
+     */
+    speakOnce(text, options) {
+      const cleaned = this.cleanForSpeech(text);
+      if (!cleaned || !this.enabled) return false;
+      const scope = options?.scope ?? "turn";
+      const key = `${scope}:${this.hashText(cleaned)}:${cleaned.length}`;
+      if (this.hasNarratedKey(key)) return false;
+      this.markNarratedKey(key);
+      this.speak(text, options);
+      return true;
+    }
+    /**
+     * Explicitly reads text aloud on user click/replay, bypassing the once-only guard
+     * and even when auto-narration is toggled off.
+     */
+    speakForce(text, options) {
+      const dt = window.desktopTTS;
+      if (!this.isSupported() && !this.hasLiveGeminiTTS() && !dt?.speak) return;
+      const profile = options?.profile ?? this.activeProfile;
+      this.speakInternal(text, profile, options);
+    }
+    hashText(str) {
+      let h = 2166136261;
+      for (let i = 0; i < str.length; i += 1) {
+        h ^= str.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return (h >>> 0).toString(36);
+    }
+    hasNarratedKey(key) {
+      try {
+        const raw = localStorage.getItem("BTW_HAS_WebNarratedKeys");
+        if (!raw) return false;
+        const arr = JSON.parse(raw);
+        return Array.isArray(arr) && arr.includes(key);
+      } catch {
+        return false;
+      }
+    }
+    markNarratedKey(key) {
+      try {
+        const raw = localStorage.getItem("BTW_HAS_WebNarratedKeys");
+        const arr = raw ? JSON.parse(raw) : [];
+        if (!Array.isArray(arr)) return;
+        if (!arr.includes(key)) arr.push(key);
+        const trimmed = arr.length > 200 ? arr.slice(arr.length - 200) : arr;
+        localStorage.setItem("BTW_HAS_WebNarratedKeys", JSON.stringify(trimmed));
+      } catch {
+      }
     }
     /**
      * Explicitly previews a narrator profile on user button click even if auto-narration is toggled off.
      */
     preview(text, profile) {
-      if (!this.isSupported()) return;
+      const dt = window.desktopTTS;
+      if (!this.isSupported() && !this.hasLiveGeminiTTS() && !dt?.speak) return;
       this.speakInternal(text || profile.sampleLine || DEFAULT_NARRATOR_SAMPLE_LINE, profile);
     }
   };
@@ -6176,6 +6879,12 @@ Across continents, children chant seven battered verses whose origins stretch ba
     "DETERMINISTIC-FIRST RULE: Game math (Expedition Tallies: Resolve, Burden, Memory, Supplies; Skein modes: Spool, Mending, Tension; 2d6 fate rolls; and Rust 0-100%) has ALREADY been calculated deterministically before your narration. Frame the scene around the deterministic Resolution Record without altering or contradicting it.",
     'STYLE: Grounded, tactile literary prose in second person ("you"), 2-5 sentences. Never break character or output raw JSON keys inside prose.'
   ].join("\n");
+  function buildSystemLorePrompt(focusQuery = "") {
+    const chronicleSnippet = getChronicleContextSnippet(focusQuery);
+    return chronicleSnippet ? `${CANON_LORE_LOCK}
+
+${chronicleSnippet}` : CANON_LORE_LOCK;
+  }
   var VALID_DIRS = ["N", "S", "E", "W", "NE", "NW", "SE", "SW"];
   function clampNum2(v, min, max, fallback = 0) {
     if (typeof v !== "number" || !Number.isFinite(v)) return fallback;
@@ -6210,7 +6919,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        systemInstruction: { parts: [{ text: CANON_LORE_LOCK }] },
+        systemInstruction: { parts: [{ text: buildSystemLorePrompt(userPrompt) }] },
         contents: [{ parts: [{ text: userPrompt }] }],
         generationConfig: {
           responseMimeType: "application/json",
@@ -6234,7 +6943,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
     const baseBody = {
       model,
       messages: [
-        { role: "system", content: CANON_LORE_LOCK },
+        { role: "system", content: buildSystemLorePrompt(userPrompt) },
         { role: "user", content: userPrompt }
       ],
       temperature
@@ -6272,7 +6981,7 @@ Across continents, children chant seven battered verses whose origins stretch ba
         model,
         max_tokens: 1024,
         temperature,
-        system: `${CANON_LORE_LOCK}
+        system: `${buildSystemLorePrompt(userPrompt)}
 Respond strictly with raw JSON only\u2014no markdown fences or commentary.`,
         messages: [{ role: "user", content: userPrompt }]
       })
@@ -6286,37 +6995,96 @@ Respond strictly with raw JSON only\u2014no markdown fences or commentary.`,
     if (!textBlock?.text) throw new Error("Empty Anthropic response");
     return parseJsonResponse(textBlock.text);
   }
-  async function callProviderJson(prefs, userPrompt, temperature = 0.74) {
-    switch (prefs.provider) {
+  function classifyTurnWeight(playerInput, state) {
+    const res = state.last_resolution;
+    const econ = state.region_economy?.[state.world.region];
+    const peakPressure = Math.max(
+      econ?.tension ?? state.world.regional_tension ?? 0,
+      econ?.shear ?? state.world.shear_pressure ?? 0
+    );
+    if (res?.skeinMode || res && res.rustStage >= 3 || res?.outcome === "critical" || res?.outcome === "strain" || peakPressure >= 700) {
+      return "heavy";
+    }
+    const trimmed = playerInput.trim().toLowerCase();
+    if (trimmed.startsWith("room:") || trimmed.startsWith("place:") || trimmed.startsWith("inspect:") || /^(look|observe|rest|wait|sleep|camp)\b/.test(trimmed)) {
+      return "cheap";
+    }
+    return "medium";
+  }
+  function getAutoCandidates(prefs, weight) {
+    const order = weight === "cheap" ? [
+      { provider: "gemini", model: "gemini-3.5-flash-lite" },
+      { provider: "openai_compatible", model: prefs.models.openai_compatible.trim() || "llama3.1" },
+      { provider: "openai", model: "gpt-4o-mini" },
+      { provider: "anthropic", model: "claude-3-5-haiku-latest" }
+    ] : weight === "heavy" ? [
+      { provider: "anthropic", model: "claude-3-5-sonnet-latest" },
+      { provider: "openai", model: "gpt-4o" },
+      { provider: "gemini", model: prefs.models.gemini },
+      { provider: "openai_compatible", model: prefs.models.openai_compatible.trim() || "llama3.1" }
+    ] : [
+      { provider: "anthropic", model: "claude-3-5-haiku-latest" },
+      { provider: "gemini", model: prefs.models.gemini },
+      { provider: "openai_compatible", model: prefs.models.openai_compatible.trim() || "llama3.1" },
+      { provider: "openai", model: "gpt-4o-mini" }
+    ];
+    return order.filter(({ provider }) => {
+      if (provider === "openai_compatible") {
+        return Boolean(prefs.customBaseUrl.trim() && prefs.models.openai_compatible.trim());
+      }
+      return prefs.apiKeys[provider].trim().length >= 8;
+    });
+  }
+  async function invokeDirectProvider(provider, model, prefs, userPrompt, temperature) {
+    switch (provider) {
       case "gemini":
-        return callGeminiJson(prefs.apiKeys.gemini, prefs.models.gemini, userPrompt, temperature);
+        return callGeminiJson(prefs.apiKeys.gemini, model, userPrompt, temperature);
       case "openai":
         return callOpenAIChatJson(
           "https://api.openai.com/v1/chat/completions",
           prefs.apiKeys.openai,
-          prefs.models.openai,
+          model,
           userPrompt,
           temperature,
           false
         );
       case "anthropic":
-        return callAnthropicJson(prefs.apiKeys.anthropic, prefs.models.anthropic, userPrompt, temperature);
+        return callAnthropicJson(prefs.apiKeys.anthropic, model, userPrompt, temperature);
       case "openai_compatible": {
         const cleanedBase = prefs.customBaseUrl.trim().replace(/\/+$/, "");
         const endpoint = cleanedBase.endsWith("/chat/completions") ? cleanedBase : `${cleanedBase}/chat/completions`;
         return callOpenAIChatJson(
           endpoint,
           prefs.apiKeys.openai_compatible,
-          prefs.models.openai_compatible.trim() || "llama3.1",
+          model,
           userPrompt,
           temperature,
           true
         );
       }
-      case "offline":
-      default:
-        throw new Error("Offline provider active");
     }
+  }
+  async function callProviderJson(prefs, userPrompt, temperature = 0.74, weight = "medium") {
+    if (prefs.provider === "auto") {
+      const candidates = getAutoCandidates(prefs, weight);
+      if (candidates.length === 0) {
+        throw new Error("Auto Router has no configured API keys or endpoints.");
+      }
+      let lastErr;
+      for (const candidate of candidates) {
+        try {
+          return await invokeDirectProvider(candidate.provider, candidate.model, prefs, userPrompt, temperature);
+        } catch (err) {
+          lastErr = err;
+          console.warn(`[Auto Router] ${candidate.provider} (${candidate.model}) failed, trying next:`, err);
+        }
+      }
+      throw lastErr instanceof Error ? lastErr : new Error("All configured Auto Router providers failed");
+    }
+    if (prefs.provider === "offline") {
+      throw new Error("Offline provider active");
+    }
+    return invokeDirectProvider(prefs.provider, prefs.models[prefs.provider], prefs, userPrompt, temperature);
   }
   var UnifiedAIDM = class {
     async runGuidedOriginTurn(prefs, session, playerMessage) {
@@ -6360,7 +7128,7 @@ Respond strictly with raw JSON only\u2014no markdown fences or commentary.`,
         '  "options": ["string"]',
         "}"
       ].join("\n");
-      const parsed = await callProviderJson(prefs, prompt, 0.72);
+      const parsed = await callProviderJson(prefs, prompt, 0.72, "medium");
       const rawExt = parsed.extracted && typeof parsed.extracted === "object" ? parsed.extracted : {};
       const extracted = {};
       if (typeof rawExt.name === "string" && rawExt.name.trim()) extracted.name = rawExt.name.trim();
@@ -6586,7 +7354,8 @@ ${playerMessage}`,
         "  ]",
         "}"
       ].join("\n");
-      const parsed = await callProviderJson(prefs, prompt, 0.75);
+      const turnWeight = classifyTurnWeight(playerMessage, state);
+      const parsed = await callProviderJson(prefs, prompt, 0.75, turnWeight);
       const rawPatch = parsed.state_updates && typeof parsed.state_updates === "object" ? parsed.state_updates : parsed.state_patch && typeof parsed.state_patch === "object" ? parsed.state_patch : {};
       const moveDir = typeof rawPatch.move_direction === "string" && VALID_DIRS.includes(rawPatch.move_direction.toUpperCase()) ? rawPatch.move_direction.toUpperCase() : null;
       const travelRegion = typeof rawPatch.travel_region_id === "string" && reg.neighbors.includes(rawPatch.travel_region_id) ? rawPatch.travel_region_id : null;
@@ -10431,6 +11200,10 @@ ${playerMessage}`,
       this.builderPitch = 0.96;
       this.builderRate = 1;
       this.builderSampleLine = DEFAULT_NARRATOR_SAMPLE_LINE;
+      this.builderVoiceId = "";
+      this.builderPrebuiltVoice = "Charon";
+      this.builderVoiceDescription = "";
+      this.voiceMaestroJsonDraft = "";
       // Prose stream text reveal animation state
       this.revealTargets = [];
       this.revealActive = false;
@@ -10454,6 +11227,7 @@ ${playerMessage}`,
       this.clientPrefs = loadClientPrefs();
       this.originSession = createOriginSession();
       tts.setEnabled(this.clientPrefs.ttsEnabled);
+      tts.setGeminiApiKey(this.clientPrefs.apiKeys.gemini);
       tts.setProfile(this.getActiveNarratorProfile());
       if (existingSave) {
         this.state = existingSave;
@@ -10579,6 +11353,9 @@ ${playerMessage}`,
       this.builderPitch = profile.pitch;
       this.builderRate = profile.rate;
       this.builderSampleLine = profile.sampleLine || DEFAULT_NARRATOR_SAMPLE_LINE;
+      this.builderVoiceId = profile.voiceId || "";
+      this.builderPrebuiltVoice = profile.prebuiltVoiceName || "Charon";
+      this.builderVoiceDescription = profile.voiceDescription || "";
     }
     resetBuilderDraft() {
       this.builderDraftId = null;
@@ -10587,6 +11364,9 @@ ${playerMessage}`,
       this.builderPitch = 0.96;
       this.builderRate = 1;
       this.builderSampleLine = DEFAULT_NARRATOR_SAMPLE_LINE;
+      this.builderVoiceId = "";
+      this.builderPrebuiltVoice = "Charon";
+      this.builderVoiceDescription = "";
     }
     setMicStatusNote(note, durationMs = 4200) {
       if (this.micStatusTimer !== null) {
@@ -11122,7 +11902,7 @@ ${playerMessage}`,
         this.scrollStreamToBottom();
         this.pageTurnAnim = "";
         if (proseToSpeak) {
-          tts.speak(proseToSpeak, {
+          tts.speakOnce(proseToSpeak, {
             rateMultiplier: TTS_SPEED_MULTIPLIER[this.clientPrefs.textRevealSpeed],
             onBoundary: (charIndex) => this.syncRevealWithTts(charIndex)
           });
@@ -11666,6 +12446,14 @@ ${playerMessage}`,
       >Skip</button>
       <button
         type="button"
+        class="text-action"
+        id="tts-replay-btn"
+        ${ttsSupported ? "" : 'disabled aria-disabled="true"'}
+        title="Go over and read the current page aloud again"
+        aria-label="Go over and read the current page aloud again"
+      >&#128257; Go Over</button>
+      <button
+        type="button"
         class="text-action ${ambientOn ? "ctrl-on" : ""}"
         id="audio-toggle-btn"
         aria-pressed="${ambientOn ? "true" : "false"}"
@@ -11983,21 +12771,40 @@ ${playerMessage}`,
       </div>
     `;
     }
+    refreshChronicleView() {
+      this.render();
+    }
     renderWorldChronicleEncyclopediaSection() {
+      const allEntries = getChronicleEntries();
+      const syncStatus = getChronicleSyncStatus();
       const sections = Array.from(
-        new Map(WORLD_CHRONICLE_ENTRIES.map((e) => [e.section, e.sectionLabel])).entries()
+        new Map(allEntries.map((e) => [e.section, e.sectionLabel])).entries()
       );
       const q = this.chronicleSearch.trim().toLowerCase();
-      const filtered = WORLD_CHRONICLE_ENTRIES.filter((entry) => {
+      const filtered = allEntries.filter((entry) => {
         if (this.chronicleSection !== "all" && entry.section !== this.chronicleSection) return false;
         if (!q) return true;
         return entry.title.toLowerCase().includes(q) || entry.summary.toLowerCase().includes(q) || entry.body.toLowerCase().includes(q);
       });
-      const activeEntry = filtered.find((e) => e.id === this.selectedChronicleId) || filtered[0] || WORLD_CHRONICLE_ENTRIES[0];
+      const activeEntry = filtered.find((e) => e.id === this.selectedChronicleId) || filtered[0] || allEntries[0];
       return `
       <section class="sheet-section">
-        <div class="drawer-label">World Chronicle Encyclopedia \xB7 Saros 363 (${filtered.length}/${WORLD_CHRONICLE_ENTRIES.length} entries)</div>
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+          <div class="drawer-label" style="margin:0;">World Chronicle Encyclopedia \xB7 Saros 363 (${filtered.length}/${allEntries.length} entries \xB7 ${syncStatus.driveEntryCount > 0 ? `${syncStatus.driveEntryCount} from Drive` : "Offline Snapshot"})</div>
+          <button type="button" class="chronicle-filter-pill" data-action="sync-drive-chronicle">Sync Chronicle from Drive</button>
+        </div>
         <div class="chronicle-controls">
+          <div style="display:flex;gap:6px;margin-bottom:6px;">
+            <input
+              type="url"
+              id="chronicle-feed-url"
+              class="chronicle-search-input"
+              style="flex:1;margin-bottom:0;"
+              placeholder="Google Apps Script Web App URL (VITE_CHRONICLE_FEED_URL)..."
+              value="${escapeHtml(syncStatus.feedUrl)}"
+            />
+            <button type="button" class="chronicle-filter-pill" data-action="save-drive-feed-url">Save URL</button>
+          </div>
           <input
             type="search"
             id="chronicle-search"
@@ -12010,7 +12817,7 @@ ${playerMessage}`,
               type="button"
               class="chronicle-filter-pill ${this.chronicleSection === "all" ? "active" : ""}"
               data-chronicle-section="all"
-            >All (${WORLD_CHRONICLE_ENTRIES.length})</button>
+            >All (${allEntries.length})</button>
             ${sections.map(
         ([sec, label]) => `
                   <button
@@ -12814,6 +13621,38 @@ ${playerMessage}`,
           </div>
 
           <div class="model-row">
+            <label class="setting-sublabel" for="narrator-prebuilt-select">Gemini Voice</label>
+            <select id="narrator-prebuilt-select" class="book-select">
+              ${GEMINI_PREBUILT_VOICES.map((gv) => `<option value="${gv}" ${this.builderPrebuiltVoice === gv ? "selected" : ""}>${gv}</option>`).join("")}
+            </select>
+          </div>
+
+          <div class="model-row">
+            <label class="setting-sublabel" for="narrator-voice-id-input">Voice Maestro ID</label>
+            <input
+              type="text"
+              id="narrator-voice-id-input"
+              class="book-field"
+              value="${escapeHtml(this.builderVoiceId)}"
+              placeholder="Optional voice_... ID from Voice Maestro"
+              autocomplete="off"
+              spellcheck="false"
+            >
+          </div>
+
+          <div class="model-row">
+            <label class="setting-sublabel" for="narrator-voice-desc-input">Voice Style</label>
+            <input
+              type="text"
+              id="narrator-voice-desc-input"
+              class="book-field"
+              value="${escapeHtml(this.builderVoiceDescription)}"
+              placeholder="e.g. Weathered British chronicler speaking by lantern-light"
+              maxlength="200"
+            >
+          </div>
+
+          <div class="model-row">
             <label class="setting-sublabel" for="narrator-sample-input">Sample Line</label>
             <input
               type="text"
@@ -12843,6 +13682,23 @@ ${playerMessage}`,
               id="narrator-reset-btn"
             >Reset</button>
           </div>
+
+          <div class="model-row" style="margin-top:10px;padding-top:10px;border-top:1px dashed var(--border);">
+            <label class="setting-sublabel" for="voice-maestro-json-input">Voice Maestro Import</label>
+            <input
+              type="text"
+              id="voice-maestro-json-input"
+              class="book-field"
+              value="${escapeHtml(this.voiceMaestroJsonDraft)}"
+              placeholder='Paste Voice Maestro registeredVoices JSON ({"registeredVoices":{...}})'
+              autocomplete="off"
+              spellcheck="false"
+            >
+            <button type="button" class="pill-btn" id="voice-maestro-import-btn">Import</button>
+          </div>
+          <p class="setting-help" style="margin-top:6px;">
+            ${tts.hasLiveGeminiTTS() ? "<strong>Live Gemini TTS (Voice Maestro)</strong> is active using your saved Gemini API key." : "Using <strong>Browser Web Speech ($0)</strong>. Add a Google Gemini API key below to enable live Voice Maestro / Gemini TTS."}
+          </p>
         </div>
       </div>
     `;
@@ -12855,6 +13711,7 @@ ${playerMessage}`,
       const sizeMeta = FONT_SIZE_OPTIONS.find((f) => f.id === p.fontSize) || FONT_SIZE_OPTIONS[1];
       const providers = [
         { id: "offline", label: "Offline ($0 Default)" },
+        { id: "auto", label: "Auto (Smart Router)" },
         { id: "gemini", label: "Google Gemini" },
         { id: "openai", label: "OpenAI" },
         { id: "anthropic", label: "Anthropic Claude" },
@@ -12866,6 +13723,85 @@ ${playerMessage}`,
         <p class="setting-help">
           Running on the built-in deterministic world simulator at $0 cost. Select a live AI DM provider above to connect your own API key (stored in <code>localStorage</code> only).
         </p>
+      `;
+      } else if (p.provider === "auto") {
+        providerControlsHtml = `
+        <p class="setting-help">
+          Enter any free or paid API keys/endpoints you have (e.g. Google AI Studio + Groq/OpenRouter/Ollama). The app automatically picks the best model per turn (<code>cheap</code> / <code>medium</code> / <code>heavy</code>) and falls back if a provider rate-limits.
+        </p>
+        <div class="model-row">
+          <label class="setting-sublabel" for="auto-gemini-key">Google Gemini</label>
+          <input
+            type="text"
+            id="auto-gemini-key"
+            class="book-field ${this.keyRevealed ? "" : "masked-key"}"
+            value="${escapeHtml(p.apiKeys.gemini)}"
+            placeholder="AIza... (Free tier + Voice Maestro TTS)"
+            autocomplete="off"
+            spellcheck="false"
+          >
+        </div>
+        <div class="model-row">
+          <label class="setting-sublabel" for="auto-compat-url">Compat URL</label>
+          <input
+            type="text"
+            id="auto-compat-url"
+            class="book-field"
+            value="${escapeHtml(p.customBaseUrl)}"
+            placeholder="http://localhost:11434/v1 or Groq/OpenRouter URL"
+            autocomplete="off"
+            spellcheck="false"
+          >
+        </div>
+        <div class="model-row">
+          <label class="setting-sublabel" for="auto-compat-model">Compat Model</label>
+          <input
+            type="text"
+            id="auto-compat-model"
+            class="book-field"
+            value="${escapeHtml(p.models.openai_compatible)}"
+            placeholder="llama3.1"
+            autocomplete="off"
+            spellcheck="false"
+          >
+        </div>
+        <div class="model-row">
+          <label class="setting-sublabel" for="auto-compat-key">Compat Key</label>
+          <input
+            type="text"
+            id="auto-compat-key"
+            class="book-field ${this.keyRevealed ? "" : "masked-key"}"
+            value="${escapeHtml(p.apiKeys.openai_compatible)}"
+            placeholder="Optional (blank for local Ollama)"
+            autocomplete="off"
+            spellcheck="false"
+          >
+        </div>
+        <div class="model-row">
+          <label class="setting-sublabel" for="auto-openai-key">OpenAI</label>
+          <input
+            type="text"
+            id="auto-openai-key"
+            class="book-field ${this.keyRevealed ? "" : "masked-key"}"
+            value="${escapeHtml(p.apiKeys.openai)}"
+            placeholder="Optional sk-..."
+            autocomplete="off"
+            spellcheck="false"
+          >
+        </div>
+        <div class="model-row">
+          <label class="setting-sublabel" for="auto-anthropic-key">Anthropic</label>
+          <input
+            type="text"
+            id="auto-anthropic-key"
+            class="book-field ${this.keyRevealed ? "" : "masked-key"}"
+            value="${escapeHtml(p.apiKeys.anthropic)}"
+            placeholder="Optional sk-ant-..."
+            autocomplete="off"
+            spellcheck="false"
+          >
+          <button type="button" class="pill-btn" id="toggle-key-vis-btn">${this.keyRevealed ? "Hide" : "Show"}</button>
+        </div>
       `;
       } else if (p.provider === "gemini") {
         providerControlsHtml = `
@@ -12887,8 +13823,9 @@ ${playerMessage}`,
         <div class="model-row">
           <label class="setting-sublabel" for="ai-model-select">Model</label>
           <select id="ai-model-select" class="book-select">
-            <option value="gemini-2.5-flash" ${p.models.gemini === "gemini-2.5-flash" ? "selected" : ""}>gemini-2.5-flash (Fast, Default)</option>
-            <option value="gemini-2.5-pro" ${p.models.gemini === "gemini-2.5-pro" ? "selected" : ""}>gemini-2.5-pro (Deep Literary)</option>
+            <option value="gemini-4-hydrogen" ${p.models.gemini === "gemini-4-hydrogen" ? "selected" : ""}>gemini-4-hydrogen (Fast, Free Tier Default)</option>
+            <option value="gemini-3.5-flash-lite" ${p.models.gemini === "gemini-3.5-flash-lite" ? "selected" : ""}>gemini-3.5-flash-lite (Ultra-Fast, Free Tier)</option>
+            <option value="gemini-4-carbon" ${p.models.gemini === "gemini-4-carbon" ? "selected" : ""}>gemini-4-carbon (Deep Literary, Paid)</option>
           </select>
         </div>
       `;
@@ -13156,6 +14093,10 @@ ${playerMessage}`,
       const pitchEl = this.root.querySelector("#narrator-pitch-slider");
       const rateEl = this.root.querySelector("#narrator-rate-slider");
       const sampleEl = this.root.querySelector("#narrator-sample-input");
+      const prebuiltEl = this.root.querySelector("#narrator-prebuilt-select");
+      const voiceIdEl = this.root.querySelector("#narrator-voice-id-input");
+      const voiceDescEl = this.root.querySelector("#narrator-voice-desc-input");
+      const vmJsonEl = this.root.querySelector("#voice-maestro-json-input");
       if (nameEl) this.builderName = nameEl.value;
       if (voiceEl) this.builderVoiceURI = voiceEl.value;
       if (pitchEl) {
@@ -13167,9 +14108,28 @@ ${playerMessage}`,
         if (Number.isFinite(n)) this.builderRate = Math.max(0.6, Math.min(1.5, n));
       }
       if (sampleEl) this.builderSampleLine = sampleEl.value;
+      if (prebuiltEl) this.builderPrebuiltVoice = prebuiltEl.value || "Charon";
+      if (voiceIdEl) this.builderVoiceId = voiceIdEl.value.trim();
+      if (voiceDescEl) this.builderVoiceDescription = voiceDescEl.value;
+      if (vmJsonEl) this.voiceMaestroJsonDraft = vmJsonEl.value;
     }
     captureDraftProviderInputs() {
       const p = this.clientPrefs;
+      if (p.provider === "auto") {
+        const gemEl = this.root.querySelector("#auto-gemini-key");
+        const compatUrlEl = this.root.querySelector("#auto-compat-url");
+        const compatModelEl = this.root.querySelector("#auto-compat-model");
+        const compatKeyEl = this.root.querySelector("#auto-compat-key");
+        const openaiEl = this.root.querySelector("#auto-openai-key");
+        const anthropicEl = this.root.querySelector("#auto-anthropic-key");
+        if (gemEl) p.apiKeys.gemini = gemEl.value.trim();
+        if (compatUrlEl) p.customBaseUrl = compatUrlEl.value.trim();
+        if (compatModelEl) p.models.openai_compatible = compatModelEl.value.trim() || "llama3.1";
+        if (compatKeyEl) p.apiKeys.openai_compatible = compatKeyEl.value.trim();
+        if (openaiEl) p.apiKeys.openai = openaiEl.value.trim();
+        if (anthropicEl) p.apiKeys.anthropic = anthropicEl.value.trim();
+        return;
+      }
       const keyInput = this.root.querySelector("#ai-key-input");
       const modelSel = this.root.querySelector("#ai-model-select");
       const baseUrlInput = this.root.querySelector("#ai-base-url-input");
@@ -13178,7 +14138,7 @@ ${playerMessage}`,
         p.apiKeys[p.provider] = keyInput.value.trim();
       }
       if (p.provider === "gemini" && modelSel) {
-        p.models.gemini = modelSel.value || "gemini-2.5-flash";
+        p.models.gemini = modelSel.value || "gemini-4-hydrogen";
       } else if (p.provider === "openai" && modelSel) {
         p.models.openai = modelSel.value || "gpt-4o-mini";
       } else if (p.provider === "anthropic" && modelSel) {
@@ -13310,6 +14270,26 @@ ${playerMessage}`,
           const id = btn.dataset.portolanChart;
           if (!id) return;
           this.selectedPortolanChartId = id;
+          this.render();
+        });
+      });
+      this.root.querySelectorAll('[data-action="save-drive-feed-url"]').forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const input2 = this.root.querySelector("#chronicle-feed-url");
+          if (!input2) return;
+          setChronicleFeedUrl(input2.value);
+          this.statusToast = input2.value.trim() ? "Saved Drive Chronicle Feed URL." : "Cleared Drive Feed URL (using offline snapshot).";
+          this.render();
+        });
+      });
+      this.root.querySelectorAll('[data-action="sync-drive-chronicle"]').forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const input2 = this.root.querySelector("#chronicle-feed-url");
+          if (input2 && input2.value.trim()) setChronicleFeedUrl(input2.value);
+          this.statusToast = "Syncing World Chronicle from Google Drive...";
+          this.render();
+          const res = await syncChronicleFromDrive(true);
+          this.statusToast = res.message;
           this.render();
         });
       });
@@ -13632,6 +14612,39 @@ ${playerMessage}`,
       this.root.querySelector("#tts-stop-btn")?.addEventListener("click", () => {
         tts.stop();
       });
+      this.root.querySelector("#tts-replay-btn")?.addEventListener("click", () => {
+        audio.unlock();
+        this.completeReveal();
+        const passages = Array.from(
+          this.root.querySelectorAll(
+            ".passage-prose p, .passage-rumor, .passage-skein, .passage-hazard, .passage-narrator"
+          )
+        );
+        const pageText = passages.map((el) => (el.textContent || "").trim()).filter(Boolean).join(" ");
+        if (pageText) {
+          tts.speakForce(pageText, {
+            rateMultiplier: TTS_SPEED_MULTIPLIER[this.clientPrefs.textRevealSpeed]
+          });
+        }
+      });
+      this.root.querySelectorAll(
+        ".passage-prose p, .passage-rumor, .passage-skein, .passage-hazard, .passage-narrator"
+      ).forEach((el) => {
+        el.style.cursor = "pointer";
+        if (!el.getAttribute("title")) {
+          el.setAttribute("title", "Click to read aloud again");
+        }
+        el.addEventListener("click", () => {
+          const sel = window.getSelection ? window.getSelection()?.toString().trim() : "";
+          if (sel) return;
+          const txt = (el.textContent || "").trim();
+          if (!txt) return;
+          audio.unlock();
+          tts.speakForce(txt, {
+            rateMultiplier: TTS_SPEED_MULTIPLIER[this.clientPrefs.textRevealSpeed]
+          });
+        });
+      });
       const pitchSlider = this.root.querySelector("#narrator-pitch-slider");
       const pitchVal = this.root.querySelector("#narrator-pitch-val");
       pitchSlider?.addEventListener("input", () => {
@@ -13662,7 +14675,10 @@ ${playerMessage}`,
           voiceURI: this.builderVoiceURI,
           pitch: this.builderPitch,
           rate: this.builderRate,
-          sampleLine: this.builderSampleLine.trim() || DEFAULT_NARRATOR_SAMPLE_LINE
+          sampleLine: this.builderSampleLine.trim() || DEFAULT_NARRATOR_SAMPLE_LINE,
+          voiceId: this.builderVoiceId.trim().startsWith("voice_") ? this.builderVoiceId.trim() : void 0,
+          prebuiltVoiceName: this.builderPrebuiltVoice || "Charon",
+          voiceDescription: this.builderVoiceDescription.trim() || void 0
         };
         tts.preview(draft.sampleLine || DEFAULT_NARRATOR_SAMPLE_LINE, draft);
       });
@@ -13675,12 +14691,15 @@ ${playerMessage}`,
         const profile = {
           id: existingIdx >= 0 ? this.clientPrefs.customNarrators[existingIdx].id : `custom_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`,
           name: name.slice(0, 48),
-          description: this.builderVoiceURI ? `Custom \xB7 ${this.builderVoiceURI}` : "Custom narrator voice",
+          description: this.builderVoiceId.trim().startsWith("voice_") ? `Voice Maestro \xB7 ${this.builderVoiceId.trim().slice(0, 18)}` : this.builderVoiceURI ? `Custom \xB7 ${this.builderVoiceURI}` : `Gemini (${this.builderPrebuiltVoice}) / Auto`,
           isPreset: false,
           voiceURI: this.builderVoiceURI,
           pitch: Math.max(0.5, Math.min(1.8, Number(this.builderPitch.toFixed(2)))),
           rate: Math.max(0.6, Math.min(1.5, Number(this.builderRate.toFixed(2)))),
-          sampleLine: sampleLine.slice(0, 220)
+          sampleLine: sampleLine.slice(0, 220),
+          voiceId: this.builderVoiceId.trim().startsWith("voice_") ? this.builderVoiceId.trim() : void 0,
+          prebuiltVoiceName: this.builderPrebuiltVoice || "Charon",
+          voiceDescription: this.builderVoiceDescription.trim() || void 0
         };
         if (existingIdx >= 0) {
           this.clientPrefs.customNarrators[existingIdx] = profile;
@@ -13697,6 +14716,28 @@ ${playerMessage}`,
         this.captureDraftProviderInputs();
         this.resetBuilderDraft();
         this.statusToast = "Narrator builder cleared.";
+        this.render();
+      });
+      this.root.querySelector("#voice-maestro-import-btn")?.addEventListener("click", () => {
+        this.captureDraftBuilderInputs();
+        this.captureDraftProviderInputs();
+        const imported = parseVoiceMaestroRegistry(this.voiceMaestroJsonDraft);
+        if (imported.length === 0) {
+          this.statusToast = 'No valid Voice Maestro voices found (expected {"registeredVoices": {"id": {"voiceId": "voice_..."}}}).';
+          this.render();
+          return;
+        }
+        for (const item of imported) {
+          const idx = this.clientPrefs.customNarrators.findIndex((c) => c.id === item.id);
+          if (idx >= 0) {
+            this.clientPrefs.customNarrators[idx] = item;
+          } else {
+            this.clientPrefs.customNarrators.push(item);
+          }
+        }
+        this.voiceMaestroJsonDraft = "";
+        this.selectNarratorProfile(imported[0].id);
+        this.statusToast = `Imported ${imported.length} Voice Maestro profile${imported.length === 1 ? "" : "s"} and activated "${imported[0].name}".`;
         this.render();
       });
       this.root.querySelectorAll("[data-edit-narrator]").forEach((btn) => {
@@ -13808,6 +14849,7 @@ ${playerMessage}`,
       });
       this.root.querySelector("#save-ai-btn")?.addEventListener("click", async () => {
         this.captureDraftProviderInputs();
+        tts.setGeminiApiKey(this.clientPrefs.apiKeys.gemini);
         saveClientPrefs(this.clientPrefs);
         if (this.state) {
           this.state.settings.narrator_mode = isLiveAIConnected(this.clientPrefs) ? this.clientPrefs.provider : "offline";
@@ -13901,6 +14943,9 @@ ${playerMessage}`,
       new Promise((resolve) => setTimeout(() => resolve(null), 600))
     ]);
     const ui = new GameUI(root, existing);
+    syncChronicleFromDrive().then((res) => {
+      if (res.updated) ui.refreshChronicleView();
+    }).catch(() => void 0);
     const pf = window.pillowfort?.storage;
     if (pf?.onAutoSave) {
       pf.onAutoSave(

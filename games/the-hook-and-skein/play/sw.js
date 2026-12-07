@@ -1,4 +1,4 @@
-const CACHE_NAME = 'has-grimoire-v5';
+const CACHE_NAME = 'has-grimoire-v6';
 const APP_SHELL = [
   './',
   './index.html',
@@ -13,7 +13,9 @@ const APP_SHELL = [
   './assets/fonts/SpaceMono-Regular.ttf',
   './assets/audio/ambient_watch.wav',
   './assets/audio/page_turn.wav',
-  './assets/audio/chime.wav'
+  './assets/audio/chime.wav',
+  './assets/maps/IN_WORLD_portolan_polities.png',
+  './assets/maps/IN_WORLD_portolan_centered.png'
 ];
 
 self.addEventListener('install', (event) => {

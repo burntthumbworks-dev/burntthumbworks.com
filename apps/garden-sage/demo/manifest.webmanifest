@@ -1,25 +1,24 @@
 {
   "name": "Garden Sage",
-  "short_name": "GardenSage",
-  "description": "Photo-first garden recordkeeper, Cooperative Extension advisor, and growing operations planner.",
+  "short_name": "Garden Sage",
+  "description": "Master Gardener in your pocket — photo-first garden recordkeeper, source-backed advisor, and growing operations planner.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
+  "orientation": "portrait",
   "background_color": "#f5f6f2",
   "theme_color": "#2b6647",
   "icons": [
     {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
+      "src": "./icon.png",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "src": "./favicon.png",
+      "sizes": "48x48",
+      "type": "image/png"
     }
   ]
 }

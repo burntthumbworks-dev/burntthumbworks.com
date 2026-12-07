@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-07T07:51:12.510Z",
+  "syncedAt": "2026-12-07T16:10:00.000Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -82,7 +82,7 @@
       "stageDetail": "Alpha · Playable Tactical JRPG",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-07",
       "liveSliceUrl": "/games/scarward/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/scarward/",
@@ -146,7 +146,7 @@
       "stageDetail": "Installable PWA · Video Preview & Web Slice",
       "distribution": "video-preview-and-live-slice",
       "version": "PWA",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-07",
       "liveSliceUrl": "/apps/garden-sage/demo/",
       "liveSliceLabel": "Launch Web Slice",
       "pageUrl": "/garden-sage.html",
@@ -180,7 +180,7 @@
       "stageDetail": "Installable PWA · Video Preview & Web Slice",
       "distribution": "video-preview-and-live-slice",
       "version": "PWA",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-07",
       "liveSliceUrl": "/apps/pantry-panda/demo/",
       "liveSliceLabel": "Launch Web Slice",
       "pageUrl": "/pantry-panda.html",
