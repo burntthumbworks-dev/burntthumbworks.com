@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-07T19:43:33.175Z",
+  "syncedAt": "2026-12-08T01:34:25.366Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -82,7 +82,7 @@
       "stageDetail": "Alpha · Playable Tactical JRPG",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-06",
       "liveSliceUrl": "/games/scarward/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/scarward/",
@@ -112,7 +112,7 @@
       "stageDetail": "Video Preview · Installable PWA & LAN Multiplayer Hub",
       "distribution": "video-preview",
       "version": "PWA",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-02",
       "liveSliceUrl": null,
       "liveSliceLabel": null,
       "pageUrl": "/apps/retromaster-3000/",
@@ -124,10 +124,6 @@
       },
       "latestNote": "Installable PWA with offline shell/library caching, Home LAN Multiplayer Hub with live device presence and Wi-Fi invites, CRT/Glow/LCD visual modes, and local AI Player 2 sparring.",
       "recentUpdates": [
-        {
-          "date": "2026-12-07",
-          "summary": "Installable PWA with offline caching, Home LAN Multiplayer Hub with live device presence & Wi-Fi invites, CRT/Glow/LCD visual modes, and local AI Player 2 mode."
-        },
         {
           "date": "2026-12-02",
           "summary": "Refined gamepad, Home Portal, and virtual-pad controls for a smoother couch-side experience."
@@ -150,7 +146,7 @@
       "stageDetail": "Installable PWA · Video Preview & Web Slice",
       "distribution": "video-preview-and-live-slice",
       "version": "PWA",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-05",
       "liveSliceUrl": "/apps/garden-sage/demo/",
       "liveSliceLabel": "Launch Web Slice",
       "pageUrl": "/garden-sage.html",
@@ -184,7 +180,7 @@
       "stageDetail": "Installable PWA · Video Preview & Web Slice",
       "distribution": "video-preview-and-live-slice",
       "version": "PWA",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-05",
       "liveSliceUrl": "/apps/pantry-panda/demo/",
       "liveSliceLabel": "Launch Web Slice",
       "pageUrl": "/pantry-panda.html",
