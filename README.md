@@ -23,3 +23,9 @@ node scripts/verify-codex.mjs
 - Strictly an original games and everyday apps studio: no AI consulting/services copy, no About page, no pricing or subscription UI, and no external analytics/fonts/CDNs.
 - Email (`burntthumbworks@gmail.com`) is assembled in `js/site.js` from parts so it is not exposed in raw HTML source.
 - Brand mark: `assets/crest-mark.png` (header/favicon) and `assets/crest-ink.png` (hero/footer crest).
+
+## Local preview (2026-12-09)
+
+`npm install` once, then `npm start`. It serves on **127.0.0.1 only**, starting at port 3000 and
+taking the next free port if that one is busy, so it runs alongside every other app.
+The address is printed on start. Health check: `/healthz`.
