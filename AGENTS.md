@@ -1,3 +1,5 @@
+> **Studio rules come from the Studio Manual** (`G:\My Drive\Burnt Thumb Works\00_Control_Backups\_Fionn_SharedBridge\00_README_AND_DOCTRINE\BTW_OperatingDoctrine_Consolidated_CURRENT.md`; local copy `C:\BurntThumbWorks\_Reference\`). This file only adds facts about this project. Where it conflicts with the manual, the manual wins.
+
 # Burnt Thumb Works — Design, Distribution & Auto-Sync Philosophy
 
 > **Internal Engineering Constitution (Not Shown to Visitors)**
