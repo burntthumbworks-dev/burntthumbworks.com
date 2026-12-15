@@ -5,8 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
   <meta name="pillowfort:mobile-ready">
   <meta name="theme-color" content="#0D0C0A">
-  <link rel="manifest" href="./assets/manifest-DLwYFJMS.json">
-  <title>Scarward: The Last Watch</title>
+  <title>Scarward — Interactive Web Demo</title>
   <style>
     @font-face {
       font-family: 'MedievalSharp';
@@ -71,9 +70,11 @@
       image-rendering: crisp-edges;
     }
   </style>
-  <script type="module" crossorigin src="./assets/index-DQd2zrWj.js"></script>
+  <script type="module" crossorigin src="./assets/index-A3-Dsfcg.js"></script>
+  <script>if('serviceWorker'in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});}).catch(function(){});}if('caches'in window){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k);});}).catch(function(){});}</script>
 </head>
 <body>
   <div id="phaser-container"></div>
+  <div id="btw-demo-pill" style="position:fixed;top:10px;right:12px;z-index:9999;background:rgba(13,12,10,.9);border:1px solid rgba(212,175,55,.55);color:#f3d27a;padding:5px 11px;border-radius:999px;font:600 12px/1.2 system-ui,sans-serif;box-shadow:0 4px 12px rgba(0,0,0,.5);">WEB DEMO · Opening Battle Only · <a href="/games/scarward/" style="color:#fff;text-decoration:underline;">Full Game</a></div>
 </body>
 </html>
