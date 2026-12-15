@@ -2213,15 +2213,16 @@ body {
   clear: both;
 }
 
-/* Cloud ribbon divider: a thin strip that repeats across the full width of the
-   screen, kept in proportion (the strip is the cloud plus its mirror image). */
+/* Cloud ribbon divider: the original cloud at its own proportions, repeated
+   across the full width (each copy sits beside its mirror so the joins vanish). */
 .ornament-divider--bleed {
   width: 100vw;
   margin-inline: calc(50% - 50vw);
   padding-block: 0;
   border: 0;
-  height: clamp(56px, 6vw, 140px);
-  background: url("/assets/manuscript/ornaments/manuscript-border-ribbon-strip.png") no-repeat center top / 100% 100%;
+  height: clamp(34px, 3.2vw, 76px);
+  margin-block: 0 clamp(18px, 2vw, 36px);
+  background: url("/assets/manuscript/ornaments/manuscript-border-ribbon-strip.png") repeat-x left top / auto 100%;
 }
 
 @media (max-width: 820px) {
