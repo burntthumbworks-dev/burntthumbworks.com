@@ -592,10 +592,12 @@
       .hud-top-left { max-width: 230px; }
     }
   </style>
+  <script>if('serviceWorker'in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});}).catch(function(){});}if('caches'in window){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k);});}).catch(function(){});}</script>
 </head>
 <body>
   <canvas id="game-canvas"></canvas>
   <div id="ui-root"></div>
   <script src="dist/bundle.js"></script>
+  <div id="btw-demo-pill" style="position:fixed;top:10px;right:12px;z-index:9999;background:rgba(13,12,10,.9);border:1px solid rgba(212,175,55,.55);color:#f3d27a;padding:5px 11px;border-radius:999px;font:600 12px/1.2 system-ui,sans-serif;">WEB DEMO · Mission 1 Only · <a href="/games/" style="color:#fff;text-decoration:underline;">All Games</a></div>
 </body>
 </html>
