@@ -2220,8 +2220,8 @@ body {
   margin-inline: calc(50% - 50vw);
   padding-block: 0;
   border: 0;
-  height: clamp(40px, 4vw, 96px);
-  background: url("/assets/manuscript/ornaments/manuscript-border-ribbon-strip.png") repeat-x center top / auto 100%;
+  height: clamp(56px, 6vw, 140px);
+  background: url("/assets/manuscript/ornaments/manuscript-border-ribbon-strip.png") no-repeat center top / 100% 100%;
 }
 
 @media (max-width: 820px) {
