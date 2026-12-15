@@ -2249,7 +2249,7 @@ body {
 
 /* Imprint emblem at the foot of the author page */
 .imprint-mark { display: grid; justify-items: center; gap: 10px; text-align: center; padding-block: clamp(12px, 2vw, 28px); }
-.imprint-mark img { width: clamp(96px, 10vw, 160px); height: auto; }
+.imprint-mark img { width: clamp(180px, 22vw, 360px); height: auto; }
 
 /* Cloud ribbon: the original cloud at its own proportions, repeated across the
    full width, flush under the header line (each copy sits beside its mirror so the joins vanish). */
