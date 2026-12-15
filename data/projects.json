@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-14T07:30:30.857Z",
+  "syncedAt": "2026-12-15T09:46:17.724Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -82,7 +82,7 @@
       "stageDetail": "Alpha · Playable Tactical JRPG",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-15",
       "liveSliceUrl": "/games/scarward/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/scarward/",
