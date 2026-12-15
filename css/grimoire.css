@@ -2220,7 +2220,7 @@ body {
   margin-inline: calc(50% - 50vw);
   padding-block: 0;
   border: 0;
-  height: clamp(52px, 5vw, 120px);
+  height: clamp(40px, 4vw, 96px);
   background: url("/assets/manuscript/ornaments/manuscript-border-ribbon-strip.png") repeat-x center top / auto 100%;
 }
 
