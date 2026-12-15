@@ -2250,3 +2250,14 @@ body {
 /* Imprint emblem at the foot of the author page */
 .imprint-mark { display: grid; justify-items: center; gap: 10px; text-align: center; padding-block: clamp(12px, 2vw, 28px); }
 .imprint-mark img { width: clamp(96px, 10vw, 160px); height: auto; }
+
+/* Cloud ribbon: the original cloud at its own proportions, repeated across the
+   full width under the header (each copy sits beside its mirror so the joins vanish). */
+.ornament-divider--bleed {
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+  padding-block: 0;
+  border: 0;
+  height: clamp(34px, 3.2vw, 76px);
+  background: url("/assets/manuscript/ornaments/manuscript-border-ribbon-strip.png") repeat-x left top / auto 100%;
+}
