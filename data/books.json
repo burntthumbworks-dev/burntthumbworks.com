@@ -1,0 +1,124 @@
+{
+  "books": [
+    {
+      "slug": "04_cozy_little_corners",
+      "title": "Cozy Little Corners",
+      "subtitle": "Bold & Easy Coloring Book for Relaxation & Stress Relief",
+      "series": "Cozy & Easy Coloring Collection",
+      "author": "E. B. Errol",
+      "imprint": "Sunbeam & Whiskers Press",
+      "trim": "8.5x8.5",
+      "scene_count": 40,
+      "page_count": 84,
+      "blurb": "Pour a warm mug, tuck in under your favorite blanket, and wander through 40 sweet little hideaways waiting for your colors! From rainy-day window seats and purring cats to sunlit plant corners and warm neighborhood bakeries, every page is a tiny exhale at the end of a busy day.",
+      "bullets": [
+        "40 charming cozy nooks, sleepy pets, and cottagecore hideaways to bring to life",
+        "Big, bold, easy-to-color lines designed for pure relaxation — zero tiny-detail stress",
+        "Single-sided 8.5\" x 8.5\" square pages so you can color freely with markers, pens, or pencils",
+        "A heartwarming gift for cozy-vibe lovers, teens, and anyone who needs a quiet breather"
+      ],
+      "cover": "assets/books/04_cozy_little_corners/cover.jpg",
+      "samples": [
+        "assets/books/04_cozy_little_corners/sample_01.jpg",
+        "assets/books/04_cozy_little_corners/sample_02.jpg",
+        "assets/books/04_cozy_little_corners/sample_03.jpg"
+      ]
+    },
+    {
+      "slug": "05_bold_easy_axolotls",
+      "title": "Bold and Easy Cute Axolotls",
+      "subtitle": "Simple Big-Line Coloring Book for Kids Ages 4-8",
+      "series": "Happy Little Lines Kids Collection",
+      "author": "E. B. Errol",
+      "imprint": "Sunbeam & Whiskers Press",
+      "trim": "8.5x8.5",
+      "scene_count": 40,
+      "page_count": 84,
+      "blurb": "Say hello to the happiest little water dragons around! Grab your favorite crayons or markers and join our smiling axolotls as they bake cupcakes, ride skateboards, splash in bubble baths, and blast off into outer space.",
+      "bullets": [
+        "40 super-cute axolotl pages packed with silly, joyful scenes for kids ages 4–8",
+        "Thick, chunky lines and big open shapes made for little hands and big imaginations",
+        "Single-sided 8.5\" x 8.5\" square pages to help keep marker and crayon masterpieces neat",
+        "Screen-free rainy-day fun and a cheerful gift for animal-loving boys and girls"
+      ],
+      "cover": "assets/books/05_bold_easy_axolotls/cover.jpg",
+      "samples": [
+        "assets/books/05_bold_easy_axolotls/sample_01.jpg",
+        "assets/books/05_bold_easy_axolotls/sample_02.jpg",
+        "assets/books/05_bold_easy_axolotls/sample_03.jpg"
+      ]
+    },
+    {
+      "slug": "06_chaotic_little_corners",
+      "title": "Chaotic Little Corners",
+      "subtitle": "Bold and Easy Rebel Coloring Book of Hilariously Messy, Cozy-Chaotic Nooks for Adults and Teens",
+      "series": "Cozy & Chaotic Coloring Collection",
+      "author": "E. B. Errol",
+      "imprint": "Sunbeam & Whiskers Press",
+      "trim": "8.5x8.5",
+      "scene_count": 40,
+      "page_count": 84,
+      "blurb": "Who says a cozy corner has to stay tidy? Laugh your stress away across 40 hilariously relatable, rebel-cozy disasters — from smug cats shoving coffee mugs off desks and raccoons staging midnight pantry heists to 3 AM snack-goblin gaming nests and exploding craft tables.",
+      "bullets": [
+        "40 funny, chaotic-cozy vignettes full of mischievous cats, raccoons, and messy magic",
+        "Thick, bold, marker-friendly outlines for effortless, stress-busting coloring",
+        "Single-sided 8.5\" x 8.5\" square pages so markers won't ruin the next masterpiece",
+        "The ultimate cheeky gift for cozy rebels, cat owners, teens, and delightfully messy humans"
+      ],
+      "cover": "assets/books/06_chaotic_little_corners/cover.jpg",
+      "samples": [
+        "assets/books/06_chaotic_little_corners/sample_01.jpg",
+        "assets/books/06_chaotic_little_corners/sample_02.jpg",
+        "assets/books/06_chaotic_little_corners/sample_03.jpg"
+      ]
+    },
+    {
+      "slug": "07_bold_easy_capybaras",
+      "title": "Bold and Easy Cozy Capybaras",
+      "subtitle": "Cozy & Relaxing Coloring Book of Chill Capybaras for Teens & Adults",
+      "series": "Cozy & Easy Coloring Collection",
+      "author": "E. B. Errol",
+      "imprint": "Sunbeam & Whiskers Press",
+      "trim": "8.5x8.5",
+      "scene_count": 40,
+      "page_count": 84,
+      "blurb": "Meet the world's chillest little water potatoes! Unwind across 40 adorable bold and easy capybara scenes — from soaking in steaming yuzu hot springs with rubber ducks to sipping boba tea, napping in hammocks, and baking warm pastries.",
+      "bullets": [
+        "40 super-cute cozy capybara scenes with thick, relaxing bold-and-easy outlines",
+        "Single-sided 8.5\" x 8.5\" square pages so markers won't bleed through",
+        "Big, clean open spaces made for alcohol markers, colored pencils, and crayons",
+        "A joyful, stress-melting gift for capybara fans, kids, teens, and adults"
+      ],
+      "cover": "assets/books/07_bold_easy_capybaras/cover.jpg",
+      "samples": [
+        "assets/books/07_bold_easy_capybaras/sample_01.jpg",
+        "assets/books/07_bold_easy_capybaras/sample_02.jpg",
+        "assets/books/07_bold_easy_capybaras/sample_03.jpg"
+      ]
+    },
+    {
+      "slug": "08_spooky_little_corners",
+      "title": "Spooky Little Corners",
+      "subtitle": "Bold & Easy Cozy-Creepy Coloring Book for Relaxation",
+      "series": "Cozy & Easy Coloring Collection",
+      "author": "E. B. Errol",
+      "imprint": "Sunbeam & Whiskers Press",
+      "trim": "8.5x8.5",
+      "scene_count": 6,
+      "page_count": 16,
+      "blurb": "Spooky Little Corners delivers 40 intricate, single-sided coloring plates framed inside crisp gallery borders ready for 8\" x 8\" display.",
+      "bullets": [
+        "40 original 600 DPI pure black-and-white illustrations",
+        "Single-sided printing with blank reverse backs to prevent marker bleed-through",
+        "Frame-ready double ink gallery border sized for 8\" x 8\" framing",
+        "Clean open line art suited for colored pencils, gel pens, and markers"
+      ],
+      "cover": "assets/books/08_spooky_little_corners/cover.jpg",
+      "samples": [
+        "assets/books/08_spooky_little_corners/sample_01.jpg",
+        "assets/books/08_spooky_little_corners/sample_02.jpg",
+        "assets/books/08_spooky_little_corners/sample_03.jpg"
+      ]
+    }
+  ]
+}
