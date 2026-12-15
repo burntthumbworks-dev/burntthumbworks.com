@@ -57,6 +57,8 @@ All project pages read their synced development status, release stage, video pre
 ## Steward's current direction (2026-12-15)
 - Everything is a work in progress (alpha/beta). Nothing is for sale yet; don't add prices, Buy buttons or "free" claims.
 - Fowl Play is closest to release and will be ad-supported.
-- Home page: one tab per work, each with its build clip from `/assets/previews/`, plus Coloring Books and Caesar & Hector tabs.
+- Only show work that is a playable alpha, beta or released. Nothing placeholder, nothing not yet started.
+- Home page: the main logo (`/assets/logo-crest.png`) sits in the frontispiece's right column; the heraldic lion sits top-left of the frontispiece text; the cloud ribbon divider runs full screen width; the tab reader holds the three games (Fowl Play, The Hook and the Skein, Scarward), each with its build clip.
+- Must fit phone, tablet, widescreen, ultrawide and TV.
 - Use only the steward's approved logos (`/assets/crest-mark.png` circle crop in the header). Never invent a mark.
 - Refund and privacy pages live at `/refunds.html` and `/privacy.html`; update privacy before any ads go live.
