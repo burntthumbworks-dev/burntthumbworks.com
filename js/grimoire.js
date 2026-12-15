@@ -132,8 +132,7 @@
     var prevBtn = reader.querySelector("[data-folio-prev]");
     var nextBtn = reader.querySelector("[data-folio-next]");
     var counterEl = reader.querySelector("[data-folio-counter]");
-    var romanNumerals = ["I", "II", "III", "IV", "V"];
-    var currentIndex = 0;
+        var currentIndex = 0;
 
     function activateFolio(idx, options) {
       options = options || {};
@@ -159,6 +158,19 @@
         } else {
           panel.hidden = true;
           panel.classList.remove("is-turning");
+        }
+      }
+
+      // Play only the active tab's build clip; pause the rest
+      for (var c = 0; c < panels.length; c++) {
+        var clip = panels[c].querySelector("[data-folio-clip]");
+        if (!clip) continue;
+        if (c === safeIdx) {
+          if (clip.preload === "none") clip.preload = "auto";
+          var playing = clip.play();
+          if (playing && playing.catch) playing.catch(function () {});
+        } else {
+          clip.pause();
         }
       }
 

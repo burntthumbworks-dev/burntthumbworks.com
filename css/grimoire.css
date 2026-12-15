@@ -2167,3 +2167,18 @@ img, svg {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Build clip inside each work's tab */
+.folio-clip {
+  margin: 20px 0 4px;
+}
+
+/* Plain policy pages */
+.policy-leaf h2 {
+  margin-top: 28px;
+}
+.policy-leaf ul {
+  font-family: var(--font-prose);
+  color: var(--parchment);
+  line-height: 1.6;
+}

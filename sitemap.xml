@@ -13,4 +13,6 @@
   <url><loc>https://burntthumbworks.com/apps/garden-sage/demo/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://burntthumbworks.com/pantry-panda.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://burntthumbworks.com/apps/pantry-panda/demo/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://burntthumbworks.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://burntthumbworks.com/refunds.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

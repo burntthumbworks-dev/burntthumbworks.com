@@ -35,7 +35,7 @@ Burnt Thumb Works does **not** give away commercial or standalone software for f
   - Never use 3-column SaaS card grids, rounded SaaS cards, eyebrow pill badges, generic hero+feature grids, or developer status/telemetry widgets.
   - Frame every spread like a bound occult/historical manuscript tome: double-ruled hairline borders, subtle leather/vellum grain, drop-cap initials, margin annotations (`†`, `§`), custom inline SVG sigils, and raised 3D cast-brass / lacquered-crimson tactile buttons.
   - Anchor all non-centered prose leaves and headers to a continuous vertical brass left-alignment rule (`border-left: 1px solid var(--brass-line)`).
-  - Keep the actual company crest (`/assets/crest-mark.png`) in the header bar and folio turn bar; keep Latin footers (`Liber I–V`, `MS. BTW-YYYY`, `Liber II · Uncus et Filum`).
+  - Keep the actual company crest (`/assets/crest-mark.png`) in the header bar and folio turn bar; no Latin "Liber" / "MS. BTW" labels and no "register of works" list (the steward's call, 2026-12-15: "It's a website").
   - Keep buttons aligned cleanly in equal-width columns (`.folio-tabs`, `.register-row__links`).
 - **Identity & Navigation**:
   - Stewarded strictly by: **"His Grace the Duke of Errol a Dude of Greenthumb Abbey"**. Never include any real personal name.
@@ -53,3 +53,10 @@ All project pages read their synced development status, release stage, video pre
 - **Sync Runner**: `/scripts/sync-projects.mjs` runs via `/.github/workflows/sync-projects.yml` (triggered automatically via `repository_dispatch` from individual project repos using `/.github/templates/notify-grimoire.yml`, on schedule, or manually).
 - **Hard Safety Filter**: `sync-projects.mjs` blocks all installer/binary extensions (`.exe`, `.msi`, `.dmg`, `.pkg`, `.apk`, `.zip`, `.7z`, `.tar`, `.gz`, `.dll`, `.so`, `.bat`, `.ps1`, `.sh`) and never copies private source code into the public website repository.
 - **Per-Project Public Manifest**: Each project repo can include a small `grimoire-manifest.json` at its root with public-safe fields (`stage`, `version`, `updatedAt`, `latestNote`, `liveSiteUrl`, `videoCaption`, `recentUpdates`) so updates flow straight onto `burntthumbworks.com` automatically on push.
+
+## Steward's current direction (2026-12-15)
+- Everything is a work in progress (alpha/beta). Nothing is for sale yet; don't add prices, Buy buttons or "free" claims.
+- Fowl Play is closest to release and will be ad-supported.
+- Home page: one tab per work, each with its build clip from `/assets/previews/`, plus Coloring Books and Caesar & Hector tabs.
+- Use only the steward's approved logos (`/assets/crest-mark.png` circle crop in the header). Never invent a mark.
+- Refund and privacy pages live at `/refunds.html` and `/privacy.html`; update privacy before any ads go live.
