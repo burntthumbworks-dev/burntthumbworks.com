@@ -125,8 +125,10 @@
   // --------------------------------------------------------------------------
   // 4. Interactive Folio Reader (Grimoire Home Chapter Switcher)
   // --------------------------------------------------------------------------
-  var reader = document.querySelector("[data-folio-reader]");
-  if (reader) {
+  var readers = Array.prototype.slice.call(document.querySelectorAll("[data-folio-reader]"));
+  readers.forEach(function (reader, readerIndex) {
+    var isMainReader = readerIndex === 0;
+    var readerKey = isMainReader ? BOOKMARK_KEY : BOOKMARK_KEY + "_" + (reader.id || readerIndex);
     var tabs = Array.prototype.slice.call(reader.querySelectorAll("[data-folio-tab]"));
     var panels = Array.prototype.slice.call(reader.querySelectorAll("[data-folio-panel]"));
     var prevBtn = reader.querySelector("[data-folio-prev]");
@@ -165,7 +167,7 @@
       for (var c = 0; c < panels.length; c++) {
         var clip = panels[c].querySelector("[data-folio-clip]");
         if (!clip) continue;
-        if (c === safeIdx) {
+        if (c === safeIdx && options.play !== false) {
           if (clip.preload === "none") clip.preload = "auto";
           var playing = clip.play();
           if (playing && playing.catch) playing.catch(function () {});
@@ -181,7 +183,7 @@
 
       if (options.save !== false) {
         try {
-          window.localStorage.setItem(BOOKMARK_KEY, String(safeIdx));
+          window.localStorage.setItem(readerKey, String(safeIdx));
         } catch (err) {
           /* localStorage may be unavailable */
         }
@@ -247,7 +249,7 @@
     }
 
     // Bracket keyboard navigation when not typing in an input
-    document.addEventListener("keydown", function (e) {
+    if (isMainReader) document.addEventListener("keydown", function (e) {
       var tag = document.activeElement ? document.activeElement.tagName : "";
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
       if (tocBackdrop && tocBackdrop.getAttribute("data-open") === "true") return;
@@ -273,7 +275,7 @@
     }
     if (!hashMatched) {
       try {
-        var saved = window.localStorage.getItem(BOOKMARK_KEY);
+        var saved = window.localStorage.getItem(readerKey);
         if (saved !== null) {
           var parsed = parseInt(saved, 10);
           if (!isNaN(parsed) && parsed >= 0 && parsed < panels.length) {
@@ -284,8 +286,25 @@
         /* ignore */
       }
     }
-    activateFolio(initialIdx, { animate: false, save: false });
-  }
+    activateFolio(initialIdx, { animate: false, save: false, play: isMainReader || hashMatched });
+
+    // Lower readers start their clip only once they scroll into view
+    if (!isMainReader && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var active = panels[currentIndex] && panels[currentIndex].querySelector("[data-folio-clip]");
+          if (!active) return;
+          if (entry.isIntersecting) {
+            if (active.preload === "none") active.preload = "auto";
+            var pl = active.play();
+            if (pl && pl.catch) pl.catch(function () {});
+          } else {
+            active.pause();
+          }
+        });
+      }, { threshold: 0.25 }).observe(reader);
+    }
+  });
 
   // --------------------------------------------------------------------------
   // 5. Interactive Marginalia / Scholia Callouts
