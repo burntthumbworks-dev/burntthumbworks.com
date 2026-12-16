@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-16T05:42:45.655Z",
+  "syncedAt": "2026-12-16T23:51:42.643Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -10,7 +10,7 @@
       "stageDetail": "Beta · Playable Browser & PWA",
       "distribution": "playable-demo",
       "version": "Beta",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-15",
       "liveSliceUrl": "/games/fowl-play/play/",
       "liveSliceLabel": "Play Beta",
       "pageUrl": "/games/fowl-play/",
@@ -20,7 +20,7 @@
         "poster": "/assets/manuscript/games/fowl-play-steed.png",
         "caption": "Fowl Play — Beta Gameplay Preview"
       },
-      "latestNote": "17 folk-storybook wagons, 12 spline circuits, and 6 battle arenas playable now in the browser beta.",
+      "latestNote": "feat: add --mode demo web build (1 track, 1 arena, no PWA/persistence)",
       "recentUpdates": [
         {
           "date": "2026-12-05",
@@ -48,7 +48,7 @@
       "stageDetail": "Alpha · Browser Slice & Mobile (Expo)",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-16",
       "liveSliceUrl": "/games/the-hook-and-skein/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/the-hook-and-skein/",
@@ -82,7 +82,7 @@
       "stageDetail": "Alpha · Playable Tactical JRPG",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-16",
       "liveSliceUrl": "/games/scarward/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/scarward/",
