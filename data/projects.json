@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-20T11:48:32.914Z",
+  "syncedAt": "2026-12-20T17:00:31.444Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -48,7 +48,7 @@
       "stageDetail": "Alpha · Browser Slice & Mobile (Expo)",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "liveSliceUrl": "/games/the-hook-and-skein/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/the-hook-and-skein/",
