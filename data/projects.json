@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-22T19:46:38.391Z",
+  "syncedAt": "2026-12-22T19:51:36.234Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -20,7 +20,7 @@
         "poster": "/assets/manuscript/games/fowl-play-steed.png",
         "caption": "Fowl Play — Beta Gameplay Preview"
       },
-      "latestNote": "New storybook look: drivers, wagons, animals, tracks, arenas and garage",
+      "latestNote": "Stock Survival battles always end: the cursed ring now closes completely",
       "recentUpdates": [
         {
           "date": "2026-12-05",
