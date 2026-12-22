@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-21T14:36:41.036Z",
+  "syncedAt": "2026-12-22T14:07:58.828Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -10,7 +10,7 @@
       "stageDetail": "Beta · Playable Browser & PWA",
       "distribution": "playable-demo",
       "version": "Beta",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-22",
       "liveSliceUrl": "/games/fowl-play/play/",
       "liveSliceLabel": "Play Beta",
       "pageUrl": "/games/fowl-play/",
@@ -20,7 +20,7 @@
         "poster": "/assets/manuscript/games/fowl-play-steed.png",
         "caption": "Fowl Play — Beta Gameplay Preview"
       },
-      "latestNote": "feat: add --mode demo web build (1 track, 1 arena, no PWA/persistence)",
+      "latestNote": "Brighter maps, better drifting, bigger knockouts and races that finish (#2)",
       "recentUpdates": [
         {
           "date": "2026-12-05",
