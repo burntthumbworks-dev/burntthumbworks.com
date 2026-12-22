@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-22T14:07:58.828Z",
+  "syncedAt": "2026-12-22T19:46:38.391Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -20,7 +20,7 @@
         "poster": "/assets/manuscript/games/fowl-play-steed.png",
         "caption": "Fowl Play — Beta Gameplay Preview"
       },
-      "latestNote": "Brighter maps, better drifting, bigger knockouts and races that finish (#2)",
+      "latestNote": "New storybook look: drivers, wagons, animals, tracks, arenas and garage",
       "recentUpdates": [
         {
           "date": "2026-12-05",
