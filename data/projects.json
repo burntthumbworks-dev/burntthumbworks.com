@@ -119,7 +119,7 @@
       "videoPreview": {
         "available": true,
         "src": "/assets/previews/retromaster-3000-preview.webm",
-        "poster": "/assets/apps/retromaster-3000-cover.png",
+        "poster": "",
         "caption": "RetroMaster 3000 — 3D Arcade, Installable PWA & LAN Multiplayer Hub"
       },
       "latestNote": "Installable PWA with offline shell/library caching, Home LAN Multiplayer Hub with live device presence and Wi-Fi invites, CRT/Glow/LCD visual modes, and local AI Player 2 sparring.",
