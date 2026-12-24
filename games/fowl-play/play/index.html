@@ -50,9 +50,9 @@
       #btw-site-panel a,#btw-site-panel button{font-size:15px;padding:12px 14px;min-height:46px;}
     }
   </style>
-  <script type="module" crossorigin src="./assets/index-DemFPHne.js"></script>
+  <script type="module" crossorigin src="./assets/index-CbAr4e_l.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-CGM_AGxj.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-8xiyQ6bi.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-CHJRna3n.css">
 </head>
 <body>
   <div id="app">
@@ -79,6 +79,8 @@
       var t = document.getElementById("btw-site-toggle");
       var p = document.getElementById("btw-site-panel");
       if (!t || !p) return;
+      // Installed Windows game: there are no website pages to go to, so leave this menu out.
+      if (/\bElectron\//.test(navigator.userAgent)) { document.getElementById("btw-site-menu").remove(); return; }
       function open() { p.hidden = false; t.setAttribute("aria-expanded", "true"); }
       function close() { p.hidden = true; t.setAttribute("aria-expanded", "false"); }
       t.addEventListener("click", function (e) { e.stopPropagation(); if (p.hidden) open(); else close(); });
