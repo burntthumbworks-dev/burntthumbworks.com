@@ -1,0 +1,21 @@
+{
+  "name": "Burnt Thumb Works",
+  "short_name": "Burnt Thumb Works",
+  "description": "Original browser games, local-first utilities, and Sunbeam & Whiskers Press coloring books.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0C0A",
+  "theme_color": "#0D0C0A",
+  "icons": [
+    {
+      "src": "/assets/crest-mark.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
