@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-26T04:57:56.291Z",
+  "syncedAt": "2026-12-26T12:36:29.680Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -112,7 +112,7 @@
       "stageDetail": "Video Preview · Installable PWA & LAN Multiplayer Hub",
       "distribution": "video-preview",
       "version": "PWA",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-02",
       "liveSliceUrl": null,
       "liveSliceLabel": null,
       "pageUrl": "/apps/retromaster-3000/",
