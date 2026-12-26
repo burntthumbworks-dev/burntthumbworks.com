@@ -5,6 +5,7 @@
 ## Live Pages
 - Home (Digital Grimoire): https://burntthumbworks.com/
 - Games Catalog: https://burntthumbworks.com/games/
+- The Skein Universe (Saros 363 Hub): https://burntthumbworks.com/skein/
 - Utilities Catalog: https://burntthumbworks.com/apps.html
 - Books by E. B. Errol (Sunbeam & Whiskers Press): https://burntthumbworks.com/author.html
 - Privacy Policy: https://burntthumbworks.com/privacy.html
@@ -14,11 +15,15 @@
 - Fowl Play (Grimdark Fairy-Tale Combat Racer & Battle Arena, Beta): https://burntthumbworks.com/games/fowl-play/ — Play in browser: https://burntthumbworks.com/games/fowl-play/play/
 - The Hook and the Skein (Saros 363 Survival RPG / Mythic MUD, Alpha): https://burntthumbworks.com/games/the-hook-and-skein/ — Play in browser: https://burntthumbworks.com/games/the-hook-and-skein/play/
 - Scarward: The Last Watch (Turn-Based Isometric Tactical JRPG Prequel, Alpha): https://burntthumbworks.com/games/scarward/ — Play in browser: https://burntthumbworks.com/games/scarward/play/
+- Iron Reliquary (3D WebGL Tactical Action Game in Saros 363, Alpha): https://burntthumbworks.com/games/#iron-reliquary-heading — Play in browser: https://burntthumbworks.com/games/iron-reliquary/play/
 
 ## Local-First Utilities
 - RetroMaster 3000 (Self-Hosted 3D Retro Arcade & LAN Console Hub): https://burntthumbworks.com/apps/retromaster-3000/
 - Garden Sage (Offline-First Garden Planner): https://burntthumbworks.com/garden-sage.html — Web Demo: https://burntthumbworks.com/apps/garden-sage/demo/
 - Pantry Panda (Kitchen, Fridge & Pantry Inventory Tracker): https://burntthumbworks.com/pantry-panda.html — Web Demo: https://burntthumbworks.com/apps/pantry-panda/demo/
+- RiffBox (Couch-Friendly Home Movie Theater PWA): https://burntthumbworks.com/apps.html#riffbox-heading
+- CardSeer (Trading-Card Collection Vault & Organizer): https://burntthumbworks.com/apps.html#cardseer-heading
+- Music Guru (Playlist Editorial Taste Profiler): https://burntthumbworks.com/apps.html#music-guru-heading
 - StationPing (Zero-Server Multi-PC AI Agent Intercom & MCP Server): https://burntthumbworks.com/apps/station-ping/
 
 ## Books (Sunbeam & Whiskers Press — Author: E. B. Errol)
