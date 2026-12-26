@@ -1,0 +1,81 @@
+name: Deploy Public Site to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_run:
+    workflows: ["Sync Grimoire Projects"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Assemble clean public _site artifact
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          # Copy only public site files; exclude repo internals, docs, server.js, scripts, and studio/
+          rsync -av \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='.btw' \
+            --exclude='.gitignore' \
+            --exclude='.env' \
+            --exclude='.env.*' \
+            --exclude='node_modules' \
+            --exclude='scripts' \
+            --exclude='studio' \
+            --exclude='reports' \
+            --exclude='server.js' \
+            --exclude='package.json' \
+            --exclude='package-lock.json' \
+            --exclude='metadata.json' \
+            --exclude='AGENTS.md' \
+            --exclude='README.md' \
+            --exclude='CHANGELOG.md' \
+            --exclude='DEPLOYMENT.md' \
+            --exclude='POSTS_SYSTEM.md' \
+            --exclude='_site' \
+            ./ _site/
+
+      - name: Verify no internal or blocked files are staged in _site
+        run: |
+          for forbidden in server.js package.json metadata.json AGENTS.md CHANGELOG.md DEPLOYMENT.md POSTS_SYSTEM.md scripts .btw studio; do
+            if [ -e "_site/$forbidden" ]; then
+              echo "ERROR: Forbidden internal path staged in _site: $forbidden"
+              exit 1
+            fi
+          done
+          echo "Verified clean public _site artifact."
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
