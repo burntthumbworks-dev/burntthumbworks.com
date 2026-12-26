@@ -112,7 +112,7 @@
       "stageDetail": "Video Preview · Installable PWA & LAN Multiplayer Hub",
       "distribution": "video-preview",
       "version": "PWA",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-26",
       "liveSliceUrl": null,
       "liveSliceLabel": null,
       "pageUrl": "/apps/retromaster-3000/",
@@ -122,7 +122,7 @@
         "poster": "/assets/apps/retromaster-3000-cover.png",
         "caption": "RetroMaster 3000 — 3D Arcade, Installable PWA & LAN Multiplayer Hub"
       },
-      "latestNote": "Installable PWA with offline shell/library caching, Home LAN Multiplayer Hub with live device presence and Wi-Fi invites, CRT/Glow/LCD visual modes, and local AI Player 2 sparring.",
+      "latestNote": "Per-TV compatibility filtering across 2,188 indexed games for Fire TV and Google TV, offline QR pairing, and LAN Multiplayer Hub.",
       "recentUpdates": [
         {
           "date": "2026-12-02",
@@ -214,12 +214,16 @@
       "stageDetail": "Alpha · Playable 3D WebGL Demo",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-25",
       "liveSliceUrl": "/games/iron-reliquary/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/#iron-reliquary-heading",
-      "latestNote": "Standalone 3D WebGL tactical action game in The Hook and the Skein (Saros 363) universe with manual pre-repeater reload and cel-shaded anime combat.",
+      "latestNote": "Standalone 3D WebGL action RPG in The Hook and the Skein (Saros 363) universe with a left-hand Fireball Gauntlet, directional Skein-Blade melee/parry/riposte, Summon Spool-Plate Armor, and 9 living biomes.",
       "recentUpdates": [
+        {
+          "date": "2026-12-25",
+          "summary": "Replaced firearm with left-hand Alchemical Fireball Gauntlet, Chivalry-style directional Skein-Blade melee, Summon Armor, and fluid sprint/slide locomotion across 9 biomes."
+        },
         {
           "date": "2026-12-07",
           "summary": "Published playable 3D WebGL Alpha demo to the Digital Grimoire."
@@ -234,11 +238,11 @@
       "stageDetail": "Commercial Showcase · Self-Hosted Theater PWA",
       "distribution": "video-preview",
       "version": "Preview",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-26",
       "liveSliceUrl": null,
       "liveSliceLabel": null,
       "pageUrl": "/apps.html#riffbox-heading",
-      "latestNote": "Self-hosted movie theater PWA with local disc ripping, private SQLite media vault, and BYOK AI riff companions.",
+      "latestNote": "60fps living-room theater app across Fire TV, Google TV, phone, and tablet with 80+ unblurred auto-playing trailers and 66+ roast-along movie scripts.",
       "recentUpdates": [
         {
           "date": "2026-12-07",
