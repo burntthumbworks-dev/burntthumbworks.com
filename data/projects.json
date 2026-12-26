@@ -218,6 +218,12 @@
       "liveSliceUrl": "/games/iron-reliquary/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/#iron-reliquary-heading",
+      "videoPreview": {
+        "available": true,
+        "src": "/assets/previews/iron-reliquary-preview.webm",
+        "poster": "/assets/manuscript/games/scarward-vrakoni-beast.png",
+        "caption": "Iron Reliquary — 3D WebGL Gameplay Preview"
+      },
       "latestNote": "Standalone 3D WebGL action RPG in The Hook and the Skein (Saros 363) universe with a left-hand Fireball Gauntlet, directional Skein-Blade melee/parry/riposte, Summon Spool-Plate Armor, and 9 living biomes.",
       "recentUpdates": [
         {
