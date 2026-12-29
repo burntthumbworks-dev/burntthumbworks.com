@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-28T15:48:18.115Z",
+  "syncedAt": "2026-12-29T01:33:43.843Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -10,7 +10,7 @@
       "stageDetail": "Beta · Playable Browser & PWA",
       "distribution": "playable-demo",
       "version": "Beta",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "liveSliceUrl": "/games/fowl-play/play/",
       "liveSliceLabel": "Play Beta",
       "pageUrl": "/games/fowl-play/",
@@ -20,7 +20,7 @@
         "poster": "/assets/manuscript/games/fowl-play-steed.png",
         "caption": "Fowl Play — Beta Gameplay Preview"
       },
-      "latestNote": "Arena camera stays inside the walls, clearer icons, and a tidier installed game",
+      "latestNote": "Security: move Android sideload keystore to GitHub Actions secret",
       "recentUpdates": [
         {
           "date": "2026-12-05",
@@ -48,7 +48,7 @@
       "stageDetail": "Alpha · Browser Slice & Mobile (Expo)",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-28",
       "liveSliceUrl": "/games/the-hook-and-skein/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/the-hook-and-skein/",
@@ -82,7 +82,7 @@
       "stageDetail": "Alpha · Playable Tactical JRPG",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-28",
       "liveSliceUrl": "/games/scarward/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/scarward/",
