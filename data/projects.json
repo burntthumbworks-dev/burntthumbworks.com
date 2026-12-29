@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-29T14:41:24.802Z",
+  "syncedAt": "2026-12-29T23:13:19.227Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -48,7 +48,7 @@
       "stageDetail": "Alpha · Browser Slice & Mobile (Expo)",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "liveSliceUrl": "/games/the-hook-and-skein/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/the-hook-and-skein/",
@@ -82,7 +82,7 @@
       "stageDetail": "Alpha · Playable Tactical JRPG",
       "distribution": "playable-demo",
       "version": "Alpha",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "liveSliceUrl": "/games/scarward/play/",
       "liveSliceLabel": "Play Alpha",
       "pageUrl": "/games/scarward/",
