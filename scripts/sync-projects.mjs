@@ -32,16 +32,52 @@ const TOKEN = process.env.GH_SYNC_TOKEN || process.env.GITHUB_TOKEN || "";
 
 const config = JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8"));
 const blockedExts = new Set((config.blockedExtensions || []).map((e) => e.toLowerCase()));
+const blockedDemoFilenames = new Set(
+  (config.blockedDemoFilenames || [
+    "manifest.webmanifest",
+    "site.webmanifest",
+    "sw.js",
+    "service-worker.js",
+    "serviceworker.js",
+    "registerSW.js"
+  ]).map((n) => n.toLowerCase())
+);
 const allowedWebExts = new Set([
-  ".html", ".htm", ".css", ".js", ".mjs", ".json", ".webmanifest", ".svg", ".png", ".jpg",
+  ".html", ".htm", ".css", ".js", ".mjs", ".json", ".svg", ".png", ".jpg",
   ".jpeg", ".webp", ".gif", ".ico", ".woff", ".woff2", ".ttf", ".otf",
   ".mp3", ".ogg", ".wav", ".mp4", ".webm", ".glb", ".gltf", ".bin", ".wasm", ".txt"
 ]);
 
+const DEMO_SW_CLEANUP_SNIPPET =
+  "<script>if('serviceWorker'in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});}).catch(function(){});}if('caches'in window){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k);});}).catch(function(){});}</script>";
+
+function isBlockedDemoPwaFile(filePath) {
+  const ext = path.extname(filePath).toLowerCase();
+  const base = path.basename(filePath).toLowerCase();
+  if (ext === ".webmanifest") return true;
+  if (blockedDemoFilenames.has(base)) return true;
+  if (/^workbox-[^/\\]+\.js$/i.test(base)) return true;
+  return false;
+}
+
 function isSafeWebFile(filePath) {
+  if (isBlockedDemoPwaFile(filePath)) return false;
   const ext = path.extname(filePath).toLowerCase();
   if (blockedExts.has(ext)) return false;
   return allowedWebExts.has(ext);
+}
+
+// Keep browser-playable demos strictly non-installable and clear any stale cached SWs.
+function sanitizeDemoHtml(html) {
+  let out = html.replace(/[ \t]*<link\b[^>]*\brel=["']manifest["'][^>]*>\s*\r?\n?/gi, "");
+  out = out.replace(
+    /[ \t]*<script\b[^>]*>[^<]{0,600}navigator\.serviceWorker\.register\([^<]{0,600}<\/script>\s*\r?\n?/gi,
+    ""
+  );
+  if (!out.includes("navigator.serviceWorker.getRegistrations") && /<\/head>/i.test(out)) {
+    out = out.replace(/<\/head>/i, `  ${DEMO_SW_CLEANUP_SNIPPET}\n</head>`);
+  }
+  return out;
 }
 
 function ghHeaders(accept = "application/vnd.github+json") {
@@ -106,7 +142,11 @@ async function syncDirectoryTree(repo, branch, sourceDir, destRelDir) {
       const buf = await ghRawBuffer(repo, branch, item.path);
       if (!buf) continue;
       fs.mkdirSync(path.dirname(outPath), { recursive: true });
-      fs.writeFileSync(outPath, buf);
+      if (/\.html?$/i.test(rel)) {
+        fs.writeFileSync(outPath, sanitizeDemoHtml(buf.toString("utf8")), "utf8");
+      } else {
+        fs.writeFileSync(outPath, buf);
+      }
     }
     copied++;
   }

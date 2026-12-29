@@ -20,7 +20,16 @@
     ".cmd",
     ".ps1",
     ".sh",
-    ".env"
+    ".env",
+    ".webmanifest"
+  ],
+  "blockedDemoFilenames": [
+    "manifest.webmanifest",
+    "site.webmanifest",
+    "sw.js",
+    "service-worker.js",
+    "serviceworker.js",
+    "registerSW.js"
   ],
   "projects": [
     {

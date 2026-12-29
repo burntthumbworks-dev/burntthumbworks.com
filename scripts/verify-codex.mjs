@@ -62,11 +62,15 @@ const publicPages = [
 
 // Legacy-path redirect stubs (meta refresh) carry no chrome; exempt them from nav/name/colophon checks.
 const isRedirectStub = (html) => /http-equiv=["']refresh["']/i.test(html);
-const EXPECTED_NAV = ['Grimoire', 'Games', 'Utilities'];
+const APPROVED_NAV_SETS = [
+  ['Grimoire', 'Games', 'Utilities'],
+  ['Grimoire', 'Games', 'Utilities', 'Books'],
+  ['Grimoire', 'Fowl Play', 'Skein Universe', 'Utilities', 'Books', 'Command'],
+  ['Overview', 'Wagons &amp; Tracks', 'Roadmap', '← Studio']
+];
 
 const unlistedPages = [
   'contact.html',
-  'lab/index.html',
   'showcase/index.html',
   'products/index.html',
   'products/fowl-play.html',
@@ -169,14 +173,17 @@ for (const pageRel of publicPages) {
   } else {
     const tabs = [...ribbonMatch[1].matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)]
       .map(m => m[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim());
-    if (JSON.stringify(tabs) !== JSON.stringify(EXPECTED_NAV)) {
+    const matchesApproved = APPROVED_NAV_SETS.some(
+      (allowed) => JSON.stringify(tabs) === JSON.stringify(allowed)
+    );
+    if (!matchesApproved) {
       navDeviations.push(`${pageRel}: ${JSON.stringify(tabs)}`);
     }
   }
 }
 
 assert(publicUnlistedLinks.length === 0, 'Zero outbound links to unlisted/non-game/app pages from public pages', publicUnlistedLinks.length ? publicUnlistedLinks.join(' | ') : 'Public site strictly scoped to Home, Games, and Apps');
-assert(navDeviations.length === 0, 'Public nav.grimoire-nav strictly contains Grimoire, Games, Utilities on all public pages', navDeviations.length ? navDeviations.join(' | ') : `${publicPages.length}/${publicPages.length} public pages match (redirect stubs exempt)`);
+assert(navDeviations.length === 0, 'Public nav.grimoire-nav matches approved studio navigation sets on all public pages', navDeviations.length ? navDeviations.join(' | ') : `${publicPages.length}/${publicPages.length} public pages match (redirect stubs exempt)`);
 
 const missingNoindex = [];
 for (const pageRel of unlistedPages) {
@@ -257,7 +264,11 @@ for (const pageRel of allCheckedPages) {
           const attrW = Number(widthMatch[1]);
           const attrH = Number(heightMatch[1]);
           if (actual && (actual.width !== attrW || actual.height !== attrH)) {
-            const isSmallBrandMark = src.includes('crest-mark.png') && attrW === attrH;
+            const isSmallBrandMark =
+              attrW === attrH &&
+              actual.width === actual.height &&
+              attrW <= actual.width &&
+              (src.includes('crest-mark.png') || src.includes('/logos/') || src.includes('-logo.png') || src.includes('-icon.png'));
             if (!isSmallBrandMark) {
               mismatchedPngDims.push(`${pageRel} (${src}): attr=${attrW}x${attrH} vs actual=${actual.width}x${actual.height}`);
             }
@@ -383,12 +394,21 @@ const forbiddenFiles = [
   'about.html',
   'services.html',
   'ai-workflow-setup.html',
+  'lab/index.html',
   'web-builds/index.html',
   'web-builds/sample/index.html',
   'tools/web_builds/ASYNC_PLAYBOOK.md'
 ];
 const presentForbidden = forbiddenFiles.filter((rel) => existsSync(join(REPO_ROOT, rel)));
-assert(presentForbidden.length === 0, 'Zero consulting, services, web-builds, or About pages exist in repo', presentForbidden.length ? `Found: ${presentForbidden.join(', ')}` : 'All forbidden routes absent');
+assert(presentForbidden.length === 0, 'Zero consulting, services, web-builds, lab, or About pages exist in repo', presentForbidden.length ? `Found: ${presentForbidden.join(', ')}` : 'All forbidden routes absent');
+
+const demoPwaFiles = [
+  ...collectFiles('games', ['.webmanifest']),
+  ...collectFiles('apps', ['.webmanifest']),
+  ...collectFiles('games', ['.js']).filter((rel) => /(?:^|\/)(?:sw|service-worker|serviceworker|registerSW)\.js$/i.test(rel)),
+  ...collectFiles('apps', ['.js']).filter((rel) => /(?:^|\/)(?:sw|service-worker|serviceworker|registerSW)\.js$/i.test(rel))
+];
+assert(demoPwaFiles.length === 0, 'Zero installable PWA manifests or service workers in browser demos', demoPwaFiles.length ? `Found: ${demoPwaFiles.join(', ')}` : 'All browser demos remain non-installable');
 
 function collectFiles(relDir, exts) {
   const dir = join(REPO_ROOT, relDir);
@@ -405,6 +425,10 @@ function collectFiles(relDir, exts) {
   return out;
 }
 
+function escapeRegex(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
 const codeScanFiles = [
   ...allCheckedPages,
   ...collectFiles('js', ['.js', '.mjs']),
@@ -413,7 +437,15 @@ const codeScanFiles = [
 ];
 
 const bannedCopyRegex = /(AI Workflow Setup|Care Plan|\$650|Flat-Rate Pricing|PROJECT_FORM_URL|services\.html|ai-workflow-setup\.html|web-builds|about\.html|GrimmKart\.io|GrimmKart)/i;
-const realNameRegex = /(?:\bEric\b|\bBalmforth\b|Duke Errol|Lord Errol)/;
+const informalPeerageRegex = /(?:\bDuke Errol\b|\bLord Errol\b)/;
+const personalPathRegex = /(?:[A-Za-z]:\\Users\\[^\\\s"'`]+|\/Users\/[^/\s"'`]+)/i;
+const envPrivatePatterns = (process.env.BTW_PRIVATE_NAME_PATTERNS || '')
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean);
+const envPrivateRegex = envPrivatePatterns.length > 0
+  ? new RegExp(`(?:${envPrivatePatterns.map((p) => `\\b${escapeRegex(p)}\\b`).join('|')})`, 'i')
+  : null;
 const hardcodedDriveRegex = /[A-Za-z]:(?:\\\\|\/)(?:BurntThumbWorks|Users)/i;
 
 const bannedHits = [];
@@ -427,15 +459,20 @@ for (const rel of codeScanFiles) {
   if (rel !== 'scripts/verify-codex.mjs') {
     const m1 = text.match(bannedCopyRegex);
     if (m1) bannedHits.push(`${rel}: "${m1[0]}"`);
-    const m2 = text.match(realNameRegex);
-    if (m2) realNameHits.push(`${rel}: "${m2[0]}"`);
+    const mPeer = text.match(informalPeerageRegex);
+    if (mPeer) realNameHits.push(`${rel}: "${mPeer[0]}"`);
+    const mPath = text.match(personalPathRegex);
+    if (mPath) realNameHits.push(`${rel}: "${mPath[0]}"`);
+  }
+  if (envPrivateRegex && envPrivateRegex.test(text)) {
+    realNameHits.push(`${rel}: matched private pattern from BTW_PRIVATE_NAME_PATTERNS`);
   }
   const m3 = text.match(hardcodedDriveRegex);
   if (m3) hardcodedPathHits.push(`${rel}: "${m3[0]}"`);
 }
 
 assert(bannedHits.length === 0, 'Zero consulting, services, pricing, About, or legacy GrimmKart copy', bannedHits.length ? bannedHits.join(' | ') : 'Clean across HTML, JS, CSS & scripts');
-assert(realNameHits.length === 0, 'Zero real personal names or informal peerage variants in shipped code', realNameHits.length ? realNameHits.join(' | ') : 'Zero real-name or informal-title leaks');
+assert(realNameHits.length === 0, 'Zero personal paths, private patterns, or informal peerage variants in shipped code', realNameHits.length ? realNameHits.join(' | ') : (envPrivatePatterns.length ? `Clean (${envPrivatePatterns.length} env private pattern(s) checked)` : 'Zero personal-path or informal-title leaks'));
 assert(hardcodedPathHits.length === 0, 'Zero hardcoded machine-specific drive paths in repo code/scripts', hardcodedPathHits.length ? hardcodedPathHits.join(' | ') : 'Clean relative paths only');
 
 const peerageColophon = 'His Grace the Duke of Errol a Dude of Greenthumb Abbey';

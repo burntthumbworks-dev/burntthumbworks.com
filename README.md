@@ -11,7 +11,7 @@ Static website for an original games and everyday apps studio. Zero build step, 
 
 ## Unlisted Routes (`noindex, nofollow`, not linked in public nav)
 - `contact.html` — studio correspondence / game & app feedback email page
-- `lab/`, `products/`, `showcase/` — unlisted workbench and catalog pages
+- `products/`, `showcase/` — unlisted catalog and showcase pages
 
 ## Verification
 Run the deterministic verification suite before committing or deploying:

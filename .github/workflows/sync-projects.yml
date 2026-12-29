@@ -47,11 +47,16 @@ jobs:
             node scripts/sync-projects.mjs
           fi
 
-      - name: Verify no installers or blocked binaries entered the public site
+      - name: Verify no installers, blocked binaries, or demo PWA files entered the public site
         run: |
           FOUND=$(find games apps assets data -type f \( -iname '*.exe' -o -iname '*.msi' -o -iname '*.dmg' -o -iname '*.apk' -o -iname '*.zip' -o -iname '*.7z' \) 2>/dev/null || true)
           if [ -n "$FOUND" ]; then
             echo "Blocked distributable binary detected: $FOUND"
+            exit 1
+          fi
+          PWA_FOUND=$(find games apps -type f \( -iname '*.webmanifest' -o -iname 'sw.js' -o -iname 'service-worker.js' -o -iname 'serviceworker.js' -o -iname 'registerSW.js' -o -iname 'workbox-*.js' \) 2>/dev/null || true)
+          if [ -n "$PWA_FOUND" ]; then
+            echo "Blocked demo PWA file detected: $PWA_FOUND"
             exit 1
           fi
 
