@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Sign in to Fowl Play</title>
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <style>
+    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0f1419;color:#f7efd9;
+      font:16px/1.5 'Segoe UI',system-ui,sans-serif;text-align:center}
+    main{max-width:380px;padding:24px}
+    img{width:96px;height:96px;border-radius:20px}
+    h1{font-size:26px;margin:16px 0 8px}
+    button{margin-top:12px;padding:12px 22px;border:0;border-radius:10px;background:#f7efd9;color:#171226;
+      font:700 16px 'Segoe UI',system-ui,sans-serif;cursor:pointer}
+    button:disabled{opacity:.6;cursor:wait}
+    button:focus-visible{outline:3px solid #f59e2e;outline-offset:3px}
+  </style>
+  <script type="module" crossorigin src="./assets/desktop-signin-LLKSmHrI.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/signInErrors-4lARR64Y.js">
+  <script>if('serviceWorker'in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});}).catch(function(){});}if('caches'in window){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k);});}).catch(function(){});}</script>
+</head>
+<body>
+  <main>
+    <img src="./icon-192.png" alt="" />
+    <h1>Sign in to Fowl Play</h1>
+    <p id="message" role="status">Use your Google account to save your progress. The game picks it up when you finish.</p>
+    <button type="button" id="go">Continue with Google</button>
+  </main>
+</body>
+</html>

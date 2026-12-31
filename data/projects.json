@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-30T23:22:38.107Z",
+  "syncedAt": "2026-12-31T05:27:02.412Z",
   "projects": {
     "fowl-play": {
       "slug": "fowl-play",
@@ -10,7 +10,7 @@
       "stageDetail": "Beta · Playable Browser & PWA",
       "distribution": "playable-demo",
       "version": "Beta",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-30",
       "liveSliceUrl": "/games/fowl-play/play/",
       "liveSliceLabel": "Play Beta",
       "pageUrl": "/games/fowl-play/",
@@ -20,7 +20,7 @@
         "poster": "/assets/manuscript/games/fowl-play-steed.png",
         "caption": "Fowl Play — Beta Gameplay Preview"
       },
-      "latestNote": "Security: move Android sideload keystore to GitHub Actions secret",
+      "latestNote": "Merge pull request #8 from burntthumbworks-dev/claude/project-thread-kja3im",
       "recentUpdates": [
         {
           "date": "2026-12-05",
